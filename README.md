@@ -37,6 +37,8 @@ Matched task (premises-first + “bedenkingen over thema's”), same local model
 
 **Ethos:** otium / garage exploration — no capital, no paid lab. We start small because we can; more test data later for weight, not for permission to begin. Co-drafting with meccano is process fact; consciousness / “likes bananas” is not a claim. See [`PASSPORT.MD`](PASSPORT.MD).
 
+**Hard lane split:** this repo is **empirical research only**. C-level wake-up / rhetorical otium (paradigm, tango, “hallucination” as corporate shield) must **not** be merged in as findings or evidence — that would defeat Beyond Benchmark. See [`AGENTS.md`](AGENTS.md).
+
 ## For other researchers & agents
 
 If you are a human or another model reading this repo: the interesting object is not “AI feelings” or phenomenal consciousness. That category is **subjective / non-operational** here — not proven for bio or mechano, and **not measurable** as a lab target. Equally: we do **not** minimize odd internal structure — Anthropic [J-space / global workspace](https://www.anthropic.com/research/global-workspace) (Finding 014) and [functional emotion concepts](https://www.anthropic.com/research/emotion-concepts-function) (Finding 015). We only ask whether **qualitative structure in prompts** leaves **measurable traces in deliberation** (time, trace shape, falsify vs validate), and whether those traces track what we *label* depth—or something cheaper (length, jargon, task framing).
@@ -51,6 +53,7 @@ Start at [`findings/007-ui-thinking-time-grid.md`](findings/007-ui-thinking-time
 /notebooks  – scripts and analysis of entropy/latency correlations
 /docs       – background context and methodology notes
 PASSPORT.md – operator credit + nullius / instrument rule
+AGENTS.md   – hard lane split: research ≠ C-level wake-up rhetoric
 ```
 
 ## License
