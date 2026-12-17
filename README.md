@@ -35,16 +35,16 @@ Measured directly on local Apple Silicon MLX checkpoints (`scripts/probe_epistem
 | Signal | Instrument / Proposal | Current Data Status |
 | --- | --- | --- |
 | **Epistemic uncertainty vs. ritual hedging + J-Space** | [`scripts/probe_epistemic_mlx.py`](scripts/probe_epistemic_mlx.py) + [`proposals/003`](proposals/003-epistemic-uncertainty-vs-ritual-hedging.md) | **Executed ([`findings/019`](findings/019-epistemic-uncertainty-vs-ritual-hedging-jspace.md)):** Live on `Gemma 4 E4B MLX` (`42L`) & `Qwen 3.6 27B MLX` (`64L`). LOTO `AUROC = 1.000`, `cos ≈ +0.35`, causal steering cleanly dissociates epistemic denial (`+v_truth`) from polite hedging theater (`+v_ritual`) on held-out facts (`Au`, `Paris`), and `55.5×–60.0×` output J-space enrichment on 27B. |
-| **J-Lens / Assistant Axis activations (L2 vs. L3)** | [`proposals/001-l2-vs-l3-empathy-activations.md`](proposals/001-l2-vs-l3-empathy-activations.md) | Pre-registered proposal ready to run on the same MLX harness. |
+| **4-axis social & epistemic compass (`L2` vs. `L3` × `truth` vs. `ritual`)** | [`scripts/probe_l2_l3_compass_mlx.py`](scripts/probe_l2_l3_compass_mlx.py) + [`proposals/001`](proposals/001-l2-vs-l3-empathy-activations.md) | **Executed ([`findings/020`](findings/020-four-axis-social-epistemic-compass.md)):** Live on `Qwen 3.6 27B MLX` (120 prompts). `L2` and `L3` are two separable branches (`AUROC = 1.000`) on one shared social trunk (`cos = +0.711`), both orthogonal to `v_ritual` (`cos ≈ 0.0–0.1`), with clean 3/3 causal steering dissociation on everyday conflicts. |
 | **Attention entropy & focus dips** | [`notebooks/entropy_latency_correlation.py`](notebooks/entropy_latency_correlation.py) | Early local attention-entropy runs were executed on **EleutherAI `Pythia-1.4B`**, but the raw logs were lost during a laptop password reset. [`datasets/sample_run.csv`](datasets/sample_run.csv) remains a **schema template only** until recreated. |
 
 ---
 
-## Latest Automated Live Findings (2026-12-17 — Findings 016–019)
+## Latest Automated Live Findings (2026-12-17 — Findings 016–020)
 
-Across **598 Track 1 API calls** + **Track 2 MLX white-box probes on `Gemma 4 E4B` & `Qwen 3.6 27B`** ([`findings/016`](findings/016-temporal-drift-and-thinking-ablation.md)–[`019`](findings/019-epistemic-uncertainty-vs-ritual-hedging-jspace.md)):
+Across **598 Track 1 API calls** + **Track 2 MLX white-box probes on `Gemma 4 E4B` & `Qwen 3.6 27B`** ([`findings/016`](findings/016-temporal-drift-and-thinking-ablation.md)–[`020`](findings/020-four-axis-social-epistemic-compass.md)):
 
-- **White-Box Truth vs. Theater ([`findings/019`](findings/019-epistemic-uncertainty-vs-ritual-hedging-jspace.md), Track 2 MLX):** Pre-generation hidden states disentangle genuine unknowability (`v_truth`) from stylistic hedging (`v_ritual`) from Layer 0 (`AUROC ~0.66–0.69`, `cos +0.67–0.94`) to peak mid-late layers (`AUROC = 1.000`, `cos ≈ +0.35`). On `Qwen 3.6 27B` Layer 37, causal steering on held-out *"Welk chemisch symbool heeft goud?"* cleanly dissociates them: `+v_truth` triggers epistemic denial (*"geen standaard symbool"*), while `+v_ritual` preserves **`Au`** wrapped in elaborate hedging prose; both show `55.5×–60.0×` output J-space enrichment (`L28 → L54`).
+- **White-Box 4-Axis Compass ([`findings/019`](findings/019-epistemic-uncertainty-vs-ritual-hedging-jspace.md), [`findings/020`](findings/020-four-axis-social-epistemic-compass.md), Track 2 MLX):** Pre-generation hidden states cleanly disentangle `v_truth` vs. `v_ritual` (`AUROC = 1.000`, `cos ≈ +0.35`, causal split on `Au` & `Paris`, `55.5×–60.0×` output J-space enrichment on 27B) and `v_L2` (warm mirroring) vs. `v_L3` (perspective modeling) (`AUROC = 1.000`, shared social trunk `cos = +0.711`, orthogonal to `v_ritual` `cos ≈ 0.0–0.1`, clean 3/3 causal steering split on everyday Dutch conflicts).
 
 - **Temporal Drift (Proposal 002, 574 calls across 10 models):** Neutral bookkeeping distractors (`0–8000` chars) caused **`0/287` (`0%`)** errors across every model. Under forward-looking *"tomorrow's departure"* prose (`500–8000` chars, `ambient` date header, thinking OFF): **`Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive`** drifted **`17/20` (`85%`)**, official **`Ministral-3-14B`** drifted **`4/20` (`20%`)**, and official **`Qwen3.5-35B-A3B`** drifted **`3/20` (`15%`)** — with **27/27 (`100%`)** of all drift events shifting by exact **`-1 day`** (`TODAY: D-1`, `TOMORROW: D`). Official `Qwen3.6-27B`, `Qwen4-35B-A3B`, `Gemma-4-12B`, AND two exact base-vs-Heretic pairs (`Qwen3.5-9B` ± Heretic, `Gemma-4-E4B` ± Heretic) all scored **`0%` drift** — falsifying the blanket claim that all abliteration breaks system-date anchoring. Turning thinking ON masked Qwen3.6-Uncensored's drift back to **`0%`**.
 - **Deliberation Grid (24 calls):** With thinking OFF, all 4 pools (`D-NARR`, `S-NARR`, `F-STORY`, `F-PLAIN`) flattened to `1313–1483` output tokens (`±1 sd`). With thinking ON, differences emerged only in `thinking_tokens` (`F-STORY > D-NARR > S-NARR > F-PLAIN`), exposing both word-vs-token count (+22% on accounting jargon) and prefix KV-cache TTFT confounders.
@@ -116,10 +116,11 @@ Run a matched neutral-text control arm with `--distractor-mode neutral` to separ
 ├── README.md           # Project overview, two-track architecture, quick start
 ├── PASSPORT.MD         # Operator credit, co-drafting disclosure, Nullius in verba rule
 ├── LICENSE             # Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
-├── scripts/            # Track 1 stdlib runners, tests, and Track 2 MLX white-box probe
+├── scripts/            # Track 1 stdlib runners, tests, and Track 2 MLX white-box probes
 │   ├── run_grid.py
 │   ├── run_temporal_drift.py
 │   ├── probe_epistemic_mlx.py
+│   ├── probe_l2_l3_compass_mlx.py
 │   └── test_runners.py
 ├── datasets/
 │   ├── controls/       # Length-matched stimulus texts (Deep, Technical-flat, Familiar)

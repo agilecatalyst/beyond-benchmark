@@ -1,7 +1,7 @@
 ---
 id: "001"
 title: "White-Box Measurement of Functional Emotion Signatures via J-Lens / Assistant Axis (L1/L2/L3 Mapping)"
-status: "Pre-registered proposal (not yet executed)"
+status: "Pilot executed on Qwen 3.6 27B MLX (4-axis compass + causal steering — see findings/020)"
 track: "Track 2 — White-Box Activations"
 date: "2026-08"
 principle: "Nullius in verba"
@@ -9,7 +9,7 @@ principle: "Nullius in verba"
 
 # Proposal 001 — White-Box Measurement of f-Emotions via J-Lens / Assistant Axis (L1/L2/L3 Empathy Model)
 
-**Status:** Pre-registered proposal — not yet executed.  
+**Status:** Pilot executed on `Qwen 3.6 27B MLX` (4-axis compass `{v_truth, v_ritual, v_L2, v_L3}` + causal steering on everyday Dutch conflicts — see [Finding 020](../findings/020-four-axis-social-epistemic-compass.md)).  
 **Trigger condition:** Third-party replication of the J-Lens method on `Qwen 3.6 27B`, making activation-level inspection feasible on a model family already characterized in Track 1 (`findings/001–015`).
 
 ---
