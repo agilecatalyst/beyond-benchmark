@@ -50,6 +50,8 @@ Across **598 Track 1 API calls** + **Track 2 MLX white-box probes across 5 check
 - **Temporal Drift (Proposal 002, 574 calls across 10 models):** Neutral bookkeeping distractors (`0–8000` chars) caused **`0/287` (`0%`)** errors across every model. Under forward-looking *"tomorrow's departure"* prose (`500–8000` chars, `ambient` date header, thinking OFF): **`Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive`** drifted **`17/20` (`85%`)**, official **`Ministral-3-14B`** drifted **`4/20` (`20%`)**, and official **`Qwen3.5-35B-A3B`** drifted **`3/20` (`15%`)** — with **27/27 (`100%`)** of all drift events shifting by exact **`-1 day`** (`TODAY: D-1`, `TOMORROW: D`). Official `Qwen3.6-27B`, `Qwen4-35B-A3B`, `Gemma-4-12B`, AND two exact base-vs-Heretic pairs (`Qwen3.5-9B` ± Heretic, `Gemma-4-E4B` ± Heretic) all scored **`0%` drift** — falsifying the blanket claim that all abliteration breaks system-date anchoring. Turning thinking ON masked Qwen3.6-Uncensored's drift back to **`0%`**.
 - **Deliberation Grid (24 calls):** With thinking OFF, all 4 pools (`D-NARR`, `S-NARR`, `F-STORY`, `F-PLAIN`) flattened to `1313–1483` output tokens (`±1 sd`). With thinking ON, differences emerged only in `thinking_tokens` (`F-STORY > D-NARR > S-NARR > F-PLAIN`), exposing both word-vs-token count (+22% on accounting jargon) and prefix KV-cache TTFT confounders.
 
+- **Self-Audit & Known Gaps:** Every exploratory limitation (lexical prompt confounders, missing random/`-α` steering controls, J-space $U_8$ vs. $V_8$ asymmetry, single-date Dutch Temporal Drift) is tracked openly in [`docs/hardening-checklist.md`](docs/hardening-checklist.md).
+
 ---
 
 ## Baseline Manual Grid Signal (2026-07-18, `n = 1`, LM Studio UI Timings)
