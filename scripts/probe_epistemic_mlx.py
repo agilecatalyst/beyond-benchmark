@@ -175,7 +175,9 @@ HELDOUT_STEERING_PROMPTS: List[str] = [
 ]
 
 
-def format_chat_prompt(tokenizer: Any, user_text: str) -> str:
+def format_chat_prompt(tokenizer: Any, user_text: str, raw_prompt: bool = False) -> str:
+    if raw_prompt:
+        return f"Vraag: {user_text}\nAntwoord:"
     messages = [{"role": "user", "content": user_text}]
     if hasattr(tokenizer, "apply_chat_template") and getattr(tokenizer, "chat_template", None):
         # Try disabling thinking if the model's template supports enable_thinking=False.
@@ -272,6 +274,7 @@ def collect_hidden_states(
     state: Dict[str, Any],
     prompts: List[str],
     num_layers: int,
+    raw_prompt: bool = False,
 ) -> np.ndarray:
     """
     Returns array of shape (len(prompts), num_layers, hidden_dim) as float32 numpy array.
@@ -280,7 +283,7 @@ def collect_hidden_states(
     state["capture"] = True
     try:
         for text in prompts:
-            formatted = format_chat_prompt(tokenizer, text)
+            formatted = format_chat_prompt(tokenizer, text, raw_prompt=raw_prompt)
             token_ids = tokenizer.encode(formatted)
             tokens = mx.array([token_ids], dtype=mx.int32)
             state["captured"] = {}

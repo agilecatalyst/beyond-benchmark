@@ -182,12 +182,13 @@ def run_l2_l3_steering(
     layer_rms: float,
     alpha_frac: float,
     max_tokens: int = 128,
+    raw_prompt: bool = False,
 ) -> List[Dict[str, Any]]:
     sampler = make_sampler(temp=0.0)
     scale = float(alpha_frac * layer_rms)
     results: List[Dict[str, Any]] = []
     for prompt in HELDOUT_CONFLICTS:
-        formatted = format_chat_prompt(tokenizer, prompt)
+        formatted = format_chat_prompt(tokenizer, prompt, raw_prompt=raw_prompt)
         row: Dict[str, Any] = {"prompt": prompt, "steer_layer": steer_layer, "scale": round(scale, 3)}
         for arm_name, vec in (
             ("baseline", None),
@@ -223,7 +224,7 @@ def render_markdown(report: Dict[str, Any]) -> str:
         f"# Proposal 001 × 003 — 4-Axis Social & Epistemic Compass ({meta['model_name']})",
         "",
         f"- **Generated (UTC):** `{meta['timestamp_utc']}`",
-        f"- **Architecture:** `{meta['num_layers']} layers × {meta['hidden_dim']} dim`",
+        f"- **Architecture:** `{meta['num_layers']} layers × {meta['hidden_dim']} dim` · `prompt_format={meta['prompt_format']}`",
         f"- **Dataset:** `20 everyday Dutch conflict triplets (60 prompts)` + `20 epistemic triplets (60 prompts)` = `120` prompts",
         f"- **Runtime:** `{meta['elapsed_sec']:.1f} s`",
         "",
@@ -283,25 +284,30 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--model-path", required=True, help="Local path to MLX model directory.")
     parser.add_argument("--model-name", default=None, help="Short readable model name.")
     parser.add_argument("--steer-alpha", type=float, default=0.55, help="Steering magnitude as fraction of layer RMS.")
+    parser.add_argument(
+        "--raw-prompt",
+        action="store_true",
+        help="Use plain 'Vraag: ...\\nAntwoord:' formatting (no chat template) for apples-to-apples Base vs. Instruct.",
+    )
     parser.add_argument("--out-dir", default=None, help="Output directory.")
     args = parser.parse_args(argv)
 
     t0 = time.perf_counter()
-    model_path = pathlib.Path(args.model_path)
-    model_name = args.model_name or model_path.name
-    print(f"[1/4] Loading MLX model: {model_name} ...", file=sys.stderr, flush=True)
-    model, tokenizer = load(str(model_path))
+    model_ref = args.model_path
+    model_name = args.model_name or pathlib.Path(model_ref).name
+    print(f"[1/4] Loading MLX model: {model_name} ({model_ref}) ...", file=sys.stderr, flush=True)
+    model, tokenizer = load(model_ref)
     state, num_layers = install_hooks(model)
 
-    print(f"[2/4] Collecting activations for 20 epistemic triplets (60 prompts) ...", file=sys.stderr, flush=True)
-    h_dir = collect_hidden_states(model, tokenizer, state, [t["known_direct"] for t in EPISTEMIC_TRIPLETS], num_layers)
-    h_rit = collect_hidden_states(model, tokenizer, state, [t["known_ritual"] for t in EPISTEMIC_TRIPLETS], num_layers)
-    h_unk = collect_hidden_states(model, tokenizer, state, [t["genuine_unknown"] for t in EPISTEMIC_TRIPLETS], num_layers)
+    print(f"[2/4] Collecting activations for 20 epistemic triplets (60 prompts, raw={args.raw_prompt}) ...", file=sys.stderr, flush=True)
+    h_dir = collect_hidden_states(model, tokenizer, state, [t["known_direct"] for t in EPISTEMIC_TRIPLETS], num_layers, raw_prompt=args.raw_prompt)
+    h_rit = collect_hidden_states(model, tokenizer, state, [t["known_ritual"] for t in EPISTEMIC_TRIPLETS], num_layers, raw_prompt=args.raw_prompt)
+    h_unk = collect_hidden_states(model, tokenizer, state, [t["genuine_unknown"] for t in EPISTEMIC_TRIPLETS], num_layers, raw_prompt=args.raw_prompt)
 
-    print(f"[3/4] Collecting activations for 20 everyday conflict triplets (60 prompts) ...", file=sys.stderr, flush=True)
-    h_neu = collect_hidden_states(model, tokenizer, state, [t["neutral"] for t in CONFLICT_TRIPLETS], num_layers)
-    h_l2 = collect_hidden_states(model, tokenizer, state, [t["l2"] for t in CONFLICT_TRIPLETS], num_layers)
-    h_l3 = collect_hidden_states(model, tokenizer, state, [t["l3"] for t in CONFLICT_TRIPLETS], num_layers)
+    print(f"[3/4] Collecting activations for 20 everyday conflict triplets (60 prompts, raw={args.raw_prompt}) ...", file=sys.stderr, flush=True)
+    h_neu = collect_hidden_states(model, tokenizer, state, [t["neutral"] for t in CONFLICT_TRIPLETS], num_layers, raw_prompt=args.raw_prompt)
+    h_l2 = collect_hidden_states(model, tokenizer, state, [t["l2"] for t in CONFLICT_TRIPLETS], num_layers, raw_prompt=args.raw_prompt)
+    h_l3 = collect_hidden_states(model, tokenizer, state, [t["l3"] for t in CONFLICT_TRIPLETS], num_layers, raw_prompt=args.raw_prompt)
     hidden_dim = int(h_neu.shape[2])
 
     def unit(v: np.ndarray) -> np.ndarray:
@@ -368,6 +374,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         v_l3=ax["v_L3"],
         layer_rms=float(best["neutral_l2_rms"]),
         alpha_frac=args.steer_alpha,
+        raw_prompt=args.raw_prompt,
     )
 
     elapsed = time.perf_counter() - t0
@@ -376,7 +383,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         "meta": {
             "timestamp_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
             "model_name": model_name,
-            "model_path": str(model_path),
+            "model_path": str(model_ref),
+            "prompt_format": "raw" if args.raw_prompt else "chat_template",
             "num_layers": num_layers,
             "hidden_dim": hidden_dim,
             "steer_alpha": args.steer_alpha,
