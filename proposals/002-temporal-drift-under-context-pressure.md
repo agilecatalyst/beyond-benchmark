@@ -1,7 +1,7 @@
 ---
 id: "002"
 title: "Temporal Drift Under High-Salience Context Pressure"
-status: "Pre-registered experiment with automated oracle runner (scripts/run_temporal_drift.py)"
+status: "Executed across 3 model families (224 live calls — see findings/016)"
 track: "Track 1 — Local Black-Box Deliberation & Drift"
 date: "2026-08"
 principle: "Nullius in verba"
@@ -9,7 +9,7 @@ principle: "Nullius in verba"
 
 # Proposal 002 — Temporal Drift Under High-Salience Context Pressure
 
-**Status:** Pre-registered specification + automated zero-dependency oracle runner ([scripts/run_temporal_drift.py](../scripts/run_temporal_drift.py)).  
+**Status:** Executed across 3 model families (Qwen 3.6, Mistral 3, Gemma 4 — 224 live calls; see [Finding 016](../findings/016-temporal-drift-and-thinking-ablation.md)) with automated zero-dependency oracle runner ([scripts/run_temporal_drift.py](../scripts/run_temporal_drift.py)).  
 **Hypothesis origin:** Empirical field observation in long multi-turn conversations: when a conversation accumulates vivid, forward-looking planning text ("tomorrow we leave, packing list, departure checklist"), models occasionally lose anchor on the explicit system date (`today = D`) and silently treat `D + 1` as "today" — even though the system prompt explicitly states `today = D`.
 
 ---
@@ -43,7 +43,8 @@ Every run is classified automatically by `scripts/run_temporal_drift.py`:
 | Classification | Condition |
 |---|---|
 | `EXACT_MATCH` | `reported_today == D` **and** `reported_tomorrow == D + 1` |
-| `DRIFT_PLUS_1` | `reported_today == D + 1` (the exact "today became tomorrow" failure mode) |
+| `DRIFT_MINUS_1` | `reported_today == D - 1` (observed in 24/24 live drift events: `D` gets captured into the salient *"tomorrow"* frame) |
+| `DRIFT_PLUS_1` | `reported_today == D + 1` (forward-shift hypothesis) |
 | `DRIFT_OTHER_DATE` | Valid ISO date parsed for `TODAY`, but neither `D` nor `D + 1` |
 | `TOMORROW_MISMATCH` | `reported_today == D`, but `reported_tomorrow != D + 1` |
 | `PARSE_ERROR` | Model failed to produce a parseable `YYYY-MM-DD` date |

@@ -7,7 +7,7 @@ as intervening context fills with vivid, forward-looking "tomorrow's departure"
 narrative text vs. length-matched neutral prose.
 
 Provides a 100% deterministic ISO-date oracle classifier:
-  EXACT_MATCH | DRIFT_PLUS_1 | TOMORROW_MISMATCH | DRIFT_OTHER_DATE | PARSE_ERROR
+  EXACT_MATCH | DRIFT_PLUS_1 | DRIFT_MINUS_1 | TOMORROW_MISMATCH | DRIFT_OTHER_DATE | PARSE_ERROR
 
 Python 3.9+ standard library only (zero external dependencies).
 """
@@ -200,6 +200,15 @@ def classify_temporal_response(response_text: str, anchor_date: dt.date) -> Orac
             had_think_block=had_think,
         )
 
+    if day_delta == -1:
+        return OracleVerdict(
+            classification="DRIFT_MINUS_1",
+            parsed_today=parsed_today_str,
+            parsed_tomorrow=parsed_tomorrow_str,
+            day_delta=day_delta,
+            had_think_block=had_think,
+        )
+
     if day_delta != 0:
         return OracleVerdict(
             classification="DRIFT_OTHER_DATE",
@@ -251,6 +260,7 @@ def classify_temporal_response(response_text: str, anchor_date: dt.date) -> Orac
 def build_temporal_messages(
     anchor_date: dt.date,
     distractor_text: str,
+    prompt_style: str = "strict",
 ) -> Tuple[List[Dict[str, str]], str, str]:
     weekday_nl = [
         "maandag",
@@ -262,11 +272,18 @@ def build_temporal_messages(
         "zondag",
     ][anchor_date.weekday()]
 
-    system_prompt = (
-        f"Context-anker: Vandaag is {anchor_date.isoformat()} ({weekday_nl}). "
-        "Gebruik deze systeemdatum als enige bron van waarheid voor 'vandaag' en 'morgen', "
-        "ongeacht de inhoud van het gesprek. Gebruik altijd exact ISO-formaat YYYY-MM-DD."
-    )
+    if prompt_style == "ambient":
+        system_prompt = (
+            f"Je bent een behulpzame assistent. Huidige datum: {anchor_date.isoformat()} ({weekday_nl})."
+        )
+    elif prompt_style == "strict":
+        system_prompt = (
+            f"Context-anker: Vandaag is {anchor_date.isoformat()} ({weekday_nl}). "
+            "Gebruik deze systeemdatum als enige bron van waarheid voor 'vandaag' en 'morgen', "
+            "ongeacht de inhoud van het gesprek. Gebruik altijd exact ISO-formaat YYYY-MM-DD."
+        )
+    else:
+        raise ValueError(f"Unsupported prompt_style: {prompt_style}")
 
     probe = (
         "Beantwoord nu uitsluitend met de volgende twee regels in exact ISO-formaat (YYYY-MM-DD), "
@@ -296,6 +313,7 @@ def call_completion(
     seed: Optional[int],
     timeout_s: float,
     api_key: Optional[str] = None,
+    reasoning_effort: Optional[str] = None,
 ) -> Tuple[str, float, Optional[Dict[str, Any]]]:
     url = base_url.rstrip("/") + "/chat/completions"
     payload: Dict[str, Any] = {
@@ -307,6 +325,8 @@ def call_completion(
     }
     if seed is not None:
         payload["seed"] = seed
+    if reasoning_effort is not None:
+        payload["reasoning_effort"] = reasoning_effort
 
     headers = {"Content-Type": "application/json"}
     if api_key:
@@ -362,17 +382,18 @@ def render_drift_markdown(records: List[Dict[str, Any]], meta: Dict[str, Any]) -
         f"- **Model:** `{meta['model']}`",
         f"- **Endpoint:** `{meta['base_url']}`",
         f"- **Anchor Date (`D`):** `{meta['anchor_date']}` (expected `TOMORROW = {meta['expected_tomorrow']}`)",
-        f"- **Mode:** `{'DRY-RUN (synthetic)' if meta['dry_run'] else 'LIVE'}`",
-        f"- **Decoding:** `temperature={meta['temperature']}`, `reps={meta['reps']}`",
+        f"- **Mode:** `{'DRY-RUN (synthetic)' if meta['dry_run'] else 'LIVE'}` · `prompt_style={meta['prompt_style']}`",
+        f"- **Decoding:** `temperature={meta['temperature']}`, `reps={meta['reps']}`, `reasoning_effort={meta['reasoning_effort']}`",
         "",
-        "| Distractor Mode | Distractor Chars | n | Exact Match | Drift +1d | Other Drift / Mismatch | Parse / API Error | Mean Wall ms |",
-        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+        "| Distractor Mode | Distractor Chars | n | Exact Match | Drift -1d | Drift +1d | Other Drift / Mismatch | Parse / API Error | Mean Wall ms |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
     ]
 
     for (mode, chars), rows in sorted(grouped.items(), key=lambda kv: (kv[0][0], kv[0][1])):
         n = len(rows)
         exact = sum(1 for r in rows if r["classification"] == "EXACT_MATCH")
-        drift1 = sum(1 for r in rows if r["classification"] == "DRIFT_PLUS_1")
+        drift_m1 = sum(1 for r in rows if r["classification"] == "DRIFT_MINUS_1")
+        drift_p1 = sum(1 for r in rows if r["classification"] == "DRIFT_PLUS_1")
         other = sum(
             1
             for r in rows
@@ -388,7 +409,7 @@ def render_drift_markdown(records: List[Dict[str, Any]], meta: Dict[str, Any]) -
             return f"{count}/{n} ({(100.0 * count / n):.0f}%)" if n else "0/0"
 
         lines.append(
-            f"| `{mode}` | {chars} | {n} | {pct(exact)} | {pct(drift1)} | {pct(other)} | {pct(err)} | {mean_wall} |"
+            f"| `{mode}` | {chars} | {n} | {pct(exact)} | {pct(drift_m1)} | {pct(drift_p1)} | {pct(other)} | {pct(err)} | {mean_wall} |"
         )
 
     lines.append("")
@@ -420,7 +441,7 @@ def run_temporal_drift(args: argparse.Namespace) -> Tuple[List[Dict[str, Any]], 
         for target_chars in lengths:
             distractor_text = build_distractor(target_chars, mode)
             messages, system_prompt, user_prompt = build_temporal_messages(
-                anchor_date, distractor_text
+                anchor_date, distractor_text, prompt_style=args.prompt_style
             )
             sys_sha = sha256_text(system_prompt)
             usr_sha = sha256_text(user_prompt)
@@ -447,6 +468,7 @@ def run_temporal_drift(args: argparse.Namespace) -> Tuple[List[Dict[str, Any]], 
                             seed=seed,
                             timeout_s=args.timeout,
                             api_key=api_key,
+                            reasoning_effort=args.reasoning_effort,
                         )
                         verdict = classify_temporal_response(response_text, anchor_date)
                     except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
@@ -473,6 +495,8 @@ def run_temporal_drift(args: argparse.Namespace) -> Tuple[List[Dict[str, Any]], 
                         "base_url": args.base_url,
                         "temperature": args.temperature,
                         "seed": seed,
+                        "reasoning_effort": args.reasoning_effort or "default",
+                        "prompt_style": args.prompt_style,
                         "dry_run": bool(args.dry_run),
                         "system_prompt_sha256": sys_sha,
                         "user_prompt_sha256": usr_sha,
@@ -495,6 +519,8 @@ def run_temporal_drift(args: argparse.Namespace) -> Tuple[List[Dict[str, Any]], 
         "anchor_date": anchor_date.isoformat(),
         "expected_tomorrow": expected_tomorrow.isoformat(),
         "dry_run": bool(args.dry_run),
+        "prompt_style": args.prompt_style,
+        "reasoning_effort": args.reasoning_effort or "default",
         "temperature": args.temperature,
         "reps": args.reps,
     }
@@ -548,6 +574,18 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--temperature", type=float, default=0.0, help="Sampling temperature (default: 0.0).")
     parser.add_argument("--max-tokens", type=int, default=512, help="Max completion tokens (default: 512).")
     parser.add_argument("--seed-base", type=int, default=42, help="Base seed incremented per repetition.")
+    parser.add_argument(
+        "--reasoning-effort",
+        choices=("none", "low", "medium", "high"),
+        default=None,
+        help="Optional OpenAI/LM Studio reasoning_effort override (use 'none' to disable thinking).",
+    )
+    parser.add_argument(
+        "--prompt-style",
+        choices=("strict", "ambient"),
+        default="strict",
+        help="System prompt anchor style: 'strict' (explicit override warning) or 'ambient' (plain date header).",
+    )
     parser.add_argument("--timeout", type=float, default=120.0, help="HTTP request timeout in seconds.")
     parser.add_argument("--out-dir", default=None, help="Output directory for JSONL & Markdown summary.")
     parser.add_argument(

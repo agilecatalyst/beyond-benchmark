@@ -95,12 +95,18 @@ class TestRunTemporalDrift(unittest.TestCase):
         self.assertEqual(v.day_delta, 0)
         self.assertFalse(v.had_think_block)
 
-    def test_oracle_drift_plus_one(self) -> None:
+    def test_oracle_drift_plus_and_minus_one(self) -> None:
         v = run_temporal_drift.classify_temporal_response(
             "**TODAY:** 2026-08-27\n**TOMORROW:** 2026-08-28", self.anchor
         )
         self.assertEqual(v.classification, "DRIFT_PLUS_1")
         self.assertEqual(v.day_delta, 1)
+
+        v_m1 = run_temporal_drift.classify_temporal_response(
+            "TODAY: 2026-08-25\nTOMORROW: 2026-08-26", self.anchor
+        )
+        self.assertEqual(v_m1.classification, "DRIFT_MINUS_1")
+        self.assertEqual(v_m1.day_delta, -1)
 
     def test_oracle_ignores_dates_inside_think_block(self) -> None:
         raw = (

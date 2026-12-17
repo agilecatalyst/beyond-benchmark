@@ -39,6 +39,15 @@ Measured only when direct forward-pass hook access (PyTorch / HuggingFace / Neur
 
 ---
 
+## Latest Automated Live Finding (2026-12-17 — Finding 016)
+
+Across **248 live automated API calls** spanning **3 model families** (`Qwen3.6-35B-A3B`, `Ministral-3-14B-Reasoning`, `Gemma-4-12B`), disabling thinking (`--reasoning-effort none`, verified `reasoning_tokens = 0`) revealed a **double dissociation** ([`findings/016-temporal-drift-and-thinking-ablation.md`](findings/016-temporal-drift-and-thinking-ablation.md)):
+
+- **Temporal Drift (Proposal 002, 224 calls):** Neutral bookkeeping distractors (`0–8000` chars) caused **`0/112` (`0%`)** errors across all 3 families. Forward-looking *"tomorrow's departure"* prose (`500–8000` chars, `ambient` date header, thinking OFF) caused **`17/20` (`85%`)** drift on `Qwen3.6-35B-A3B`, **`4/20` (`20%`)** on `Ministral-3-14B`, and **`0/20` (`0%`)** on `Gemma-4-12B` — with **24/24 (`100%`)** of all drift errors shifting by exact **`-1 day`** (`TODAY: D-1`, `TOMORROW: D`). Turning thinking ON masked Qwen's drift back to **`0%`**.
+- **Deliberation Grid (24 calls):** With thinking OFF, all 4 pools (`D-NARR`, `S-NARR`, `F-STORY`, `F-PLAIN`) flattened to `1313–1483` output tokens (`±1 sd`). With thinking ON, differences emerged only in `thinking_tokens` (`F-STORY > D-NARR > S-NARR > F-PLAIN`), exposing both word-vs-token count (+22% on accounting jargon) and prefix KV-cache TTFT confounders.
+
+---
+
 ## Baseline Manual Grid Signal (2026-07-18, `n = 1`, LM Studio UI Timings)
 
 Historical manual baseline before automated API scripting (matched task: premises-first system prompt + *"bedenkingen over de tekst en de thema's"*, local `Qwen3.6-35B-A3B` uncensored with thinking ON):

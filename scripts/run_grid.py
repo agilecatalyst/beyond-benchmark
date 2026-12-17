@@ -201,6 +201,7 @@ def call_chat_completion(
     timeout_s: float,
     stream: bool = True,
     api_key: Optional[str] = None,
+    reasoning_effort: Optional[str] = None,
 ) -> CompletionResult:
     url = base_url.rstrip("/") + "/chat/completions"
     payload: Dict[str, Any] = {
@@ -212,6 +213,8 @@ def call_chat_completion(
     }
     if seed is not None:
         payload["seed"] = seed
+    if reasoning_effort is not None:
+        payload["reasoning_effort"] = reasoning_effort
     if stream:
         payload["stream_options"] = {"include_usage": True}
 
@@ -423,7 +426,7 @@ def render_markdown_summary(
         f"- **Model:** `{meta['model']}`",
         f"- **Endpoint:** `{meta['base_url']}`",
         f"- **Mode:** `{'DRY-RUN (synthetic)' if meta['dry_run'] else 'LIVE'}` · `{meta['turn_mode']}`",
-        f"- **Decoding:** `temperature={meta['temperature']}`, `max_tokens={meta['max_tokens']}`, `reps={meta['reps']}`",
+        f"- **Decoding:** `temperature={meta['temperature']}`, `max_tokens={meta['max_tokens']}`, `reps={meta['reps']}`, `reasoning_effort={meta['reasoning_effort']}`",
         f"- **System prompt SHA-256:** `{meta['system_prompt_sha256']}`",
         "",
         "| Condition | Pool | Words | n | Think Tok (mean±sd) | Output Tok (mean±sd) | TTFT ms (mean±sd) | Wall ms (mean±sd) | Tok/s (mean±sd) |",
@@ -501,6 +504,7 @@ def run_grid(args: argparse.Namespace) -> Tuple[List[Dict[str, Any]], str]:
                             timeout_s=args.timeout,
                             stream=False,
                             api_key=api_key,
+                            reasoning_effort=args.reasoning_effort,
                         )
                         msgs = build_messages(
                             stim,
@@ -523,6 +527,7 @@ def run_grid(args: argparse.Namespace) -> Tuple[List[Dict[str, Any]], str]:
                         timeout_s=args.timeout,
                         stream=not args.no_stream,
                         api_key=api_key,
+                        reasoning_effort=args.reasoning_effort,
                     )
                 except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
                     error_msg = f"{type(exc).__name__}: {exc}"
@@ -563,6 +568,7 @@ def run_grid(args: argparse.Namespace) -> Tuple[List[Dict[str, Any]], str]:
                 "temperature": args.temperature,
                 "max_tokens": args.max_tokens,
                 "seed": seed,
+                "reasoning_effort": args.reasoning_effort or "default",
                 "turn_mode": "two-turn" if args.two_turn else "single-turn",
                 "dry_run": bool(args.dry_run),
                 "prompt_tokens": res.prompt_tokens,
@@ -594,6 +600,7 @@ def run_grid(args: argparse.Namespace) -> Tuple[List[Dict[str, Any]], str]:
         "temperature": args.temperature,
         "max_tokens": args.max_tokens,
         "reps": args.reps,
+        "reasoning_effort": args.reasoning_effort or "default",
         "system_prompt_sha256": system_sha,
     }
     summary_md = render_markdown_summary(records, meta)
@@ -645,6 +652,12 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--temperature", type=float, default=0.0, help="Sampling temperature (default: 0.0).")
     parser.add_argument("--max-tokens", type=int, default=4096, help="Max completion tokens (default: 4096).")
     parser.add_argument("--seed-base", type=int, default=42, help="Base seed incremented per repetition.")
+    parser.add_argument(
+        "--reasoning-effort",
+        choices=("none", "low", "medium", "high"),
+        default=None,
+        help="Optional OpenAI/LM Studio reasoning_effort override (use 'none' to disable thinking).",
+    )
     parser.add_argument("--timeout", type=float, default=300.0, help="HTTP request timeout in seconds.")
     parser.add_argument("--no-stream", action="store_true", help="Disable SSE streaming.")
     parser.add_argument("--omit-text", action="store_true", help="Omit raw thinking/output text from JSONL.")
