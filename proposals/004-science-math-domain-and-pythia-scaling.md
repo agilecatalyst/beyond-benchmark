@@ -1,7 +1,7 @@
 ---
 id: "004"
 title: "Science, Math & Pre-Training Scaling: Does L3 Co-Emerge With Formal Reasoning or Require Social Text?"
-status: "Phase 0 & Phase 1 executed (Pythia 70M->1.4B EN ladder — see findings/022); Phase 2 (Math/Coder/Science domain test) ready on operator go"
+status: "Completed — Phase 0 & 1 in findings/022; exact J-Lens in findings/023; Phase 2 Domain Crucible (10 models incl. from-scratch StarCoder2 3B/7B & Qwen2.5 Math/Coder) in findings/024"
 track: "Track 2 — White-Box Activations (Scaling & Domain Specialisation)"
 date: "2026-12-17"
 principle: "Nullius in verba"
@@ -9,7 +9,7 @@ principle: "Nullius in verba"
 
 # Proposal 004 — Wetenschap, Wiskunde & Schaal (`Pythia` Ladder + Domein-kruistest)
 
-> **[STATUS UPDATE 2026-12-17]:** Phase 0 (English hardened OOD set) & Phase 1 (`Pythia 70M → 160M → 410M → 1.4B` + `Qwen2.5-7B Base` EN) zijn uitgevoerd — zie [Finding 022](../findings/022-pythia-scaling-ladder-and-ood-emergence.md) (scherpe schaalsprong op keyword-vrije OOD `L2 vs. L3` tussen `160M` en `410M`: `0.56 → 0.70 → 1.00`!). **Phase 2 (Domein-kruistest Math/Coder/Galactica)** wacht op nieuwe go.
+> **[STATUS UPDATE 2026-12-17 — VOLTOOID]:** Phase 0 & Phase 1 (`Pythia 70M → 1.4B`) staan in [Finding 022](../findings/022-pythia-scaling-ladder-and-ood-emergence.md) + exacte J-Lens in [Finding 023](../findings/023-pythia-exact-jlens-v8-vs-u8-and-live-observatory.md). **Phase 2 (10-modellen Domein-kruistest met `Qwen2.5 1.5B/7B` General/Math/Coder + van-nul-af-aan `StarCoder2 3B/7B`)** is nu volledig uitgevoerd — zie [Finding 024](../findings/024-domain-crucible-math-code-and-from-scratch-starcoder2.md).
 
 ---
 

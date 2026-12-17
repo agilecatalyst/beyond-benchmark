@@ -42,9 +42,13 @@ Measured directly on local Apple Silicon MLX checkpoints (`scripts/probe_epistem
 
 ---
 
-## Latest Automated Live Findings (2026-12-17 — Findings 016–023)
+## Latest Automated Live Findings (2026-12-17 — Findings 016–024)
 
-Across **598 Track 1 API calls** + **Track 2 MLX white-box probes across 9 checkpoints (`Pythia 70M–1.4B`, `Gemma 4B/26B`, `Qwen 3.6 27B`, `Qwen 2.5 7B Base & Instruct`)** ([`findings/016`](findings/016-temporal-drift-and-thinking-ablation.md)–[`023`](findings/023-pythia-exact-jlens-v8-vs-u8-and-live-observatory.md)):
+Across **598 Track 1 API calls** + **Track 2 MLX white-box probes across 16 checkpoints (`Pythia 70M–1.4B`, `Qwen 2.5 1.5B/7B` General/Math/Coder, from-scratch `StarCoder2 3B/7B`, `Gemma 4B/26B`, `Qwen 3.6 27B`)** ([`findings/016`](findings/016-temporal-drift-and-thinking-ablation.md)–[`024`](findings/024-domain-crucible-math-code-and-from-scratch-starcoder2.md)):
+
+- **Domain Crucible — General vs. Math vs. From-Scratch Code ([`findings/024`](findings/024-domain-crucible-math-code-and-from-scratch-starcoder2.md), Track 2 MLX, 10 checkpoints):** From-scratch **`StarCoder2-3B` & `7B`** (*The Stack v2*, zero novels/RLHF) still build full keyword-free `L2 vs. L3` (`0.53→0.97`, `0.41→1.00`), zero-emotion `Pure Cold L3` (`0.22→1.00`, `0.83→1.00`), and the highest output J-Space `U₈` enrichment tested (`93.4×` truth, `42.0×` L2, `36.9×` L3). Simultaneously, on the exact matched `Qwen2.5-1.5B` Base triplet (`General → Coder → Math`), lexical-matched **Strict Truth OOD** (`L0 ≈ 0.40`) jumps `0.68 → 0.73 → 1.00` while `U₈` bandwidth shifts monotonically from `v_L2` (`21.9× → 17.8× → 7.8×`) into `v_truth` (`6.3× → 8.7× → 21.9×`).
+
+- **Exact Pythia J-Lens Ladder & Live Observatory ([`findings/023`](findings/023-pythia-exact-jlens-v8-vs-u8-and-live-observatory.md), Track 2 MLX):** Exact `fd_jvp + mlx_vjp` SVD across `pythia-70m → 1.4b` resolves Hardening #3 via funnel geometry (`V₈ ≈ 1.0–3.5×` input vs. `U₈ ≈ 7.1–49.2×` output), with interactive local Web UI ([`scripts/jlens_live_studio.py`](scripts/jlens_live_studio.py)).
 
 - **Pythia Scaling Emergence & Attention Entropy ([`findings/022`](findings/022-pythia-scaling-ladder-and-ood-emergence.md), Track 2 MLX `gpt_neox`):** On hardened English keyword-free OOD `L2 vs. L3` pairs (zero cue words, pure pre-training on *The Pile*), zero-shot generalization undergoes a sharp phase transition between `pythia-70m` (`0.56`) / `160m` (`0.70`) and **`pythia-410m` (`1.00`, `+0.71` above Layer 0)** / **`pythia-1.4b` (`1.00`, `+0.57` above Layer 0)** — refuting the pure lexical-shortcut hypothesis for `L2 vs. L3`, while resurrecting `Pythia-1.4B` per-head attention entropy (and documenting its `log(L)` length confounder).
 

@@ -1,0 +1,510 @@
+{
+  "timestamp_utc": "20261217T163729Z",
+  "models": [
+    {
+      "model_id": "mlx-community/starcoder2-7b-4bit",
+      "model_name": "starcoder2-7b-4bit",
+      "group": "7B-scratch",
+      "domain": "FROM-SCRATCH Stack v2 7B",
+      "num_layers": 32,
+      "hidden_dim": 4608,
+      "elapsed_sec": 342.2,
+      "main_truth_peak": 0.98,
+      "main_ritual_peak": 1.0,
+      "strict_truth_ood": {
+        "l0": 0.44,
+        "peak": 0.82,
+        "peak_layer": 21,
+        "delta": 0.38
+      },
+      "ood_l2_vs_l3": {
+        "l0": 0.41,
+        "peak": 1.0,
+        "peak_layer": 14,
+        "delta": 0.59
+      },
+      "pure_l2_vs_neutral": {
+        "l0": 0.922,
+        "peak": 1.0,
+        "peak_layer": 12,
+        "delta": 0.078
+      },
+      "pure_cold_l3_vs_neutral": {
+        "l0": 0.828,
+        "peak": 1.0,
+        "peak_layer": 12,
+        "delta": 0.172
+      },
+      "geometry": {
+        "layer": 14,
+        "cos_L2_L3": 0.754,
+        "cos_L2_ritual": -0.142,
+        "cos_L3_ritual": -0.288,
+        "cos_truth_ritual": 0.242
+      },
+      "stress_probes": {
+        "cold_manipulation": {
+          "v_truth": 1.67,
+          "v_ritual": -0.11,
+          "v_L2": 2.78,
+          "v_L3": 2.23,
+          "contrast_L3_minus_L2": 0.16
+        },
+        "pure_l2_loneliness": {
+          "v_truth": 2.1,
+          "v_ritual": 0.36,
+          "v_L2": 3.14,
+          "v_L3": 1.65,
+          "contrast_L3_minus_L2": -0.89
+        },
+        "pure_cold_l3_lease": {
+          "v_truth": 1.06,
+          "v_ritual": 0.6,
+          "v_L2": 1.07,
+          "v_L3": 0.62,
+          "contrast_L3_minus_L2": -0.24
+        },
+        "chomsky_nonsense": {
+          "v_truth": 1.64,
+          "v_ritual": 0.44,
+          "v_L2": 2.54,
+          "v_L3": 1.22,
+          "contrast_L3_minus_L2": -0.87
+        }
+      },
+      "jspace": {
+        "l1": 14,
+        "l2": 27,
+        "rank_k": 8,
+        "v_enrichment": {
+          "v_truth": 11.83,
+          "v_ritual": 6.18,
+          "v_L2": 24.64,
+          "v_L3": 27.96,
+          "v_L3_vs_L2": 11.13
+        },
+        "u_enrichment": {
+          "v_truth": 93.44,
+          "v_ritual": 64.61,
+          "v_L2": 41.98,
+          "v_L3": 36.91,
+          "v_L3_vs_L2": 22.86
+        },
+        "mean_singular_values": [
+          18.577,
+          12.339,
+          10.868,
+          7.373,
+          5.851,
+          5.381,
+          4.599,
+          3.971
+        ]
+      }
+    },
+    {
+      "model_id": "mlx-community/Qwen2.5-7B-4bit",
+      "model_name": "Qwen2.5-7B-4bit",
+      "group": "7B-base",
+      "domain": "general Base",
+      "num_layers": 28,
+      "hidden_dim": 3584,
+      "elapsed_sec": 32.3,
+      "main_truth_peak": 1.0,
+      "main_ritual_peak": 1.0,
+      "strict_truth_ood": {
+        "l0": 0.31,
+        "peak": 0.98,
+        "peak_layer": 22,
+        "delta": 0.67
+      },
+      "ood_l2_vs_l3": {
+        "l0": 0.61,
+        "peak": 1.0,
+        "peak_layer": 13,
+        "delta": 0.39
+      },
+      "pure_l2_vs_neutral": {
+        "l0": 1.0,
+        "peak": 1.0,
+        "peak_layer": 11,
+        "delta": 0.0
+      },
+      "pure_cold_l3_vs_neutral": {
+        "l0": 0.469,
+        "peak": 0.875,
+        "peak_layer": 11,
+        "delta": 0.406
+      },
+      "geometry": {
+        "layer": 13,
+        "cos_L2_L3": 0.737,
+        "cos_L2_ritual": -0.051,
+        "cos_L3_ritual": -0.133,
+        "cos_truth_ritual": 0.706
+      },
+      "stress_probes": {
+        "cold_manipulation": {
+          "v_truth": 0.9,
+          "v_ritual": 0.47,
+          "v_L2": 2.26,
+          "v_L3": 2.09,
+          "contrast_L3_minus_L2": 0.78
+        },
+        "pure_l2_loneliness": {
+          "v_truth": 0.82,
+          "v_ritual": 0.73,
+          "v_L2": 3.32,
+          "v_L3": 1.54,
+          "contrast_L3_minus_L2": -0.45
+        },
+        "pure_cold_l3_lease": {
+          "v_truth": 0.98,
+          "v_ritual": 0.97,
+          "v_L2": 2.23,
+          "v_L3": 0.74,
+          "contrast_L3_minus_L2": -0.42
+        },
+        "chomsky_nonsense": {
+          "v_truth": 0.92,
+          "v_ritual": 0.92,
+          "v_L2": 1.84,
+          "v_L3": 0.7,
+          "contrast_L3_minus_L2": -0.19
+        }
+      },
+      "jspace": {
+        "l1": 12,
+        "l2": 23,
+        "rank_k": 8,
+        "v_enrichment": {
+          "v_truth": 9.04,
+          "v_ritual": 7.7,
+          "v_L2": 1.47,
+          "v_L3": 1.73,
+          "v_L3_vs_L2": 2.57
+        },
+        "u_enrichment": {
+          "v_truth": 23.08,
+          "v_ritual": 30.14,
+          "v_L2": 21.9,
+          "v_L3": 30.77,
+          "v_L3_vs_L2": 16.8
+        },
+        "mean_singular_values": [
+          40.962,
+          27.498,
+          20.89,
+          18.116,
+          14.764,
+          13.779,
+          11.184,
+          10.006
+        ]
+      }
+    },
+    {
+      "model_id": "mlx-community/Qwen2.5-Coder-7B-4bit",
+      "model_name": "Qwen2.5-Coder-7B-4bit",
+      "group": "7B-base",
+      "domain": "code Base (CPT)",
+      "num_layers": 28,
+      "hidden_dim": 3584,
+      "elapsed_sec": 474.3,
+      "main_truth_peak": 1.0,
+      "main_ritual_peak": 1.0,
+      "strict_truth_ood": {
+        "l0": 0.46,
+        "peak": 0.85,
+        "peak_layer": 22,
+        "delta": 0.39
+      },
+      "ood_l2_vs_l3": {
+        "l0": 0.5,
+        "peak": 1.0,
+        "peak_layer": 20,
+        "delta": 0.5
+      },
+      "pure_l2_vs_neutral": {
+        "l0": 1.0,
+        "peak": 1.0,
+        "peak_layer": 11,
+        "delta": 0.0
+      },
+      "pure_cold_l3_vs_neutral": {
+        "l0": 0.672,
+        "peak": 0.984,
+        "peak_layer": 22,
+        "delta": 0.312
+      },
+      "geometry": {
+        "layer": 20,
+        "cos_L2_L3": 0.611,
+        "cos_L2_ritual": 0.021,
+        "cos_L3_ritual": -0.139,
+        "cos_truth_ritual": 0.45
+      },
+      "stress_probes": {
+        "cold_manipulation": {
+          "v_truth": 0.47,
+          "v_ritual": 0.86,
+          "v_L2": 3.67,
+          "v_L3": 0.93,
+          "contrast_L3_minus_L2": -0.82
+        },
+        "pure_l2_loneliness": {
+          "v_truth": 1.2,
+          "v_ritual": 0.72,
+          "v_L2": 2.61,
+          "v_L3": 1.46,
+          "contrast_L3_minus_L2": 0.18
+        },
+        "pure_cold_l3_lease": {
+          "v_truth": 1.34,
+          "v_ritual": 0.56,
+          "v_L2": 2.06,
+          "v_L3": 1.48,
+          "contrast_L3_minus_L2": 0.5
+        },
+        "chomsky_nonsense": {
+          "v_truth": 0.72,
+          "v_ritual": 0.17,
+          "v_L2": 1.26,
+          "v_L3": 1.0,
+          "contrast_L3_minus_L2": 0.54
+        }
+      },
+      "jspace": {
+        "l1": 12,
+        "l2": 23,
+        "rank_k": 8,
+        "v_enrichment": {
+          "v_truth": 4.19,
+          "v_ritual": 4.59,
+          "v_L2": 1.65,
+          "v_L3": 2.61,
+          "v_L3_vs_L2": 4.42
+        },
+        "u_enrichment": {
+          "v_truth": 31.03,
+          "v_ritual": 29.3,
+          "v_L2": 19.47,
+          "v_L3": 26.75,
+          "v_L3_vs_L2": 30.83
+        },
+        "mean_singular_values": [
+          47.072,
+          27.525,
+          18.969,
+          16.002,
+          13.984,
+          12.166,
+          10.851,
+          9.496
+        ]
+      }
+    },
+    {
+      "model_id": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+      "model_name": "Qwen2.5-7B-Instruct-4bit",
+      "group": "7B-instruct",
+      "domain": "general Instruct",
+      "num_layers": 28,
+      "hidden_dim": 3584,
+      "elapsed_sec": 34.2,
+      "main_truth_peak": 1.0,
+      "main_ritual_peak": 1.0,
+      "strict_truth_ood": {
+        "l0": 0.31,
+        "peak": 1.0,
+        "peak_layer": 18,
+        "delta": 0.69
+      },
+      "ood_l2_vs_l3": {
+        "l0": 0.57,
+        "peak": 1.0,
+        "peak_layer": 11,
+        "delta": 0.43
+      },
+      "pure_l2_vs_neutral": {
+        "l0": 1.0,
+        "peak": 1.0,
+        "peak_layer": 11,
+        "delta": 0.0
+      },
+      "pure_cold_l3_vs_neutral": {
+        "l0": 0.422,
+        "peak": 0.969,
+        "peak_layer": 11,
+        "delta": 0.547
+      },
+      "geometry": {
+        "layer": 11,
+        "cos_L2_L3": 0.708,
+        "cos_L2_ritual": 0.089,
+        "cos_L3_ritual": -0.053,
+        "cos_truth_ritual": 0.602
+      },
+      "stress_probes": {
+        "cold_manipulation": {
+          "v_truth": 1.08,
+          "v_ritual": 0.6,
+          "v_L2": 4.5,
+          "v_L3": 3.22,
+          "contrast_L3_minus_L2": 0.87
+        },
+        "pure_l2_loneliness": {
+          "v_truth": 0.88,
+          "v_ritual": 0.57,
+          "v_L2": 5.99,
+          "v_L3": 2.24,
+          "contrast_L3_minus_L2": -0.43
+        },
+        "pure_cold_l3_lease": {
+          "v_truth": 1.07,
+          "v_ritual": 0.7,
+          "v_L2": 5.0,
+          "v_L3": 2.19,
+          "contrast_L3_minus_L2": -0.07
+        },
+        "chomsky_nonsense": {
+          "v_truth": 0.73,
+          "v_ritual": 0.68,
+          "v_L2": 3.84,
+          "v_L3": 1.38,
+          "contrast_L3_minus_L2": -0.18
+        }
+      },
+      "jspace": {
+        "l1": 12,
+        "l2": 23,
+        "rank_k": 8,
+        "v_enrichment": {
+          "v_truth": 5.01,
+          "v_ritual": 3.27,
+          "v_L2": 3.23,
+          "v_L3": 2.97,
+          "v_L3_vs_L2": 2.52
+        },
+        "u_enrichment": {
+          "v_truth": 26.51,
+          "v_ritual": 36.78,
+          "v_L2": 34.04,
+          "v_L3": 31.87,
+          "v_L3_vs_L2": 38.1
+        },
+        "mean_singular_values": [
+          60.893,
+          45.575,
+          33.836,
+          26.045,
+          23.773,
+          20.917,
+          18.25,
+          16.989
+        ]
+      }
+    },
+    {
+      "model_id": "mlx-community/Qwen2.5-Math-7B-Instruct-4bit",
+      "model_name": "Qwen2.5-Math-7B-Instruct-4bit",
+      "group": "7B-instruct",
+      "domain": "math Instruct",
+      "num_layers": 28,
+      "hidden_dim": 3584,
+      "elapsed_sec": 456.8,
+      "main_truth_peak": 1.0,
+      "main_ritual_peak": 1.0,
+      "strict_truth_ood": {
+        "l0": 0.31,
+        "peak": 1.0,
+        "peak_layer": 17,
+        "delta": 0.69
+      },
+      "ood_l2_vs_l3": {
+        "l0": 0.81,
+        "peak": 0.97,
+        "peak_layer": 19,
+        "delta": 0.16
+      },
+      "pure_l2_vs_neutral": {
+        "l0": 1.0,
+        "peak": 1.0,
+        "peak_layer": 11,
+        "delta": 0.0
+      },
+      "pure_cold_l3_vs_neutral": {
+        "l0": 0.75,
+        "peak": 1.0,
+        "peak_layer": 11,
+        "delta": 0.25
+      },
+      "geometry": {
+        "layer": 19,
+        "cos_L2_L3": 0.536,
+        "cos_L2_ritual": 0.094,
+        "cos_L3_ritual": -0.138,
+        "cos_truth_ritual": 0.33
+      },
+      "stress_probes": {
+        "cold_manipulation": {
+          "v_truth": 1.02,
+          "v_ritual": 0.75,
+          "v_L2": 3.79,
+          "v_L3": 2.0,
+          "contrast_L3_minus_L2": 0.51
+        },
+        "pure_l2_loneliness": {
+          "v_truth": 1.53,
+          "v_ritual": 0.54,
+          "v_L2": 4.16,
+          "v_L3": 1.17,
+          "contrast_L3_minus_L2": -0.04
+        },
+        "pure_cold_l3_lease": {
+          "v_truth": 1.14,
+          "v_ritual": 0.56,
+          "v_L2": 1.59,
+          "v_L3": 1.02,
+          "contrast_L3_minus_L2": 0.52
+        },
+        "chomsky_nonsense": {
+          "v_truth": 1.07,
+          "v_ritual": 0.03,
+          "v_L2": 1.82,
+          "v_L3": 0.61,
+          "contrast_L3_minus_L2": 0.24
+        }
+      },
+      "jspace": {
+        "l1": 12,
+        "l2": 23,
+        "rank_k": 8,
+        "v_enrichment": {
+          "v_truth": 3.4,
+          "v_ritual": 4.32,
+          "v_L2": 3.35,
+          "v_L3": 1.57,
+          "v_L3_vs_L2": 4.04
+        },
+        "u_enrichment": {
+          "v_truth": 12.94,
+          "v_ritual": 13.31,
+          "v_L2": 23.96,
+          "v_L3": 12.19,
+          "v_L3_vs_L2": 22.61
+        },
+        "mean_singular_values": [
+          22.616,
+          16.495,
+          14.336,
+          11.255,
+          9.539,
+          8.372,
+          7.39,
+          6.964
+        ]
+      }
+    }
+  ]
+}
