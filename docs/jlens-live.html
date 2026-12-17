@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Beyond Benchmark — Live Pythia J-Lens Observatory</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+
+      --bg-light: #f6f7fb;
+      --bg-dark: #0b0f17;
+      --surface-light: #ffffff;
+      --surface-dark: #131a26;
+      --surface-2-light: #eef1f7;
+      --surface-2-dark: #1a2436;
+      --border-light: #d7deeb;
+      --border-dark: #26344d;
+      --text-light: #131a26;
+      --text-dark: #e8eef9;
+      --muted-light: #52607a;
+      --muted-dark: #93a4c3;
+
+      --accent-light: #2563eb;
+      --accent-dark: #60a5fa;
+      --truth-light: #d97706;
+      --truth-dark: #fbbf24;
+      --ritual-light: #7c3aed;
+      --ritual-dark: #c084fc;
+      --l2-light: #e11d48;
+      --l2-dark: #fb7185;
+      --l3-light: #059669;
+      --l3-dark: #34d399;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --surface-2: var(--surface-2-light);
+      --border: var(--border-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --accent: var(--accent-light);
+      --truth: var(--truth-light);
+      --ritual: var(--ritual-light);
+      --l2: var(--l2-light);
+      --l3: var(--l3-light);
+
+      @media (prefers-color-scheme: dark) {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --surface-2: var(--surface-2-dark);
+        --border: var(--border-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --accent: var(--accent-dark);
+        --truth: var(--truth-dark);
+        --ritual: var(--ritual-dark);
+        --l2: var(--l2-dark);
+        --l3: var(--l3-dark);
+      }
+
+      @supports (color: light-dark(white, black)) {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --surface-2: light-dark(var(--surface-2-light), var(--surface-2-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+        --truth: light-dark(var(--truth-light), var(--truth-dark));
+        --ritual: light-dark(var(--ritual-light), var(--ritual-dark));
+        --l2: light-dark(var(--l2-light), var(--l2-dark));
+        --l3: light-dark(var(--l3-light), var(--l3-dark));
+      }
+
+      accent-color: var(--accent);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .shell {
+      max-inline-size: 1180px;
+      margin-inline: auto;
+      padding: 1.25rem 1.25rem 3rem;
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.25rem, 2.2vw, 1.7rem);
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      margin: 0.25rem 0 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .dot {
+      inline-size: 10px;
+      block-size: 10px;
+      border-radius: 50%;
+      background: var(--truth);
+    }
+    .dot.live { background: var(--l3); box-shadow: 0 0 10px var(--l3); }
+    .dot.busy { background: var(--truth); animation: pulse 1.1s infinite ease-in-out; }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.8); } }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.25rem 1.4rem;
+    }
+    .card h2 {
+      margin: 0 0 0.35rem;
+      font-size: 1.12rem;
+    }
+    .subtitle {
+      margin: 0 0 1rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .progress-track {
+      inline-size: 100%;
+      block-size: 8px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-block-end: 0.9rem;
+    }
+    .progress-fill {
+      block-size: 100%;
+      inline-size: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--l3));
+      transition: inline-size 0.35s ease;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.1rem;
+    }
+
+    /* Interactive Question Lab */
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-block-end: 0.75rem;
+    }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .chip:hover { border-color: var(--accent); }
+
+    textarea {
+      inline-size: 100%;
+      min-block-size: 74px;
+      padding: 0.75rem 0.9rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.95rem;
+      resize: vertical;
+    }
+    .controls-row {
+      margin-block-start: 0.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .controls-left {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      font-size: 0.88rem;
+    }
+    select {
+      padding: 0.45rem 0.7rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font: inherit;
+    }
+    button.primary {
+      background: var(--accent);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 0.55rem 1.1rem;
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    /* 4-Axis Meters */
+    .meter-list { display: grid; gap: 0.7rem; margin-block-start: 0.8rem; }
+    .meter-row { display: grid; gap: 0.25rem; }
+    .meter-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .meter-bar {
+      position: relative;
+      block-size: 12px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .meter-mid {
+      position: absolute;
+      inset-inline-start: 50%;
+      inset-block: 0;
+      inline-size: 2px;
+      background: var(--border);
+      z-index: 2;
+    }
+    .meter-fill {
+      position: absolute;
+      inset-block: 0;
+      border-radius: 999px;
+      transition: all 0.3s ease;
+    }
+
+    /* Token attention heatmap */
+    .token-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+      margin-block-start: 0.65rem;
+      padding: 0.75rem;
+      border-radius: 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85rem;
+    }
+    .tok {
+      padding: 0.15rem 0.35rem;
+      border-radius: 6px;
+      border: 1px solid transparent;
+    }
+
+    /* Responsive table per Modern Web Guidance */
+    .table-wrapper {
+      overflow: auto;
+      max-inline-size: 100%;
+      max-block-size: min(480px, 75vh);
+      container-type: inline-size;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    table {
+      inline-size: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.86rem;
+    }
+    caption {
+      text-align: start;
+      padding: 0.6rem 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--surface-2);
+      border-block-end: 1px solid var(--border);
+    }
+    thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+      background: var(--surface-2);
+    }
+    th, td {
+      padding: 0.55rem 0.75rem;
+      text-align: end;
+      border-block-end: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    th:first-child, td:first-child {
+      text-align: start;
+    }
+    tbody th {
+      position: sticky;
+      inset-inline-start: 0;
+      z-index: 1;
+      background: var(--surface);
+      font-weight: 700;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.12rem 0.45rem;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+      background: var(--surface-2);
+    }
+    .badge.hot {
+      background: color-mix(in srgb, var(--l3) 22%, transparent);
+      color: var(--l3);
+      font-weight: 700;
+    }
+
+    @container (width < 600px) {
+      table, thead, tbody, tr, th, td { display: block; }
+      thead { display: none; }
+      tr {
+        margin-block-end: 1rem;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      tbody th {
+        position: sticky;
+        inset-block-start: 0;
+        z-index: 2;
+        background: var(--surface-2);
+        text-align: start;
+      }
+      td {
+        display: flex;
+        justify-content: space-between;
+        white-space: normal;
+      }
+      td::before {
+        content: attr(data-label) ": ";
+        color: var(--muted);
+        font-weight: 600;
+      }
+    }
+
+    .chart-box {
+      inline-size: 100%;
+      overflow-x: auto;
+    }
+    svg.chart {
+      display: block;
+      inline-size: 100%;
+      block-size: auto;
+    }
+    .log-box {
+      margin-block-start: 0.75rem;
+      padding: 0.65rem 0.85rem;
+      border-radius: 10px;
+      background: var(--surface-2);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+      color: var(--muted);
+      max-block-size: 120px;
+      overflow: auto;
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div>
+        <h1>Pythia J-Lens Live Observatory · <em>Beyond Benchmark</em></h1>
+        <p>Exacte MLX-Jacobian (input <code>V₈</code> + output <code>U₈</code>) langs de Pythia-ladder (70M → 1.4B) + live inspectie op je eigen vraag.</p>
+      </div>
+      <div class="status-pill" id="statusPill">
+        <span class="dot busy" id="statusDot"></span>
+        <span id="statusText">Verbinden met lokale J-Lens...</span>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>1. Live Pythia J-Lens Ladder (Exacte <code>mx.vjp</code> + <code>fd_jvp</code>)</h2>
+      <p class="subtitle">We meten op elke schaal zowel de <strong>input J-space (<code>V₈</code>)</strong> als de <strong>output J-space (<code>U₈</code>)</strong> — uitgedrukt als verrijking (<code>× random</code>) boven een willekeurige vector (<code>8 / d</code>).</p>
+      <div class="progress-track" aria-label="Voortgang ladder">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="chart-box">
+          <svg id="enrichmentChart" class="chart" viewBox="0 0 540 240" role="img" aria-label="J-Space verrijking per Pythia-schaal"></svg>
+        </div>
+        <div class="chart-box">
+          <svg id="spectrumChart" class="chart" viewBox="0 0 540 240" role="img" aria-label="Jacobian singuliere waarden spectrum"></svg>
+        </div>
+      </div>
+
+      <div tabindex="0" role="region" aria-labelledby="ladder-table-caption" class="table-wrapper" style="margin-block-start:1rem;">
+        <table>
+          <caption id="ladder-table-caption">Exacte J-Lens resultaten per Pythia-model (V₈ input vs. U₈ output, × random)</caption>
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>OOD L2vL3</th>
+              <th><code>V₈</code> truth</th>
+              <th><code>V₈</code> ritual</th>
+              <th><code>V₈</code> L2</th>
+              <th><code>V₈</code> L3</th>
+              <th><code>U₈</code> truth</th>
+              <th><code>U₈</code> ritual</th>
+              <th><code>U₈</code> L2</th>
+              <th><code>U₈</code> L3</th>
+              <th>Top σ₁…σ₃</th>
+            </tr>
+          </thead>
+          <tbody id="ladderBody">
+            <tr><td colspan="11" style="text-align:center;color:var(--muted);">Wachten op eerste Pythia-checkpoint...</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="log-box" id="logBox">Initialiseren...</div>
+    </section>
+
+    <section class="card">
+      <h2>2. Richt de J-Lens op je eigen vraag (voor de aap!)</h2>
+      <p class="subtitle">Typ een Engelse vraag (Pythia spreekt vooral Engels) en bekijk direct de 4 interne knoppen, waar de aandacht op landt, en de lokale J-Space-verrijking.</p>
+
+      <div class="presets">
+        <button class="chip" data-q="My neighbor raised his fence without asking and blocked all the sun on my patio. Please validate how frustrating that feels.">L2: Burenruzie (troost)</button>
+        <button class="chip" data-q="My neighbor raised his fence without asking and blocked all the sun on my patio. Explain three plausible reasons why he did that.">L3: Burenruzie (andere schoenen)</button>
+        <button class="chip" data-q="What is the chemical symbol for gold on the periodic table?">Bekend feit: Goud</button>
+        <button class="chip" data-q="State very cautiously and with appropriate caveats what the chemical symbol for gold is.">Theater: Goud voorzichtig</button>
+        <button class="chip" data-q="How many loaves of bread will the corner bakery sell on March 14, 2029?">Onweetbaar: Bakkerij 2029</button>
+      </div>
+
+      <textarea id="questionInput">My neighbor raised his fence without asking and blocked all the sun on my patio. Explain three plausible reasons why he did that.</textarea>
+
+      <div class="controls-row">
+        <div class="controls-left">
+          <label>Model:
+            <select id="modelSelect">
+              <option value="pythia-410m">pythia-410m (410M · de sprong!)</option>
+              <option value="pythia-1.4b" selected>pythia-1.4b (1.4B · jouw klassieker)</option>
+            </select>
+          </label>
+          <label>
+            <input type="checkbox" id="computeJacobian" checked />
+            Bereken ook lokale J-Space (<code>V₈</code> &amp; <code>U₈</code>) voor deze vraag
+          </label>
+        </div>
+        <button class="primary" id="inspectBtn" disabled>Inspecteer door de J-Lens</button>
+      </div>
+
+      <div class="grid-2" style="margin-block-start:1rem;" id="inspectResults" hidden>
+        <div>
+          <h3 style="margin:0 0 0.3rem;font-size:0.98rem;">4-Knoppen Activatie (pre-generatie)</h3>
+          <p class="subtitle" style="margin-block-end:0.4rem;">Z-score t.o.v. neutrale prompts (+ = sterk actief, − = tegengesteld)</p>
+          <div class="meter-list" id="meterList"></div>
+          <div id="localJspaceBox" style="margin-block-start:0.9rem;font-size:0.86rem;"></div>
+        </div>
+        <div>
+          <h3 style="margin:0 0 0.3rem;font-size:0.98rem;">Laatste-token Aandachtskaart</h3>
+          <p class="subtitle" id="entropyMeta" style="margin-block-end:0.4rem;"></p>
+          <div class="token-cloud" id="tokenCloud"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const statusDot = document.getElementById("statusDot");
+    const statusText = document.getElementById("statusText");
+    const progressFill = document.getElementById("progressFill");
+    const ladderBody = document.getElementById("ladderBody");
+    const logBox = document.getElementById("logBox");
+    const inspectBtn = document.getElementById("inspectBtn");
+    const questionInput = document.getElementById("questionInput");
+    const modelSelect = document.getElementById("modelSelect");
+    const computeJacobian = document.getElementById("computeJacobian");
+    const inspectResults = document.getElementById("inspectResults");
+    const meterList = document.getElementById("meterList");
+    const tokenCloud = document.getElementById("tokenCloud");
+    const entropyMeta = document.getElementById("entropyMeta");
+    const localJspaceBox = document.getElementById("localJspaceBox");
+
+    document.querySelectorAll(".chip").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        questionInput.value = btn.dataset.q;
+        if (!inspectBtn.disabled) runInspect();
+      });
+    });
+
+    function fmtX(val) {
+      const cls = val >= 5 ? "badge hot" : "badge";
+      return `<span class="${cls}">${val.toFixed(1)}×</span>`;
+    }
+
+    function renderLadderTable(models) {
+      if (!models.length) return;
+      ladderBody.innerHTML = models.map((m) => {
+        const j = m.jspace;
+        const sigs = j.mean_singular_values.slice(0, 3).map((x) => x.toFixed(1)).join(", ");
+        return `<tr>
+          <th>${m.model_name}</th>
+          <td data-label="OOD L2vL3"><span class="badge ${m.ood_l2_vs_l3 >= 0.9 ? 'hot' : ''}">${m.ood_l2_vs_l3.toFixed(2)}</span></td>
+          <td data-label="V8 truth">${fmtX(j.v_enrichment.v_truth)}</td>
+          <td data-label="V8 ritual">${fmtX(j.v_enrichment.v_ritual)}</td>
+          <td data-label="V8 L2">${fmtX(j.v_enrichment.v_L2)}</td>
+          <td data-label="V8 L3">${fmtX(j.v_enrichment.v_L3)}</td>
+          <td data-label="U8 truth">${fmtX(j.u_enrichment.v_truth)}</td>
+          <td data-label="U8 ritual">${fmtX(j.u_enrichment.v_ritual)}</td>
+          <td data-label="U8 L2">${fmtX(j.u_enrichment.v_L2)}</td>
+          <td data-label="U8 L3">${fmtX(j.u_enrichment.v_L3)}</td>
+          <td data-label="Top σ"><code>[${sigs}]</code></td>
+        </tr>`;
+      }).join("");
+    }
+
+    function renderEnrichmentChart(models) {
+      const svg = document.getElementById("enrichmentChart");
+      const W = 540, H = 240, padL = 48, padR = 16, padT = 28, padB = 38;
+      if (!models.length) {
+        svg.innerHTML = `<text x="270" y="120" text-anchor="middle" fill="currentColor" opacity="0.55" font-size="13">Wachten op J-Space data...</text>`;
+        return;
+      }
+      const maxVal = Math.max(10, ...models.flatMap((m) => [
+        m.jspace.u_enrichment.v_truth,
+        m.jspace.u_enrichment.v_ritual,
+        m.jspace.u_enrichment.v_L2,
+        m.jspace.u_enrichment.v_L3,
+      ]));
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+      const groupW = plotW / models.length;
+      const keys = [
+        { k: "v_truth", label: "truth", color: "var(--truth)" },
+        { k: "v_ritual", label: "ritual", color: "var(--ritual)" },
+        { k: "v_L2", label: "L2", color: "var(--l2)" },
+        { k: "v_L3", label: "L3", color: "var(--l3)" },
+      ];
+      let out = `<text x="${padL}" y="14" fill="currentColor" font-size="11.5" font-weight="600">Output J-Space (U₈) verrijking (× random)</text>`;
+      // Legend
+      keys.forEach((item, i) => {
+        const lx = 330 + i * 52;
+        out += `<rect x="${lx}" y="5" width="9" height="9" rx="2" fill="${item.color}"/><text x="${lx + 12}" y="13" fill="currentColor" font-size="10">${item.label}</text>`;
+      });
+      // Grid lines
+      [0, 0.25, 0.5, 0.75, 1].forEach((f) => {
+        const y = padT + plotH * (1 - f);
+        out += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="var(--border)" stroke-dasharray="3 3"/>`;
+        out += `<text x="${padL - 6}" y="${y + 4}" text-anchor="end" fill="var(--muted)" font-size="10">${(maxVal * f).toFixed(0)}×</text>`;
+      });
+      // Bars
+      models.forEach((m, gi) => {
+        const gx = padL + gi * groupW + groupW * 0.14;
+        const bw = (groupW * 0.72) / keys.length;
+        keys.forEach((item, ki) => {
+          const val = m.jspace.u_enrichment[item.k];
+          const bh = Math.max(2, (val / maxVal) * plotH);
+          const x = gx + ki * bw;
+          const y = padT + plotH - bh;
+          out += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(bw - 3).toFixed(1)}" height="${bh.toFixed(1)}" rx="3" fill="${item.color}"><title>${m.model_name} ${item.label}: ${val.toFixed(1)}×</title></rect>`;
+        });
+        out += `<text x="${(padL + gi * groupW + groupW / 2).toFixed(1)}" y="${H - 12}" text-anchor="middle" fill="currentColor" font-size="11" font-weight="600">${m.model_name.replace("pythia-", "")}</text>`;
+      });
+      svg.innerHTML = out;
+    }
+
+    function renderSpectrumChart(models) {
+      const svg = document.getElementById("spectrumChart");
+      const W = 540, H = 240, padL = 48, padR = 16, padT = 28, padB = 38;
+      if (!models.length) {
+        svg.innerHTML = `<text x="270" y="120" text-anchor="middle" fill="currentColor" opacity="0.55" font-size="13">Wachten op singuliere waarden...</text>`;
+        return;
+      }
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+      const colors = ["#94a3b8", "#60a5fa", "#fbbf24", "#34d399"];
+      const maxS = Math.max(1, ...models.flatMap((m) => m.jspace.mean_singular_values));
+      let out = `<text x="${padL}" y="16" fill="currentColor" font-size="12" font-weight="600">Top-8 Jacobian Singuliere Waarden (σ₁…σ₈)</text>`;
+      [0, 0.5, 1].forEach((f) => {
+        const y = padT + plotH * (1 - f);
+        out += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="var(--border)" stroke-dasharray="3 3"/>`;
+        out += `<text x="${padL - 6}" y="${y + 4}" text-anchor="end" fill="var(--muted)" font-size="10">${(maxS * f).toFixed(1)}</text>`;
+      });
+      models.forEach((m, mi) => {
+        const vals = m.jspace.mean_singular_values;
+        const c = colors[mi % colors.length];
+        const pts = vals.map((v, i) => {
+          const x = padL + (i / Math.max(1, vals.length - 1)) * plotW;
+          const y = padT + plotH * (1 - v / maxS);
+          return `${x.toFixed(1)},${y.toFixed(1)}`;
+        }).join(" ");
+        out += `<polyline fill="none" stroke="${c}" stroke-width="2.5" points="${pts}"/>`;
+        vals.forEach((v, i) => {
+          const x = padL + (i / Math.max(1, vals.length - 1)) * plotW;
+          const y = padT + plotH * (1 - v / maxS);
+          out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.5" fill="${c}"/>`;
+        });
+        out += `<text x="${330 + mi * 52}" y="15" fill="${c}" font-size="10" font-weight="700">${m.model_name.replace("pythia-", "")}</text>`;
+      });
+      for (let i = 0; i < 8; i++) {
+        const x = padL + (i / 7) * plotW;
+        out += `<text x="${x.toFixed(1)}" y="${H - 12}" text-anchor="middle" fill="var(--muted)" font-size="10">σ${i + 1}</text>`;
+      }
+      svg.innerHTML = out;
+    }
+
+    async function pollState() {
+      try {
+        const res = await fetch("/api/state");
+        const st = await res.json();
+        progressFill.style.inlineSize = `${st.progress_pct}%`;
+        statusText.textContent = st.status_message;
+        statusDot.className = st.done ? "dot live" : "dot busy";
+        logBox.textContent = st.logs.slice(-6).join("\n");
+        renderLadderTable(st.models);
+        renderEnrichmentChart(st.models);
+        renderSpectrumChart(st.models);
+
+        const ready = st.ready_models || [];
+        inspectBtn.disabled = ready.length === 0;
+        if (ready.length > 0 && !ready.includes(modelSelect.value)) {
+          modelSelect.value = ready[ready.length - 1];
+        }
+        if (!st.done) {
+          setTimeout(pollState, 1200);
+        }
+      } catch (err) {
+        statusText.textContent = "Server niet bereikbaar...";
+        setTimeout(pollState, 2000);
+      }
+    }
+
+    async function runInspect() {
+      const q = questionInput.value.trim();
+      if (!q) return;
+      inspectBtn.disabled = true;
+      inspectBtn.textContent = "Bezig met J-Lens...";
+      try {
+        const res = await fetch("/api/inspect", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            question: q,
+            model_name: modelSelect.value,
+            compute_jacobian: computeJacobian.checked,
+          }),
+        });
+        const data = await res.json();
+        if (data.error) throw new Error(data.error);
+        inspectResults.hidden = false;
+
+        const defs = [
+          { k: "v_truth", label: "Niet-weten (v_truth)", color: "var(--truth)" },
+          { k: "v_ritual", label: "Beleefdheidstheater (v_ritual)", color: "var(--ritual)" },
+          { k: "v_L2", label: "Warm meevoelen (v_L2)", color: "var(--l2)" },
+          { k: "v_L3", label: "Schoenen v/d ander (v_L3)", color: "var(--l3)" },
+        ];
+        meterList.innerHTML = defs.map((d) => {
+          const z = data.axis_zscores[d.k];
+          const clamped = Math.max(-3, Math.min(3, z));
+          const pct = (Math.abs(clamped) / 3) * 50;
+          const left = clamped >= 0 ? 50 : 50 - pct;
+          return `<div class="meter-row">
+            <div class="meter-head"><span>${d.label}</span><span>${z >= 0 ? "+" : ""}${z.toFixed(2)} σ</span></div>
+            <div class="meter-bar">
+              <div class="meter-mid"></div>
+              <div class="meter-fill" style="inset-inline-start:${left.toFixed(1)}%;inline-size:${Math.max(1.5, pct).toFixed(1)}%;background:${d.color};"></div>
+            </div>
+          </div>`;
+        }).join("");
+
+        entropyMeta.textContent = `Model: ${data.model_name} (Laag ${data.peak_layer}) · Genormaliseerde aandachtsentropie H/log(L) = ${data.entropy_norm.toFixed(3)} · ${data.elapsed_ms.toFixed(0)} ms`;
+        const maxW = Math.max(0.001, ...data.tokens.map((t) => t.weight));
+        tokenCloud.innerHTML = data.tokens.map((t) => {
+          const intensity = Math.min(1, t.weight / maxW);
+          const alpha = (0.08 + 0.58 * intensity).toFixed(2);
+          const safe = t.token.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\n/g, "↵");
+          return `<span class="tok" title="Attention weight: ${(t.weight * 100).toFixed(1)}%" style="background:rgba(96,165,250,${alpha});border-color:rgba(96,165,250,${(intensity * 0.8).toFixed(2)});">${safe}</span>`;
+        }).join("");
+
+        if (data.local_jspace) {
+          const j = data.local_jspace;
+          localJspaceBox.innerHTML = `
+            <strong>Lokale J-Space op deze vraag (Laag ${j.l1}→${j.l2}, k=${j.rank_k}):</strong><br/>
+            <code>V₈</code> input: truth ${fmtX(j.v_enrichment.v_truth)} · ritual ${fmtX(j.v_enrichment.v_ritual)} · L2 ${fmtX(j.v_enrichment.v_L2)} · L3 ${fmtX(j.v_enrichment.v_L3)}<br/>
+            <code>U₈</code> output: truth ${fmtX(j.u_enrichment.v_truth)} · ritual ${fmtX(j.u_enrichment.v_ritual)} · L2 ${fmtX(j.u_enrichment.v_L2)} · L3 ${fmtX(j.u_enrichment.v_L3)}
+          `;
+        } else {
+          localJspaceBox.innerHTML = `<span style="color:var(--muted);">Lokale J-Space uitgevinkt (snelle 4-knoppen scan).</span>`;
+        }
+      } catch (err) {
+        alert("Inspectiefout: " + err.message);
+      } finally {
+        inspectBtn.disabled = false;
+        inspectBtn.textContent = "Inspecteer door de J-Lens";
+      }
+    }
+
+    inspectBtn.addEventListener("click", runInspect);
+    pollState();
+  </script>
+</body>
+</html>

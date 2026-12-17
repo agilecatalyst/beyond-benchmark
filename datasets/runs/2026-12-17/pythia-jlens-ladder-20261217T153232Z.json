@@ -1,0 +1,153 @@
+{
+  "timestamp_utc": "2026-12-17T15:32:32Z",
+  "models": [
+    {
+      "model_name": "pythia-70m",
+      "model_ref": "EleutherAI/pythia-70m",
+      "num_layers": 6,
+      "hidden_dim": 512,
+      "peak_layer": 3,
+      "ood_l2_vs_l3": 0.56,
+      "elapsed_sec": 1.4,
+      "jspace": {
+        "l1": 2,
+        "l2": 5,
+        "rank_k": 8,
+        "random_baseline": 0.015625,
+        "v_enrichment": {
+          "v_truth": 1.16,
+          "v_ritual": 1.1,
+          "v_L2": 1.38,
+          "v_L3": 1.54
+        },
+        "u_enrichment": {
+          "v_truth": 7.69,
+          "v_ritual": 33.52,
+          "v_L2": 7.93,
+          "v_L3": 18.63
+        },
+        "mean_singular_values": [
+          187.525,
+          108.444,
+          60.828,
+          41.501,
+          18.869,
+          13.542,
+          9.507,
+          6.435
+        ]
+      }
+    },
+    {
+      "model_name": "pythia-160m",
+      "model_ref": "EleutherAI/pythia-160m",
+      "num_layers": 12,
+      "hidden_dim": 768,
+      "peak_layer": 8,
+      "ood_l2_vs_l3": 0.7,
+      "elapsed_sec": 1.6,
+      "jspace": {
+        "l1": 5,
+        "l2": 10,
+        "rank_k": 8,
+        "random_baseline": 0.010417,
+        "v_enrichment": {
+          "v_truth": 1.77,
+          "v_ritual": 1.63,
+          "v_L2": 2.79,
+          "v_L3": 1.78
+        },
+        "u_enrichment": {
+          "v_truth": 6.15,
+          "v_ritual": 28.11,
+          "v_L2": 6.54,
+          "v_L3": 8.76
+        },
+        "mean_singular_values": [
+          12.212,
+          11.076,
+          7.843,
+          5.581,
+          4.854,
+          4.219,
+          3.722,
+          3.55
+        ]
+      }
+    },
+    {
+      "model_name": "pythia-410m",
+      "model_ref": "EleutherAI/pythia-410m",
+      "num_layers": 24,
+      "hidden_dim": 1024,
+      "peak_layer": 16,
+      "ood_l2_vs_l3": 1.0,
+      "elapsed_sec": 3.9,
+      "jspace": {
+        "l1": 10,
+        "l2": 20,
+        "rank_k": 8,
+        "random_baseline": 0.007812,
+        "v_enrichment": {
+          "v_truth": 2.6,
+          "v_ritual": 1.2,
+          "v_L2": 2.33,
+          "v_L3": 0.99
+        },
+        "u_enrichment": {
+          "v_truth": 11.4,
+          "v_ritual": 23.76,
+          "v_L2": 22.68,
+          "v_L3": 8.74
+        },
+        "mean_singular_values": [
+          11.081,
+          5.962,
+          4.736,
+          3.753,
+          2.924,
+          2.567,
+          1.725,
+          1.37
+        ]
+      }
+    },
+    {
+      "model_name": "pythia-1.4b",
+      "model_ref": "EleutherAI/pythia-1.4b",
+      "num_layers": 24,
+      "hidden_dim": 2048,
+      "peak_layer": 12,
+      "ood_l2_vs_l3": 1.0,
+      "elapsed_sec": 10.5,
+      "jspace": {
+        "l1": 10,
+        "l2": 20,
+        "rank_k": 8,
+        "random_baseline": 0.003906,
+        "v_enrichment": {
+          "v_truth": 3.02,
+          "v_ritual": 3.49,
+          "v_L2": 2.02,
+          "v_L3": 1.67
+        },
+        "u_enrichment": {
+          "v_truth": 24.22,
+          "v_ritual": 49.23,
+          "v_L2": 21.85,
+          "v_L3": 7.12
+        },
+        "mean_singular_values": [
+          10.707,
+          8.579,
+          5.198,
+          4.387,
+          3.984,
+          3.435,
+          2.899,
+          2.603
+        ]
+      }
+    }
+  ]
+}
