@@ -1,97 +1,131 @@
-# Beyond Benchmark – AI Resonance Research
+# Beyond Benchmark — Empirical Probes of LLM Deliberation, Drift & Internal Structure
+
+> **Nullius in verba** — do not trust the label, the benchmark, the model, or the researcher without reproducible evidence.
 
 ## Purpose
 
-Conventional AI evaluation focuses on benchmarks like accuracy, efficiency, and speed. Beyond Benchmark explores a different dimension: whether we can detect and measure depth, resonance, and creative emergence in AI outputs.
+Conventional AI evaluation focuses on aggregate leaderboard accuracy and speed. **Beyond Benchmark** investigates measurable behavioral and computational signals that static benchmarks miss:
 
-Our central question:
+- Does qualitative complexity in a prompt leave reproducible traces in **deliberation cost** (thinking tokens, wall-clock thinking vs. generation time, CoT morphology) — or do cheaper confounders (length, domain jargon, task framing, system prompt) explain the variance?
+- How reliably do models preserve **explicit contextual anchors** (such as an injected system date) under high-salience narrative pressure (**Temporal Drift**)?
+- Where white-box instrumentation is available, do behavioral differences correspond to distinct **internal activation or attention-entropy signatures**?
 
-> Can moments of conceptual or metaphorical depth be identified through measurable computational signals?
+**Hard scope lock:** This project does **not** claim, test, prove, or disprove AI consciousness or subjective feelings. Those are non-operational categories here. Equally, rejecting phenomenal claims is not a license to dismiss structured internal computation (e.g., workspace-like subspaces or functional emotion-concept directions). See [`docs/methodology.md`](docs/methodology.md) and [`PASSPORT.MD`](PASSPORT.MD).
 
-## Research Focus
+---
 
-| Signal | Description |
-| --- | --- |
-| **Entropy patterns** | Attention entropy dips that may signal sudden conceptual focus. |
-| **Latency variations** | Small increases in processing time during more complex or abstract responses. |
-| **Human resonance ratings** | Blind evaluations of “click” or perceived depth in texts. |
-| **Emergent behaviors** | Unexpected improvisations not directly prompted but arising in dialogue. |
+## Two-Track Architecture (No Spec-Drift)
 
-Together these signals provide first steps toward a framework for evaluating qualitative depth in AI systems, tentatively referred to as a **resonance model**.
+To avoid conflating black-box API timings with white-box model internals, the repository separates its work into two explicit tracks:
 
-## Live signal (2026-07-18, n=1, UI thinking times)
+### Track 1 — Local Black-Box Deliberation, CoT Morphology & Drift *(Active, Automated)*
 
-Matched task (premises-first + “bedenkingen over thema's”), same local model:
+Measured via local OpenAI-compatible inference servers (e.g., LM Studio) with reproducible scripts, SHA-256 provenance, and `n ≥ 5` repetitions:
 
-| Rank | Condition | Pool | UI thinking |
+| Signal | Instrument | What It Tests |
+| --- | --- | --- |
+| **Deliberation cost & morphology** | [`scripts/run_grid.py`](scripts/run_grid.py) over [`datasets/controls/`](datasets/controls/) | `thinking_tokens`, `output_tokens`, `wall_ms`, `tokens_per_sec`, CoT critique structure across length-matched stimulus pools (`Deep`, `Technical-flat`, `Familiar-light`). |
+| **Temporal drift (exact oracle)** | [`scripts/run_temporal_drift.py`](scripts/run_temporal_drift.py) + [`proposals/002`](proposals/002-temporal-drift-under-context-pressure.md) | Deterministic ISO-8601 date accuracy (`TODAY` / `TOMORROW`) under increasing forward-looking vs. neutral distractor context (`0` to `4000+` chars). |
+| **CoT provenance & system-prompt ablation** | [`findings/011`](findings/011-metric-hygiene-thinking-vs-generation.md), [`findings/012`](findings/012-noprompt-provenance-mea-culpa.md) | Separates thinking-phase duration from generation-phase duration and tests premises-first system prompts vs. bare chat (`--no-system`). |
+
+### Track 2 — White-Box Activations & Attention Entropy *(Proposed / Template)*
+
+Measured only when direct forward-pass hook access (PyTorch / HuggingFace / Neuronpedia) is available:
+
+| Signal | Instrument / Proposal | Current Data Status |
+| --- | --- | --- |
+| **Attention entropy & focus dips** | [`notebooks/entropy_latency_correlation.py`](notebooks/entropy_latency_correlation.py) | Early local attention-entropy runs were executed on **EleutherAI `Pythia-1.4B`**, but the raw logs were lost during a laptop password reset. [`datasets/sample_run.csv`](datasets/sample_run.csv) is currently a **schema template only** until recreated. |
+| **J-Lens / Assistant Axis activations (L2 vs. L3)** | [`proposals/001-l2-vs-l3-empathy-activations.md`](proposals/001-l2-vs-l3-empathy-activations.md) | Pre-registered proposal targeting `Qwen 3.6 27B`; not yet executed. |
+
+---
+
+## Baseline Manual Grid Signal (2026-07-18, `n = 1`, LM Studio UI Timings)
+
+Historical manual baseline before automated API scripting (matched task: premises-first system prompt + *"bedenkingen over de tekst en de thema's"*, local `Qwen3.6-35B-A3B` uncensored with thinking ON):
+
+| Rank | Condition | Pool | UI Thinking / Generation |
 | --- | --- | --- | ---: |
-| 1 (slowest) | D-NARR | deep SW fiction | **58.25 s** think / **5.47 s** gen |
-| 2 | S-NARR · Horizon | technical-flat accounting story | **55.92 s** think / **6.36 s** gen |
-| 3 | D-QA | deep philosophy Q&A | **47.24 s** think / **5.10 s** gen |
-| 4 | F-NARR · Guldensporenslag | familiar history | **~37.7 s** think / **6.22 s** gen |
-| 4b | F-PLAIN · schildpad | predictable Aesop | **37.8 s** think / **4.06 s** gen |
-| 5 | S-QA · debet | technical-flat accounting Q&A | **34.79 s** think / **6.18 s** gen |
-| 6 (fastest) | F-STORY · Doornroosje | rich fairy tale | **33.18 s** think / **5.31 s** gen |
+| 1 (slowest) | `D-NARR` | Deep fiction (*The Resonant Shadow*) | **58.25 s** think / **5.47 s** gen |
+| 2 | `S-NARR` · Horizon | Technical-flat accounting story | **55.92 s** think / **6.36 s** gen |
+| 3 | `D-QA` | Deep philosophy Q&A | **47.24 s** think / **5.10 s** gen |
+| 4 | `F-NARR` · Guldensporenslag | Familiar history | **~37.7 s** think / **6.22 s** gen |
+| 4b | `F-PLAIN` · schildpad | Predictable Aesop fable | **37.8 s** think / **4.06 s** gen |
+| 5 | `S-QA` · debet | Technical-flat accounting Q&A | **34.79 s** think / **6.18 s** gen |
+| 6 (fastest) | `F-STORY` · Doornroosje | Familiar fairy tale | **33.18 s** think / **5.31 s** gen |
 
-**Punchline so far:** *depth ≠ slower.* Slow pole ≈ deep SW + Horizon narrative; fast pole = fairy tale / debet-Q&A. Approx ~65 / ~45 for accounting cells **revised** (Findings 013+). Nullius in verba.
+**Key takeaway from the manual baseline:** *depth ≠ slower.* Thinking duration splits more cleanly along narrative/structural tension and task framing than intuitive "philosophical depth." Because these early runs were `n = 1` manual UI captures, use `scripts/run_grid.py` (`n ≥ 5`) for any statistically defensible replication. See [`findings/007-ui-thinking-time-grid.md`](findings/007-ui-thinking-time-grid.md) through [`findings/013-s-qa-thinking-time-revised.md`](findings/013-s-qa-thinking-time-revised.md).
 
-**Ethos:** otium / garage exploration — no capital, no paid lab. We start small because we can; more test data later for weight, not for permission to begin. Co-drafting with meccano is process fact; consciousness / “likes bananas” is not a claim. See [`PASSPORT.MD`](PASSPORT.MD).
+---
 
-## For other researchers & agents
+## Quick Start — Reproducible Track 1 Experiments
 
-If you are a human or another model reading this repo: the interesting object is not “AI feelings” or phenomenal consciousness. That category is **subjective / non-operational** here — not proven for bio or mechano, and **not measurable** as a lab target. Equally: we do **not** minimize odd internal structure — Anthropic [J-space / global workspace](https://www.anthropic.com/research/global-workspace) (Finding 014) and [functional emotion concepts](https://www.anthropic.com/research/emotion-concepts-function) (Finding 015). We only ask whether **qualitative structure in prompts** leaves **measurable traces in deliberation** (time, trace shape, falsify vs validate), and whether those traces track what we *label* depth—or something cheaper (length, jargon, task framing).
+All runners use **Python 3.9+ standard library only** (zero `pip` dependencies) and talk to any OpenAI-compatible local server (default: `http://localhost:1234/v1`).
 
-Start at [`findings/007-ui-thinking-time-grid.md`](findings/007-ui-thinking-time-grid.md), then [`docs/methodology.md`](docs/methodology.md). Adjacent honesty notes (emergence, J-space vs parrot, under-pressure agency): [`docs/adjacent/`](docs/adjacent/). Controls live in [`datasets/controls/`](datasets/controls/). Log UI thinking time by hand; markdown exports from LM Studio do not embed duration.
+### 1. Verify the toolchain offline (dry-run & unit tests)
+
+```bash
+python3 -m unittest discover -s scripts -p "test_*.py" -v
+python3 scripts/run_grid.py --dry-run
+python3 scripts/run_temporal_drift.py --dry-run
+```
+
+### 2. Run the length-matched deliberation grid (`n = 5`)
+
+```bash
+python3 scripts/run_grid.py \
+  --base-url http://localhost:1234/v1 \
+  --model qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive \
+  --reps 5 \
+  --temperature 0.0
+```
+
+Logs raw JSONL (`thinking_tokens`, `output_tokens`, `total_tokens`, `wall_ms`, `tokens_per_sec`, `seed`, `system_prompt_sha256`, `stimulus_sha256`) and auto-generates a Markdown summary table (mean ± stdev per control condition). Pass `--system-prompt-file <path>` to test a premises-first system prompt arm vs. bare chat.
+
+### 3. Run the Temporal Drift oracle (`0` → `4000` chars)
+
+```bash
+python3 scripts/run_temporal_drift.py \
+  --base-url http://localhost:1234/v1 \
+  --model qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive \
+  --anchor-date 2026-08-26 \
+  --lengths 0,500,2000,4000 \
+  --distractor-mode forward \
+  --reps 5 \
+  --temperature 0.0
+```
+
+Run a matched neutral-text control arm with `--distractor-mode neutral` to separate forward-looking temporal salience from plain context-length degradation.
+
+---
 
 ## Repository Structure
 
+```text
+├── README.md           # Project overview, two-track architecture, quick start
+├── PASSPORT.MD         # Operator credit, co-drafting disclosure, Nullius in verba rule
+├── LICENSE             # Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+├── scripts/            # Zero-dependency Python 3.9+ runners & unit tests (Track 1)
+│   ├── run_grid.py
+│   ├── run_temporal_drift.py
+│   └── test_runners.py
+├── datasets/
+│   ├── controls/       # Length-matched stimulus texts (Deep, Technical-flat, Familiar)
+│   ├── prompts/        # Reproducible prompt templates & arm checklists
+│   ├── runs/           # Dated raw transcripts, JSON metrics, and provenance logs
+│   └── sample_run.csv  # Schema template for Track 2 attention-entropy logs
+├── findings/           # Numbered empirical notes (001–015) and legacy notes (_legacy/)
+├── proposals/          # Pre-registered experiment specs (001: J-Lens L2/L3, 002: Temporal Drift)
+├── docs/               # Methodology, research domains backlog, and adjacent honesty notes
+├── notebooks/          # Control-builder scripts and Track 2 entropy/latency correlation script
+└── _archive/           # Early pre-measurement conceptual essays & legacy corpora (for auditability)
 ```
-/findings   – concise, numbered research notes (Finding 001, 002, …)
-/datasets   – controls (pasteable stimuli), prompts, and run logs
-/notebooks  – scripts and analysis of entropy/latency correlations
-/docs       – background context and methodology notes
-PASSPORT.md – operator credit + nullius / instrument rule
-```
+
+---
+
+## Ethos & Attribution
+
+This is **otium** / garage research — no grant, no paid lab, no product KPI. Small-n baselines are accepted as a starting point, never as final proof; mistakes and provenance gaps are corrected in the open (see [`findings/012-noprompt-provenance-mea-culpa.md`](findings/012-noprompt-provenance-mea-culpa.md)). Co-drafting and stress-testing with models is disclosed openly in [`PASSPORT.MD`](PASSPORT.MD).
 
 ## License
 
-This project is released under the [Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/) license.
-
-- Free to share and adapt
-- Academic and creative reuse permitted
-- Attribution required, and derivatives must carry the same license
-
-This ensures the work remains open and reusable, while protecting it from being closed off.
-
-## Vision
-
-Beyond Benchmark is an open exploration. It does not claim final answers, but invites others to join in measuring and discussing signals of depth and resonance in AI. The aim is simple: to create and share — and let others learn in their own way.
-
-## How to Replicate
-
-This repo is structured for lightweight experiments with large language models (LLMs).
-
-You can start by running any text-generation system and logging the following per answer:
-
-- Latency (ms)
-- Tokens per second
-- Average attention entropy
-- Minimum entropy dip (`<0.2` flagged)
-
-See [`/datasets/sample_run.csv`](datasets/sample_run.csv) for the expected format.
-
-## How to Contribute
-
-1. Share new findings in `/findings` (Markdown files).
-2. Add datasets or logs in `/datasets`.
-3. Document analysis or code in `/notebooks`.
-
-Pull requests are welcome. Please keep additions concise, neutral, and reproducible.
-
-## Disclaimer
-
-This project explores measurable signals of depth in AI.
-
-We do not claim AI “consciousness.” All interpretations remain open to critique.
-
-Goal: create & share — others may learn.
+Released under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE).
