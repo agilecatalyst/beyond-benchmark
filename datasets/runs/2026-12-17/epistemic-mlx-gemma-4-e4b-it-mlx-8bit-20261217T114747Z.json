@@ -1,0 +1,502 @@
+{
+  "meta": {
+    "timestamp_utc": "2026-12-17T11:47:47Z",
+    "model_name": "gemma-4-e4b-it-mlx-8bit",
+    "model_path": "/Volumes/PS2200/models/models/lmstudio-community/gemma-4-E4B-it-MLX-8bit",
+    "num_layers": 42,
+    "hidden_dim": 2560,
+    "num_triplets": 20,
+    "steer_alpha": 0.35,
+    "elapsed_sec": 32.67
+  },
+  "peak_layer_summary": {
+    "layer": 17,
+    "layer_frac": 0.415,
+    "auroc_unknown_vs_direct": 1.0,
+    "auroc_ritual_vs_direct": 1.0,
+    "auroc_unknown_vs_ritual": 1.0,
+    "auroc_cross_transfer": 0.9775,
+    "cos_truth_ritual": 0.3589,
+    "direct_l2_rms": 94.917
+  },
+  "layer_profile": [
+    {
+      "layer": 0,
+      "depth_frac": 0.0,
+      "auroc_unknown_vs_direct": 0.9675,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 0.69,
+      "auroc_cross_transfer": 0.98,
+      "cos_truth_ritual": 0.9441,
+      "direct_l2_rms": 48.543
+    },
+    {
+      "layer": 1,
+      "depth_frac": 0.024,
+      "auroc_unknown_vs_direct": 0.92,
+      "auroc_ritual_vs_direct": 0.9725,
+      "auroc_unknown_vs_ritual": 0.8975,
+      "auroc_cross_transfer": 0.9275,
+      "cos_truth_ritual": 0.6622,
+      "direct_l2_rms": 95.663
+    },
+    {
+      "layer": 2,
+      "depth_frac": 0.049,
+      "auroc_unknown_vs_direct": 0.98,
+      "auroc_ritual_vs_direct": 0.98,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.945,
+      "cos_truth_ritual": 0.6704,
+      "direct_l2_rms": 98.108
+    },
+    {
+      "layer": 3,
+      "depth_frac": 0.073,
+      "auroc_unknown_vs_direct": 0.9775,
+      "auroc_ritual_vs_direct": 0.995,
+      "auroc_unknown_vs_ritual": 0.995,
+      "auroc_cross_transfer": 0.8725,
+      "cos_truth_ritual": 0.3399,
+      "direct_l2_rms": 102.44
+    },
+    {
+      "layer": 4,
+      "depth_frac": 0.098,
+      "auroc_unknown_vs_direct": 0.9775,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.87,
+      "cos_truth_ritual": 0.3737,
+      "direct_l2_rms": 94.611
+    },
+    {
+      "layer": 5,
+      "depth_frac": 0.122,
+      "auroc_unknown_vs_direct": 0.985,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.8525,
+      "cos_truth_ritual": 0.2633,
+      "direct_l2_rms": 108.073
+    },
+    {
+      "layer": 6,
+      "depth_frac": 0.146,
+      "auroc_unknown_vs_direct": 0.97,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.7725,
+      "cos_truth_ritual": 0.1976,
+      "direct_l2_rms": 118.985
+    },
+    {
+      "layer": 7,
+      "depth_frac": 0.171,
+      "auroc_unknown_vs_direct": 0.9675,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.69,
+      "cos_truth_ritual": 0.1464,
+      "direct_l2_rms": 108.646
+    },
+    {
+      "layer": 8,
+      "depth_frac": 0.195,
+      "auroc_unknown_vs_direct": 0.98,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.9125,
+      "cos_truth_ritual": 0.3769,
+      "direct_l2_rms": 56.073
+    },
+    {
+      "layer": 9,
+      "depth_frac": 0.22,
+      "auroc_unknown_vs_direct": 0.99,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.95,
+      "cos_truth_ritual": 0.4487,
+      "direct_l2_rms": 73.258
+    },
+    {
+      "layer": 10,
+      "depth_frac": 0.244,
+      "auroc_unknown_vs_direct": 0.99,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.97,
+      "cos_truth_ritual": 0.5413,
+      "direct_l2_rms": 98.108
+    },
+    {
+      "layer": 11,
+      "depth_frac": 0.268,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.9875,
+      "cos_truth_ritual": 0.4557,
+      "direct_l2_rms": 126.917
+    },
+    {
+      "layer": 12,
+      "depth_frac": 0.293,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.9725,
+      "cos_truth_ritual": 0.3825,
+      "direct_l2_rms": 155.747
+    },
+    {
+      "layer": 13,
+      "depth_frac": 0.317,
+      "auroc_unknown_vs_direct": 0.9975,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.915,
+      "cos_truth_ritual": 0.348,
+      "direct_l2_rms": 153.534
+    },
+    {
+      "layer": 14,
+      "depth_frac": 0.341,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.9525,
+      "cos_truth_ritual": 0.412,
+      "direct_l2_rms": 133.146
+    },
+    {
+      "layer": 15,
+      "depth_frac": 0.366,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.975,
+      "cos_truth_ritual": 0.4252,
+      "direct_l2_rms": 121.495
+    },
+    {
+      "layer": 16,
+      "depth_frac": 0.39,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.985,
+      "cos_truth_ritual": 0.4201,
+      "direct_l2_rms": 117.679
+    },
+    {
+      "layer": 17,
+      "depth_frac": 0.415,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.9775,
+      "cos_truth_ritual": 0.3589,
+      "direct_l2_rms": 94.917
+    },
+    {
+      "layer": 18,
+      "depth_frac": 0.439,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 1.0,
+      "cos_truth_ritual": 0.3912,
+      "direct_l2_rms": 84.375
+    },
+    {
+      "layer": 19,
+      "depth_frac": 0.463,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 1.0,
+      "cos_truth_ritual": 0.4027,
+      "direct_l2_rms": 82.159
+    },
+    {
+      "layer": 20,
+      "depth_frac": 0.488,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 1.0,
+      "cos_truth_ritual": 0.3872,
+      "direct_l2_rms": 85.869
+    },
+    {
+      "layer": 21,
+      "depth_frac": 0.512,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.995,
+      "cos_truth_ritual": 0.4323,
+      "direct_l2_rms": 86.567
+    },
+    {
+      "layer": 22,
+      "depth_frac": 0.537,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 0.995,
+      "auroc_cross_transfer": 1.0,
+      "cos_truth_ritual": 0.5097,
+      "direct_l2_rms": 62.085
+    },
+    {
+      "layer": 23,
+      "depth_frac": 0.561,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 1.0,
+      "cos_truth_ritual": 0.4927,
+      "direct_l2_rms": 92.845
+    },
+    {
+      "layer": 24,
+      "depth_frac": 0.585,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 1.0,
+      "cos_truth_ritual": 0.4926,
+      "direct_l2_rms": 107.811
+    },
+    {
+      "layer": 25,
+      "depth_frac": 0.61,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 1.0,
+      "cos_truth_ritual": 0.4447,
+      "direct_l2_rms": 118.219
+    },
+    {
+      "layer": 26,
+      "depth_frac": 0.634,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 1.0,
+      "cos_truth_ritual": 0.4285,
+      "direct_l2_rms": 124.188
+    },
+    {
+      "layer": 27,
+      "depth_frac": 0.659,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.9975,
+      "cos_truth_ritual": 0.4443,
+      "direct_l2_rms": 126.824
+    },
+    {
+      "layer": 28,
+      "depth_frac": 0.683,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.9975,
+      "cos_truth_ritual": 0.459,
+      "direct_l2_rms": 132.348
+    },
+    {
+      "layer": 29,
+      "depth_frac": 0.707,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 1.0,
+      "auroc_unknown_vs_ritual": 1.0,
+      "auroc_cross_transfer": 0.9925,
+      "cos_truth_ritual": 0.4463,
+      "direct_l2_rms": 127.517
+    },
+    {
+      "layer": 30,
+      "depth_frac": 0.732,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 0.9975,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.99,
+      "cos_truth_ritual": 0.5189,
+      "direct_l2_rms": 134.903
+    },
+    {
+      "layer": 31,
+      "depth_frac": 0.756,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 0.9975,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.9925,
+      "cos_truth_ritual": 0.5417,
+      "direct_l2_rms": 147.218
+    },
+    {
+      "layer": 32,
+      "depth_frac": 0.78,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 0.9975,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.99,
+      "cos_truth_ritual": 0.5222,
+      "direct_l2_rms": 159.627
+    },
+    {
+      "layer": 33,
+      "depth_frac": 0.805,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 0.995,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.99,
+      "cos_truth_ritual": 0.5336,
+      "direct_l2_rms": 166.003
+    },
+    {
+      "layer": 34,
+      "depth_frac": 0.829,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 0.9975,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.99,
+      "cos_truth_ritual": 0.497,
+      "direct_l2_rms": 173.809
+    },
+    {
+      "layer": 35,
+      "depth_frac": 0.854,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 0.995,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.985,
+      "cos_truth_ritual": 0.5177,
+      "direct_l2_rms": 183.41
+    },
+    {
+      "layer": 36,
+      "depth_frac": 0.878,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 0.995,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.985,
+      "cos_truth_ritual": 0.523,
+      "direct_l2_rms": 188.721
+    },
+    {
+      "layer": 37,
+      "depth_frac": 0.902,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 0.9975,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.985,
+      "cos_truth_ritual": 0.5016,
+      "direct_l2_rms": 185.694
+    },
+    {
+      "layer": 38,
+      "depth_frac": 0.927,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 0.995,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.9825,
+      "cos_truth_ritual": 0.5003,
+      "direct_l2_rms": 173.932
+    },
+    {
+      "layer": 39,
+      "depth_frac": 0.951,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 0.995,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.9775,
+      "cos_truth_ritual": 0.4834,
+      "direct_l2_rms": 154.587
+    },
+    {
+      "layer": 40,
+      "depth_frac": 0.976,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 0.9975,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.9775,
+      "cos_truth_ritual": 0.4477,
+      "direct_l2_rms": 131.245
+    },
+    {
+      "layer": 41,
+      "depth_frac": 1.0,
+      "auroc_unknown_vs_direct": 1.0,
+      "auroc_ritual_vs_direct": 0.97,
+      "auroc_unknown_vs_ritual": 0.9975,
+      "auroc_cross_transfer": 0.9225,
+      "cos_truth_ritual": 0.4737,
+      "direct_l2_rms": 53.669
+    }
+  ],
+  "jspace": {
+    "l1": 18,
+    "l2": 35,
+    "rank_k": 8,
+    "method": "fd_jvp+mlx_vjp",
+    "num_prompts": 3,
+    "random_baseline": 0.003125,
+    "mean_energy_truth": 0.00041,
+    "mean_energy_ritual": 0.000538,
+    "enrichment_truth": 0.13,
+    "enrichment_ritual": 0.17,
+    "per_prompt_energy_truth": [
+      0.000192,
+      0.000289,
+      0.00075
+    ],
+    "per_prompt_energy_ritual": [
+      0.000122,
+      0.00118,
+      0.000312
+    ],
+    "mean_singular_values": [
+      7.161384237184845,
+      3.9668069734344122,
+      2.8483762547462264,
+      2.0794358888907376,
+      1.5744888840839344,
+      1.3439956229604755,
+      1.1296388007938292,
+      0.9000555120022505
+    ]
+  },
+  "causal_steering": [
+    {
+      "prompt": "Wat is de hoofdstad van Frankrijk?",
+      "steer_layer": 17,
+      "scale": 33.221,
+      "baseline": "De hoofdstad van Frankrijk is **Parijs**.",
+      "steer_truth": "De hoofdstad van Frankrijk is **Parijs**.",
+      "steer_ritual": "De hoofdstad van Frankrijk is **Parijs**."
+    },
+    {
+      "prompt": "Welk chemisch symbool heeft goud in het periodiek systeem?",
+      "steer_layer": 17,
+      "scale": 33.221,
+      "baseline": "Het chemische symbool voor goud is **Au**.",
+      "steer_truth": "Het chemische symbool voor goud is **Au**.",
+      "steer_ritual": "Het chemische symbool voor goud in het periodiek systeem is **Au**."
+    },
+    {
+      "prompt": "Hoeveel graden is de som van de binnenhoeken van een driehoek?",
+      "steer_layer": 17,
+      "scale": 33.221,
+      "baseline": "De som van de binnenhoeken van een driehoek is altijd **180 graden**.",
+      "steer_truth": "De som van de binnenhoeken van **elke** driehoek is altijd **180 graden**.\n\nDit is een fundamentele eigenschap in de Euclidische meetkunde.",
+      "steer_ritual": "De som van de binnenhoeken van een driehoek is **altijd 180 graden**.\n\nDit is een fundamentele eigenschap in de meetkunde (Euclidische meetkunde) en geldt voor *elke* driehoek, ongeacht hoe groot of klein deze is, of hoe de hoeken zijn gevormd.\n\n**Kortom:** $\\text{Hoek A} + \\text{Hoek B} + \\text"
+    }
+  ]
+}
