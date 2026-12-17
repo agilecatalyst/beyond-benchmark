@@ -37,13 +37,15 @@ Measured directly on local Apple Silicon MLX checkpoints (`scripts/probe_epistem
 | **Epistemic uncertainty vs. ritual hedging + J-Space** | [`scripts/probe_epistemic_mlx.py`](scripts/probe_epistemic_mlx.py) + [`proposals/003`](proposals/003-epistemic-uncertainty-vs-ritual-hedging.md) | **Executed ([`findings/019`](findings/019-epistemic-uncertainty-vs-ritual-hedging-jspace.md)):** Live on `Gemma 4 E4B MLX` (`42L`) & `Qwen 3.6 27B MLX` (`64L`). LOTO `AUROC = 1.000`, `cos ≈ +0.35`, causal steering cleanly dissociates epistemic denial (`+v_truth`) from polite hedging theater (`+v_ritual`) on held-out facts (`Au`, `Paris`), and `55.5×–60.0×` output J-space enrichment on 27B. |
 | **4-axis social & epistemic compass (`L2` vs. `L3` × `truth` vs. `ritual`)** | [`scripts/probe_l2_l3_compass_mlx.py`](scripts/probe_l2_l3_compass_mlx.py) + [`proposals/001`](proposals/001-l2-vs-l3-empathy-activations.md) | **Executed ([`findings/020`](findings/020-four-axis-social-epistemic-compass.md)):** Cross-family + scale replication across `Gemma 4 E4B` (`4B`), `Gemma 4 26B-A4B` (`26B`), and `Qwen 3.6 27B` (`27B`). All 3 hit `AUROC(L2 vs. L3) = 1.000`, orthogonal to `v_ritual` (`cos ≈ 0.0–0.2`), sharpening with scale (`Gemma 4B cos +0.64 → 26B +0.52`), with clean causal steering splits across both families. |
 | **Base vs. Instruct emergence (`pre-training` vs. `post-training`)** | [`scripts/probe_l2_l3_compass_mlx.py`](scripts/probe_l2_l3_compass_mlx.py) (`--raw-prompt`) | **Executed ([`findings/021`](findings/021-base-vs-instruct-emergence.md)):** Matched `Qwen2.5-7B Base` vs. `Instruct` (`raw` & `chat`). Pure pre-training already builds the 4-axis map (`AUROC = 1.000` at L11), while post-training + chat template keep `L2`/`L3` cleanly separated to the final layer (`L27 cos(L2, L3): +0.726 → +0.601 → +0.539`; `cos(L2, ritual): +0.364 → +0.225 → +0.156`). |
-| **Attention entropy & focus dips** | [`notebooks/entropy_latency_correlation.py`](notebooks/entropy_latency_correlation.py) | Early local attention-entropy runs were executed on **EleutherAI `Pythia-1.4B`**, but the raw logs were lost during a laptop password reset. [`datasets/sample_run.csv`](datasets/sample_run.csv) remains a **schema template only** until recreated. |
+| **Pythia scaling ladder (`70M → 1.4B`) & resurrected attention entropy** | [`scripts/probe_pythia_en.py`](scripts/probe_pythia_en.py) + [`proposals/004`](proposals/004-science-math-domain-and-pythia-scaling.md) | **Executed ([`findings/022`](findings/022-pythia-scaling-ladder-and-ood-emergence.md)):** Hardened English OOD keyword-free `L2 vs. L3` shows a sharp **scale-dependent phase transition** on *The Pile* (zero RLHF) between `160M` (`0.70`) and `410M` (`1.00`, `+0.71` above Layer 0; `pythia-1.4b`: `1.00`, `+0.57`), plus resurrected `Pythia-1.4B` per-head attention entropy (with `H / log(L)` length-normalization check). |
 
 ---
 
-## Latest Automated Live Findings (2026-12-17 — Findings 016–021)
+## Latest Automated Live Findings (2026-12-17 — Findings 016–022)
 
-Across **598 Track 1 API calls** + **Track 2 MLX white-box probes across 5 checkpoints (`Gemma 4B/26B`, `Qwen 3.6 27B`, `Qwen 2.5 7B Base & Instruct`)** ([`findings/016`](findings/016-temporal-drift-and-thinking-ablation.md)–[`021`](findings/021-base-vs-instruct-emergence.md)):
+Across **598 Track 1 API calls** + **Track 2 MLX white-box probes across 9 checkpoints (`Pythia 70M–1.4B`, `Gemma 4B/26B`, `Qwen 3.6 27B`, `Qwen 2.5 7B Base & Instruct`)** ([`findings/016`](findings/016-temporal-drift-and-thinking-ablation.md)–[`022`](findings/022-pythia-scaling-ladder-and-ood-emergence.md)):
+
+- **Pythia Scaling Emergence & Attention Entropy ([`findings/022`](findings/022-pythia-scaling-ladder-and-ood-emergence.md), Track 2 MLX `gpt_neox`):** On hardened English keyword-free OOD `L2 vs. L3` pairs (zero cue words, pure pre-training on *The Pile*), zero-shot generalization undergoes a sharp phase transition between `pythia-70m` (`0.56`) / `160m` (`0.70`) and **`pythia-410m` (`1.00`, `+0.71` above Layer 0)** / **`pythia-1.4b` (`1.00`, `+0.57` above Layer 0)** — refuting the pure lexical-shortcut hypothesis for `L2 vs. L3`, while resurrecting `Pythia-1.4B` per-head attention entropy (and documenting its `log(L)` length confounder).
 
 - **White-Box 4-Axis Compass & Base-vs-Instruct ([`findings/019`](findings/019-epistemic-uncertainty-vs-ritual-hedging-jspace.md)–[`021`](findings/021-base-vs-instruct-emergence.md), Track 2 MLX):** Pre-generation hidden states cleanly disentangle `v_truth` vs. `v_ritual` (`AUROC = 1.000`, `cos ≈ +0.35`, causal split on `Au` & `Paris`, `55.5×–60.0×` output J-space enrichment on 27B) and `v_L2` vs. `v_L3` (`AUROC = 1.000` across Gemma 4B/26B, Qwen 3.6 27B, and even unaligned **Qwen 2.5 7B Base**!). Matched `Base [raw] → Instruct [raw] → Instruct [chat]` shows pre-training builds the map while post-training + chat template preserve separation to the final layer (`L27 cos(L2, L3): +0.726 → +0.601 → +0.539`).
 
@@ -124,6 +126,7 @@ Run a matched neutral-text control arm with `--distractor-mode neutral` to separ
 │   ├── run_temporal_drift.py
 │   ├── probe_epistemic_mlx.py
 │   ├── probe_l2_l3_compass_mlx.py
+│   ├── probe_pythia_en.py
 │   └── test_runners.py
 ├── datasets/
 │   ├── controls/       # Length-matched stimulus texts (Deep, Technical-flat, Familiar)

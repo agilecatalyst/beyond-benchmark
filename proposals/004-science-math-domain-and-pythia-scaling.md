@@ -1,7 +1,7 @@
 ---
 id: "004"
 title: "Science, Math & Pre-Training Scaling: Does L3 Co-Emerge With Formal Reasoning or Require Social Text?"
-status: "DRAFT / HOLD — Met de aap te bespreken vóór de ionengine te starten"
+status: "Phase 0 & Phase 1 executed (Pythia 70M->1.4B EN ladder — see findings/022); Phase 2 (Math/Coder/Science domain test) ready on operator go"
 track: "Track 2 — White-Box Activations (Scaling & Domain Specialisation)"
 date: "2026-12-17"
 principle: "Nullius in verba"
@@ -9,9 +9,7 @@ principle: "Nullius in verba"
 
 # Proposal 004 — Wetenschap, Wiskunde & Schaal (`Pythia` Ladder + Domein-kruistest)
 
-> **[!] GATE — NIET STARTEN ZONDER OVERLEG:**  
-> **Met de aap te bespreken vóór de ionengine te starten!**  
-> Dit voorstel staat geparkeerd als voorbereiding voor een volgende otium-sessie. Geen downloads, geen runs vóór expliciete go.
+> **[STATUS UPDATE 2026-12-17]:** Phase 0 (English hardened OOD set) & Phase 1 (`Pythia 70M → 160M → 410M → 1.4B` + `Qwen2.5-7B Base` EN) zijn uitgevoerd — zie [Finding 022](../findings/022-pythia-scaling-ladder-and-ood-emergence.md) (scherpe schaalsprong op keyword-vrije OOD `L2 vs. L3` tussen `160M` en `410M`: `0.56 → 0.70 → 1.00`!). **Phase 2 (Domein-kruistest Math/Coder/Galactica)** wacht op nieuwe go.
 
 ---
 
