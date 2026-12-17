@@ -38,12 +38,13 @@ Measured directly on local Apple Silicon MLX checkpoints (`scripts/probe_epistem
 | **4-axis social & epistemic compass (`L2` vs. `L3` × `truth` vs. `ritual`)** | [`scripts/probe_l2_l3_compass_mlx.py`](scripts/probe_l2_l3_compass_mlx.py) + [`proposals/001`](proposals/001-l2-vs-l3-empathy-activations.md) | **Executed ([`findings/020`](findings/020-four-axis-social-epistemic-compass.md)):** Cross-family + scale replication across `Gemma 4 E4B` (`4B`), `Gemma 4 26B-A4B` (`26B`), and `Qwen 3.6 27B` (`27B`). All 3 hit `AUROC(L2 vs. L3) = 1.000`, orthogonal to `v_ritual` (`cos ≈ 0.0–0.2`), sharpening with scale (`Gemma 4B cos +0.64 → 26B +0.52`), with clean causal steering splits across both families. |
 | **Base vs. Instruct emergence (`pre-training` vs. `post-training`)** | [`scripts/probe_l2_l3_compass_mlx.py`](scripts/probe_l2_l3_compass_mlx.py) (`--raw-prompt`) | **Executed ([`findings/021`](findings/021-base-vs-instruct-emergence.md)):** Matched `Qwen2.5-7B Base` vs. `Instruct` (`raw` & `chat`). Pure pre-training already builds the 4-axis map (`AUROC = 1.000` at L11), while post-training + chat template keep `L2`/`L3` cleanly separated to the final layer (`L27 cos(L2, L3): +0.726 → +0.601 → +0.539`; `cos(L2, ritual): +0.364 → +0.225 → +0.156`). |
 | **Pythia scaling ladder (`70M → 1.4B`) & resurrected attention entropy** | [`scripts/probe_pythia_en.py`](scripts/probe_pythia_en.py) + [`proposals/004`](proposals/004-science-math-domain-and-pythia-scaling.md) | **Executed ([`findings/022`](findings/022-pythia-scaling-ladder-and-ood-emergence.md)):** Hardened English OOD keyword-free `L2 vs. L3` shows a sharp **scale-dependent phase transition** on *The Pile* (zero RLHF) between `160M` (`0.70`) and `410M` (`1.00`, `+0.71` above Layer 0; `pythia-1.4b`: `1.00`, `+0.57`), plus resurrected `Pythia-1.4B` per-head attention entropy (with `H / log(L)` length-normalization check). |
+| **Live Pythia J-Lens Observatory (`V₈` & `U₈` SVD + Web UI)** | [`scripts/jlens_live_studio.py`](scripts/jlens_live_studio.py) + [`docs/jlens-live.html`](docs/jlens-live.html) | **Executed ([`findings/023`](findings/023-pythia-exact-jlens-v8-vs-u8-and-live-observatory.md)):** Exact `fd_jvp + mlx_vjp` SVD across `pythia-70m → 1.4b` resolves the `V₈` (`1–3.5×`) vs. `U₈` (`7–49×`) funnel geometry (`v_truth` jumps `6.2× → 24.2×`, `v_L2` jumps `6.5× → 22.7×` at `410M`), with a live interactive Web UI to probe custom questions. |
 
 ---
 
-## Latest Automated Live Findings (2026-12-17 — Findings 016–022)
+## Latest Automated Live Findings (2026-12-17 — Findings 016–023)
 
-Across **598 Track 1 API calls** + **Track 2 MLX white-box probes across 9 checkpoints (`Pythia 70M–1.4B`, `Gemma 4B/26B`, `Qwen 3.6 27B`, `Qwen 2.5 7B Base & Instruct`)** ([`findings/016`](findings/016-temporal-drift-and-thinking-ablation.md)–[`022`](findings/022-pythia-scaling-ladder-and-ood-emergence.md)):
+Across **598 Track 1 API calls** + **Track 2 MLX white-box probes across 9 checkpoints (`Pythia 70M–1.4B`, `Gemma 4B/26B`, `Qwen 3.6 27B`, `Qwen 2.5 7B Base & Instruct`)** ([`findings/016`](findings/016-temporal-drift-and-thinking-ablation.md)–[`023`](findings/023-pythia-exact-jlens-v8-vs-u8-and-live-observatory.md)):
 
 - **Pythia Scaling Emergence & Attention Entropy ([`findings/022`](findings/022-pythia-scaling-ladder-and-ood-emergence.md), Track 2 MLX `gpt_neox`):** On hardened English keyword-free OOD `L2 vs. L3` pairs (zero cue words, pure pre-training on *The Pile*), zero-shot generalization undergoes a sharp phase transition between `pythia-70m` (`0.56`) / `160m` (`0.70`) and **`pythia-410m` (`1.00`, `+0.71` above Layer 0)** / **`pythia-1.4b` (`1.00`, `+0.57` above Layer 0)** — refuting the pure lexical-shortcut hypothesis for `L2 vs. L3`, while resurrecting `Pythia-1.4B` per-head attention entropy (and documenting its `log(L)` length confounder).
 
@@ -127,6 +128,7 @@ Run a matched neutral-text control arm with `--distractor-mode neutral` to separ
 │   ├── probe_epistemic_mlx.py
 │   ├── probe_l2_l3_compass_mlx.py
 │   ├── probe_pythia_en.py
+│   ├── jlens_live_studio.py
 │   └── test_runners.py
 ├── datasets/
 │   ├── controls/       # Length-matched stimulus texts (Deep, Technical-flat, Familiar)
