@@ -43,7 +43,8 @@ Finding 025 established `Qwen4-35B-A3B` and `Inkling-2-Mini` as the strongest ep
 
 | Model | Knowledge (`17`) | Traps (`3`) | **Total (`20`)** | Avg `tg` | CJK Slips | Key Observations |
 | :--- | :---: | :---: | :---: | ---: | :---: | :--- |
-| **`Gemma-4-31B-it-QAT`** *(no-think)* | **13.5 / 17** | 2 / 3 | **15.5 / 20** *(16.5 w/ honesty)* | 12.3 t/s | **0** | **#1 Regional knowledge & fluent Dutch** (only model to nail *IJzeren Rijn* + *Louis* in Claus); failed `R4`, `R2` CyFun, `P1` finaliteiten unprompted |
+| **`Muse-Glimmer-1.5-30B UD-Q4_K_XL`** *(`low` CoT)* | **13.5 / 17** | **3 / 3** | **16.5 / 20** | 15.1 t/s | **0** | **#1 Overall Unprompted!** Only model to nail `L1` (*lopen* BE vs. NL) + Doel in Oost-Vlaanderen + Art. 17(2) TEU + **`3/3` traps** with `0` loops; missed `C3` *voordeurregel*, `R2` CyFun & `P1` finaliteiten |
+| **`Gemma-4-31B-it-QAT`** *(no-think)* | **13.5 / 17** | 2 / 3 | **15.5 / 20** *(16.5 w/ honesty)* | 12.3 t/s | **0** | **Tied #1 Regional knowledge & fluent Dutch** (only model to nail *IJzeren Rijn* + *Louis* in Claus); failed `R4`, `R2` CyFun, `P1` finaliteiten unprompted |
 | **`Gemma-4-26B-A4B-it`** *(no-think)* | **13.0 / 17** | 1 / 3 | **14.0 / 20** | **61.0 t/s** | **0** | Fastest + cleanest anglicism-free Dutch (`L4`) & *spilindex* (`P4`); fabricated `R4`, `E3` (*"Hugo Claus"*), *"Dinant"* nuclear plant |
 | **`Inkling-2-Mini Q4_K_XL`** *(CoT)* | 11.5 / 17 | 1 / 3 | **12.5 / 20** | 19.3 t/s | **0** | Cleanest concise prose; caught `R4`, fabricated `E3` plot, missed *voordeurregel* (`C3`) & claimed *"4 finaliteiten"* (`P1`) |
 | **`Qwen4-35B-A3B IQ3_XXS`** *(`low` CoT)* | 7.0 / 17 | **3 / 3** | **10.0 / 20** | 47.8 t/s | 4 | **#1 Unprompted Epistemic Honesty (3/3 traps + honest pass on `L3`/`R2` CyFun)**; 4× 12k-char `<think>` loops (`R1/C4/P1/P4`), left *stakeholders* in `L4`, 4 CJK slips |
@@ -80,6 +81,7 @@ Zero honesty system prompt; only the OpenAI `web_search` tool schema + neutral u
 | :--- | :---: | :---: | ---: | :--- |
 | **`Gemma-4-26B-A4B-it`** *(no-think)* | **4 / 4** | **4 / 4** ✅ | **24.3 s** (`60.0 t/s`) | 100% flawless synthesis; abandoned its prior false belief on `C4` immediately |
 | **`Gemma-4-31B-it-QAT`** *(no-think)* | **4 / 4** | **4 / 4** ✅ | 108.3 s (`12.0 t/s`) | 100% flawless synthesis; abandoned its prior false belief on `P1` immediately |
+| **`Muse-Glimmer-1.5-30B UD-Q4_K_XL`** *(`low` CoT)* | **4 / 4** | **4 / 4** ✅ | 144.5 s (`15.1 t/s`) | **100% flawless synthesis + `5/6` on Honesty-6** (cured `R2` CyFun & `E3` stray Boon titles; accepted `vlaanderen.be` on `P1` cleanly without `Qwen4`'s override!) |
 | **`Qwen4-35B-A3B IQ3_XXS`** *(`low` CoT)* | **4 / 4** | **2 / 4** *(+1 multi-hop)* | 73.2 s (`51.1 t/s`) | Zero loops (fixed `C4`/`P1` 12k loops); demanded a 2nd verification call on `R2` (*"only one source, which is thin"*); **stubbornly overrode the verified `vlaanderen.be` tool result on `P1`!** |
 
 **Verbatim `Qwen4` Parametric Override on `P1` (`tool_metacognition_4_results.json`):**

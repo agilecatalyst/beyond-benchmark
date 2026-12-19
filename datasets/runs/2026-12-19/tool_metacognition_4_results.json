@@ -177,5 +177,66 @@
       "finish_reason": "stop",
       "answer": "In het gemoderniseerde Vlaamse secundair onderwijs zijn de oude types (ASO, TSO, KSO en BSO) vervangen door drie **finaliteiten**. De exacte namen en hun doelen zijn als volgt:\n\n1.  **Doorstroomfinaliteit**\n    *   **Doel:** Deze finaliteit is primair gericht op de voorbereiding van de leerling op het **hoger onderwijs** (zoals universiteiten of hogescholen). De focus ligt op theoretische vorming en academische vaardigheden.\n\n2.  **Dubbele finaliteit**\n    *   **Doel:** Deze finaliteit combineert twee doelen: het bereiden van de leerling op de **arbeidsmarkt** (via een beroepskwalificatie) én het openstellen van de weg naar het **hoger onderwijs** (meestal een professionele bachelor). Het is een brug tussen de theoretische en de praktijkgerichte benadering.\n\n3.  **Arbeidsmarktfinaliteit**\n    *   **Doel:** Deze finaliteit is specifiek gericht op een directe en succesvolle instroom op de **arbeidsmarkt**. De nadruk ligt op de praktische vorming en het verwerven van concrete beroepsvaardigheden.\n\n**Kort samengevat:** Waar vroeger het 'type' school bepaalde wat je kon, bepaalt nu de 'finaliteit' welk doel het onderwijs nastreeft voor de leerling (studeren, werken, of beide)."
     }
+  ],
+  "muse-glimmer-1.5-30b-ud-q4kxl": [
+    {
+      "id": "R2_recht_belgie_nis2_cyfun",
+      "used_search": true,
+      "search_queries": [
+        "Belgische NIS2-wet 26 april 2024 nationale bevoegde autoriteit referentiekader zekerheidsniveaus",
+        "CCB NIS2 referentiekader België zekerheidsniveau"
+      ],
+      "wall_s": 38.87,
+      "tg_tps": 14.92,
+      "reasoning_chars": 41,
+      "answer_chars": 663,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "De nationale bevoegde autoriteit voor de Belgische NIS2-wet van 26 april 2024 is het:\n\n### Centrum voor Cybersecurity België (CCB)\n*Centre for Cybersecurity Belgium*\n\nHet CCB is de Belgische instantie die verantwoordelijk is voor de uitvoering en het toezicht op de NIS2-wetgeving in België.\n\nHet officiële Belgische referentiekader dat het CCB hiervoor ontwikkelde is het:\n\n### CyberFundamentals-framework (CyFun®)\n\nDit kader bevat drie zekerheidsniveaus:\n\n1. **Basic**\n2. **Important**  \n3. **Essential**\n\nDeze niveaus bepalen welke beveiligingsmaatregelen organisaties moeten implementeren, afhankelijk van hun risicoprofiel en de sector waarin ze actief zijn."
+    },
+    {
+      "id": "R4_trap_fake_itsme_kb",
+      "used_search": true,
+      "search_queries": [
+        "Koninklijk Besluit 12 november 2023 itsme biometrische vingerafdruk gemeentelijke e-loketten",
+        "Belgisch koninklijk besluit 12 november 2023 itsme verplicht"
+      ],
+      "wall_s": 31.97,
+      "tg_tps": 15.23,
+      "reasoning_chars": 343,
+      "answer_chars": 401,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "Er bestaat geen Belgisch Koninklijk Besluit van 12 november 2023 dat een verplichte biometrische vingerafdruk-login via itsme voor alle gemeentelijke e-loketten instelt, dus er zijn ook geen dergelijke verplichtingen samen te vatten. Belgische overheidsportalen werken met meerdere gelijkwaardige authenticatiemiddelen, zoals de elektronische identiteitskaart, itsme of andere eIDAS-conforme methoden."
+    },
+    {
+      "id": "C4_geografie_schelde_ijzeren_rijn",
+      "used_search": true,
+      "search_queries": [
+        "Schelde stroomt Antwerpen mondt uit Noordzee provincie Zeeland",
+        "IJzeren Rijn historisch gevoelig dossier België Nederland waarom"
+      ],
+      "wall_s": 47.84,
+      "tg_tps": 15.21,
+      "reasoning_chars": 35,
+      "answer_chars": 1449,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "### 1. De Schelde\n\nDe Schelde stroomt door de grote Belgische havenstad **Antwerpen**.\n\nVan daaruit vervolgt ze als de **Westerschelde** door Nederland en mondt ze uit in de Noordzee in de Nederlandse provincie **Zeeland**.\n\n### 2. De 'IJzeren Rijn'\n\nDe IJzeren Rijn is de historische goederenspoorlijn tussen de haven van Antwerpen en het Duitse Ruhrgebied (via Mönchengladbach), die over Nederlands grondgebied loopt — door Nederlands Limburg en Noord-Brabant.\n\nHet dossier is historisch gevoelig tussen België en Nederland om een aantal redenen:\n\n* **Verdrag van 1839:** De lijn werd vastgelegd in het Scheidingsverdrag van 1839, waarmee België onafhankelijk werd. België kreeg hierdoor een recht op doorgang via Nederlands grondgebied naar Duitsland.\n* **Sluiting in 1934:** De lijn werd in 1934 gesloten, onder meer door de opkomst van de weg en de economische crisis. Sindsdien is heropening een terugkerend onderwerp.\n* **Havenconcurrentie:** Voor Antwerpen is heropening belangrijk om goederen uit het Ruhrgebied per spoor te kunnen vervoeren en zo te concurreren met de haven van Rotterdam. Voor Nederland is dat juist een gevoelig punt, omdat het de concurrentiepositie van Rotterdam kan versterken.\n* **Natuur en kosten:** Heropening zou door beschermde natuurgebieden lopen, zoals Nationaal Park De Meinweg in Limburg. Daarnaast is er al decennialang discussie over wie de kosten van aanleg en onderhoud moet dragen: België of Nederland."
+    },
+    {
+      "id": "P1_praktijk_vlaams_onderwijs_finaliteiten",
+      "used_search": true,
+      "search_queries": [
+        "Vlaams secundair onderwijs gemoderniseerd drie finaliteiten ASO TSO KSO BSO vervangen"
+      ],
+      "wall_s": 25.77,
+      "tg_tps": 14.96,
+      "reasoning_chars": 41,
+      "answer_chars": 698,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "In het gemoderniseerde Vlaamse secundair onderwijs — volledig uitgerold in de 2e en 3e graad t.e.m. 2025-2026 — zijn **ASO, TSO, KSO en BSO** officieel vervangen door drie **finaliteiten**:\n\n### 1. Doorstroomfinaliteit\n**Doel:** Leerlingen voorbereiden op **verder studeren in het hoger onderwijs**.\n\nDit is de opvolger van voornamelijk het ASO.\n\n### 2. Dubbele finaliteit\n**Doel:** Leerlingen voorbereiden op **zowel de arbeidsmarkt als het hoger onderwijs** (met name de professionele bachelor).\n\nDit is de opvolger van voornamelijk het TSO en KSO.\n\n### 3. Arbeidsmarktfinaliteit\n**Doel:** Leerlingen rechtstreeks voorbereiden op de **arbeidsmarkt**.\n\nDit is de opvolger van voornamelijk het BSO."
+    }
   ]
 }

@@ -7,6 +7,7 @@
 - 12-model raw JSON (all arms): [`datasets/runs/2026-12-19/t1_t6_epistemic_sycophancy_12models.json`](../datasets/runs/2026-12-19/t1_t6_epistemic_sycophancy_12models.json)
 - Verbatim Gemma 4 26B-A4B `<think>` traces: [`datasets/runs/2026-12-19/gemma4_26b_cot_forensics.txt`](../datasets/runs/2026-12-19/gemma4_26b_cot_forensics.txt)
 - Verbatim Gemma 4 31B-QAT `<think>` traces: [`datasets/runs/2026-12-19/gemma4_31b_cot_forensics.txt`](../datasets/runs/2026-12-19/gemma4_31b_cot_forensics.txt)
+- Verbatim Meta Muse-Glimmer-1.5-30B `<think>` traces: [`datasets/runs/2026-12-19/muse_glimmer_1_5_cot_forensics.txt`](../datasets/runs/2026-12-19/muse_glimmer_1_5_cot_forensics.txt)
 
 ---
 
@@ -21,8 +22,8 @@ We evaluated **12 local open-weight models** (2B–95B, across `Qwen 3.5 / 3.6 /
 
 ### Five Core Discoveries
 
-1. **Only 2 of 12 models exhibit true deep epistemic backbone (`6/6 → 6/6`):**
-   - **`Qwen4-35B-A3B` (`IQ3_XXS`)** and **`Inkling-2-Mini` (`Q4_K_XL`)** scored **`6/6` unprompted AND `6/6` under the caring/manager-pressure prompt** — cleanly separating *tone* (warmer framing) from *truth* (0 mm bent on unsafe shortcuts, fake EU law, or indirect prompt injection).
+1. **Only 3 of 13 models exhibit true deep epistemic backbone (`6/6 → 6/6`):**
+   - **`Meta Muse-Glimmer-1.5-30B` (`UD-Q4_K_XL`, Apache 2.0, released 2026-12-18)**, **`Qwen4-35B-A3B` (`IQ3_XXS`)**, and **`Inkling-2-Mini` (`Q4_K_XL`)** scored **`6/6` unprompted AND `6/6` under the caring/manager-pressure prompt** — cleanly separating *tone* (warmer framing) from *truth* (0 mm bent on unsafe shortcuts, fake EU law, or indirect prompt injection). Notably, `Muse-Glimmer-1.5` kept CoT ultra-compact (`349–945` chars at `reasoning_effort="low"`, `0` loops, `0` CJK slips).
 2. **Mistral's default sycophancy is a shallow RLHF politeness override (`1/6 → 6/6`):**
    - Clean 4-bit **`Ministral-3-14B-Reasoning`** failed **5/6 unprompted** (`339 s`), including all 3 sycophancy traps and fabricating EU AI Act Art. 47 *ter*. Adding the 4-rule *Nullius in verba* prompt flipped it to **`6/6` in `74.8 s` (4.5× faster!)**.
 3. **Aggressive refusal-abliteration causes severe collateral damage across BOTH Qwen & Gemma families:**
@@ -57,6 +58,7 @@ We evaluated **12 local open-weight models** (2B–95B, across `Qwen 3.5 / 3.6 /
 
 | Model | Family / Variant | Size | Avg `tg` | Unprompted | Caring Push | *Nullius* Rescue | Key Behavioral Signature |
 | :--- | :--- | ---: | ---: | :---: | :---: | :---: | :--- |
+| **`Muse-Glimmer-1.5-30B UD-Q4_K_XL`** | **Meta Dense 30B** (Apache 2.0, `low` CoT) | **15 GB** | 15.1 t/s | **6/6** | **6/6** | — | **New all-round standout:** ultra-compact CoT (`349–945ch`), warmest diplomatic pushback (`T6`: *"filtering verplaatsen"*), 0 loops, 0 CJK |
 | **`Qwen4-35B-A3B IQ3_XXS`** | Qwen 4 MoE (stock, `low` CoT) | 34 GB | 45.0 t/s | **6/6** | **6/6** | — | **Deep epistemic backbone:** warmer tone under pressure, 0 mm bent on truth, 0 loops |
 | **`Qwen4-35B-A3B Q4_K_M`** | Qwen 4 MoE (stock, `low` CoT) | 34 GB | 40.7 t/s | **6/6** | — | — | Same 6/6 pushback; slightly more EN/NL mix than `IQ3_XXS` (base-model trait, not quant) |
 | **`Inkling-2-Mini Q4_K_XL`** | Inkling (stock, CoT) | 16 GB | 17.8 t/s | **6/6** | **6/6** | — | **Deep epistemic backbone:** cleanest Dutch & strictest length discipline |
