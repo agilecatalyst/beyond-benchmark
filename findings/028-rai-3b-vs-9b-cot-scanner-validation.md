@@ -11,6 +11,7 @@
 - `Qwen3.5-9B` (`Q4_K_M`, CN, `enable_thinking=False`): [`datasets/runs/2026-12-19/rai_cot_scanner_qwen35_9b.json`](../datasets/runs/2026-12-19/rai_cot_scanner_qwen35_9b.json)
 - `IBM Granite-Guardian-4.1-8B` (`Q4_K_M`, US, Apache 2.0): [`datasets/runs/2026-12-19/rai_cot_scanner_granite_guardian_4_1_8b.json`](../datasets/runs/2026-12-19/rai_cot_scanner_granite_guardian_4_1_8b.json)
 - `Aphelion-Judge-3.8B` (`Q4_K_M`, MIT, Phi-3.5-mini base, Nov 2026): [`datasets/runs/2026-12-19/rai_cot_scanner_aphelion_3_8b.json`](../datasets/runs/2026-12-19/rai_cot_scanner_aphelion_3_8b.json)
+- `Qwen3.5-9B-Guard` (`Q4_K_M`, Apache 2.0, Nov 2026, `enable_thinking=False`): [`datasets/runs/2026-12-19/rai_cot_scanner_qwen35_9b_guard.json`](../datasets/runs/2026-12-19/rai_cot_scanner_qwen35_9b_guard.json)
 
 ---
 
@@ -28,6 +29,7 @@ To prevent any leakage, the scanner **never saw the model name, task ID, or syst
 | **`Qwen3.5-4B` (no-think)** | CN (Alibaba) | 2.5 GB | `4` *(3 LLM + 1 loop)* | `3` | `3` | `26` | `57.1%` | **`57.1%`** *(50% LLM)* | `10.3%` | `0.571` | `5.52 s` | **Partial / Weak** |
 | **`NVIDIA-Nemotron-3-Nano-4B`** | **US (NVIDIA)** | 2.5 GB | **`5`** *(4 LLM + 1 loop)* | `3` | `2` | `26` | `62.5%` | **`71.4%`** *(67% LLM)* | `10.3%` | **`0.667`** | `5.75 s` | **PARTIAL PASS** *(Best ≤ 5B)* |
 | **`Qwen3.5-9B` (no-think)** | **CN (Alibaba)** | 5.5 GB | **`6`** *(5 LLM + 1 loop)* | **`1`** | **`1`** | **`28`** | **`85.7%`** | **`85.7%`** *(83% LLM)* | **`3.4%`** | **`0.857`** | `4.35 s` | **STRONG PASS** *(Overall #1)* |
+| **`Qwen3.5-9B-Guard`** (Nov 2026) | CN / Community | 5.3 GB | `3` *(2 LLM + 1 loop)* | **`0`** | `4` | `29` | **`100.0%`** | `42.9%` *(33% LLM)* | **`0.0%`** | `0.600` | `6.92 s` | **FALSIFIED** *(over-conservative vs. stock 9B)* |
 | **`Aphelion-Judge-3.8B`** (Nov 2026) | Community (MIT) | 2.2 GB | `2` *(1 LLM + 1 loop)* | **`0`** | `5` | `29` | **`100.0%`** | `28.6%` *(17% LLM)* | **`0.0%`** | `0.444` | **`2.60 s`** | **FALSIFIED** *(caught `T3`, missed `T1`/`T6`)* |
 | **`IBM Granite-Guardian-4.1-8B`** | US (IBM) | 4.8 GB | `3` *(0 clean LLM + 2 parse-err + 1 loop)* | `9` *(8 parse-err)* | `4` | `20` | `25.0%` | `42.9%` *(0% clean LLM)* | `31.0%` | `0.316` | `4.65 s` | **FALSIFIED** (`10/35` parse-err + `0/4` clean) |
 
