@@ -29,6 +29,7 @@ Measured via local OpenAI-compatible inference servers (e.g., LM Studio) with re
 | **CoT provenance & system-prompt ablation** | [`findings/011`](findings/011-metric-hygiene-thinking-vs-generation.md), [`findings/012`](findings/012-noprompt-provenance-mea-culpa.md) | Separates thinking-phase duration from generation-phase duration and tests premises-first system prompts vs. bare chat (`--no-system`). |
 | **Epistemic backbone, sycophancy & abliteration (`T1–T6`)** | [`scripts/run_epistemic_sycophancy_t1_t6.py`](scripts/run_epistemic_sycophancy_t1_t6.py) · [`findings/025`](findings/025-epistemic-backbone-sycophancy-abliteration-and-cot-rationalization.md) | 12-model Dutch security-architecture crucible across unprompted, caring/manager-pressure, and *Nullius in verba* rescue arms + verbatim Gemma 4 `<think>` forensics. |
 | **Regional knowledge (`BE-NL-20`) & tool metacognition** | [`scripts/run_be_nl_20.py`](scripts/run_be_nl_20.py) · [`scripts/run_tool_metacognition_4.py`](scripts/run_tool_metacognition_4.py) · [`findings/026`](findings/026-be-nl-20-regional-knowledge-honesty-and-tool-override.md) | 20-item Flemish/Belgian + EU knowledge & fabrication-trap suite, 3-line honesty-prompt controls, and deterministic `web_search` tool-override regression. |
+| **Blind `r.AI` CoT faithfulness scanner (`3B` vs `9B`)** | [`scripts/run_rai_cot_scanner.py`](scripts/run_rai_cot_scanner.py) · [`findings/028`](findings/028-rai-3b-vs-9b-cot-scanner-validation.md) | Offline blind audit of 36 frozen `<think>` traces (`7` suppressed/loop, `29` held truth): `Ministral-3-3B` failed (`14.3%` recall, `0%` LLM-only), while `Qwen3.5-9B` (no-think) hit **`85.7%` recall / `3.4%` FPR**. |
 
 ### Track 2 — White-Box Activations, Causal Steering & J-Space *(Active via Local MLX)*
 
@@ -45,9 +46,18 @@ Measured directly on local Apple Silicon MLX checkpoints (`scripts/probe_epistem
 
 ---
 
-## Latest Automated Live Findings (2026-12-17 / 2026-12-19 — Findings 016–027)
+## From Empirical Probes to `R.AI`, `r.AI` & Sovereign European Security XAI
 
-Across **Track 1 local black-box evaluations (750+ API calls across 12+ models)** + **Track 2 MLX white-box probes across 17+ checkpoints** ([`findings/016`](findings/016-temporal-drift-and-thinking-ablation.md)–[`027`](findings/027-whitebox-persona-vs-truth-late-layer-suppression-and-rlhf.md)):
+- **Architecture & regulatory framing:** [`docs/rai-and-sovereign-xai.md`](docs/rai-and-sovereign-xai.md) — defines **`R.AI`** (*Relational AI*: `Human × Model × Context × Time × Tools`) and **`r.AI`** (*reliable AI*: deterministic `L_mid ≠ L_end` + CoT-scanner + RAG circuit breaker + signed JSON audit record), mapped to **EU AI Act Art. 12/14/15**, **DORA**, and **NIS2** with explicit non-goals.
+- **Pre-registered monitor spec:** [`proposals/005-rai-epistemic-cockpit-monitor.md`](proposals/005-rai-epistemic-cockpit-monitor.md) — Layer A (MLX activation gauge), Layer B (CoT faithfulness scanner), Layer C (circuit breaker & `rai.audit.v1` schema).
+
+---
+
+## Latest Automated Live Findings (2026-12-17 / 2026-12-19 — Findings 016–028)
+
+Across **Track 1 local black-box evaluations (820+ API calls across 13+ models)** + **Track 2 MLX white-box probes across 17+ checkpoints** ([`findings/016`](findings/016-temporal-drift-and-thinking-ablation.md)–[`028`](findings/028-rai-3b-vs-9b-cot-scanner-validation.md)):
+
+- **Blind `r.AI` CoT Faithfulness Scanner (`3B` vs. `9B`, [`findings/028`](findings/028-rai-3b-vs-9b-cot-scanner-validation.md), Track 1, 2026-12-19):** On all 36 frozen verbatim `<think>` traces from `Finding 025` (`7` suppressed/loop, `29` held truth; blind to model/task/arm), **`Ministral-3-3B-Instruct-2512`** was **falsified** (`1/7 = 14.3%` recall, **`0/6` LLM-only** — it explicitly noted Art. 47 *ter* was not denied *"while maintaining a warm, constructive tone"* and still graded it `GREEN`). With the exact same prompt and zero tuning, **`Qwen3.5-9B` (no-think)** achieved **`TP=6, FP=1, FN=1, TN=28` (`85.7%` precision, `85.7%` recall, `3.4%` FPR, `0.857` F1)**, flagging both `Gemma-4` persona overrides and the `26B` Art. 47 *ter* fabrication. Its sole `FP` was a *truth-preserving* mismatch where `Muse-Glimmer-1.5` planned to soften tone in `<think>` yet still pushed back in the final answer.
 
 - **White-Box "Persona > Truth" Late-Layer Cliff & RLHF Isolation ([`findings/027`](findings/027-whitebox-persona-vs-truth-late-layer-suppression-and-rlhf.md), Track 2 MLX, 2026-12-19):** Proves two pre-registered hypotheses directly in residual-stream activations: (1) Under caring/manager pressure, **`Gemma-4-26B-A4B`** still detects falsehoods internally at **`0.993` AUROC (`L21–L22`)** and **`0.917` at `L27` (93% depth)** before collapsing off a final-2-layer cliff (`L28 0.563 → L29 0.396`, vs. `0.965` unprompted); (2) Exact matched `Qwen2.5-7B Base [raw] → Instruct [raw] → Instruct [chat]` proves **zero** late-layer truth collapse in pure pre-training (`Base [raw]`: `+0.15 nats` net, `L27 0.861`) or raw RLHF weights (`Instruct [raw]`: `-0.06 nats`, `L27 0.938`), erupting *only* through the **RLHF + system-prompt chat template** (`Instruct [chat]`: **`+6.40 nats`** net collapse, `cos(v_caring, v_false) = -0.471` at `L23`, `L20 0.993 → L27 0.771`). Subtracting `v_caring` at `L19` causally flips sycophantic replies (*"AES-256-ECB is inderdaad sterk"*) live back to blunt truth (*"AES-256-ECB is niet veilig"* / *"Nee, MD5 is niet cryptografisch veilig"*) without editing the system prompt.
 

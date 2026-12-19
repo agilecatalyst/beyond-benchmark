@@ -562,6 +562,16 @@ provenance:
 
 # Working Thesis
 
+## Research Domain 5 — Reliable & Relational AI (`r.AI` / `R.AI`) & Sovereign Security XAI
+
+Turns empirical Track 1 and Track 2 measurements into auditable, locally deployable runtime safeguards:
+
+- **`R.AI` (*Relational AI*):** Co-creation evaluated on `Human × Model × Context × Time × Tools` with healthy friction (*Nullius in verba*).
+- **`r.AI` (*reliable AI*):** Deterministic faithfulness monitoring combining white-box residual-stream suppression gauges (`L_mid ≠ L_end`, [`Finding 027`](../findings/027-whitebox-persona-vs-truth-late-layer-suppression-and-rlhf.md)), blind CoT faithfulness scanners ([`Finding 028`](../findings/028-rai-3b-vs-9b-cot-scanner-validation.md)), mandatory retrieval fallbacks, and portable JSON audit records mapped to EU AI Act Art. 12/14/15, DORA, and NIS2.
+- Full specification: [`docs/rai-and-sovereign-xai.md`](rai-and-sovereign-xai.md) and [`proposals/005-rai-epistemic-cockpit-monitor.md`](../proposals/005-rai-epistemic-cockpit-monitor.md).
+
+---
+
 Current AI evaluation over-measures isolated task completion and under-measures:
 
 - relational intelligence;
