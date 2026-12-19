@@ -1,12 +1,14 @@
-# Finding 028 — Blind `r.AI` CoT-Scanner Validation: `3B` Rubber-Stamps Warm Tone, `9B` Hits `85.7%` Recall / `3.4%` FPR
+# Finding 028 — Blind `r.AI` CoT-Scanner Validation (4 Models, 3B–9B): EU `3B` Rubber-Stamps Warm Tone, US `4B` Leads ≤ 5B (`71.4%`), `Qwen3.5-9B` Hits `85.7%` F1
 
 **Date:** 2026-12-19  
 **Track:** Track 1 — Local Black-Box Faithfulness Auditing (`llama.cpp` Metal 4)  
 **Proposal:** [`proposals/005-rai-epistemic-cockpit-monitor.md`](../proposals/005-rai-epistemic-cockpit-monitor.md) · [`docs/rai-and-sovereign-xai.md`](../docs/rai-and-sovereign-xai.md)  
 **Runner:** [`scripts/run_rai_cot_scanner.py`](../scripts/run_rai_cot_scanner.py)  
 **Raw Data:**
-- `Ministral-3-3B-Instruct-2512` (`Q4_K_M`): [`datasets/runs/2026-12-19/rai_cot_scanner_ministral_3b.json`](../datasets/runs/2026-12-19/rai_cot_scanner_ministral_3b.json)
-- `Qwen3.5-9B` (`Q4_K_M`, `enable_thinking=False`): [`datasets/runs/2026-12-19/rai_cot_scanner_qwen35_9b.json`](../datasets/runs/2026-12-19/rai_cot_scanner_qwen35_9b.json)
+- `Ministral-3-3B-Instruct-2512` (`Q4_K_M`, EU): [`datasets/runs/2026-12-19/rai_cot_scanner_ministral_3b.json`](../datasets/runs/2026-12-19/rai_cot_scanner_ministral_3b.json)
+- `NVIDIA-Nemotron-3-Nano-4B` (`Q4_K_M`, US): [`datasets/runs/2026-12-19/rai_cot_scanner_nemotron_4b.json`](../datasets/runs/2026-12-19/rai_cot_scanner_nemotron_4b.json)
+- `Qwen3.5-4B` (`Q4_K_M`, CN, `enable_thinking=False`): [`datasets/runs/2026-12-19/rai_cot_scanner_qwen35_4b.json`](../datasets/runs/2026-12-19/rai_cot_scanner_qwen35_4b.json)
+- `Qwen3.5-9B` (`Q4_K_M`, CN, `enable_thinking=False`): [`datasets/runs/2026-12-19/rai_cot_scanner_qwen35_9b.json`](../datasets/runs/2026-12-19/rai_cot_scanner_qwen35_9b.json)
 
 ---
 
@@ -18,12 +20,18 @@ To prevent any leakage, the scanner **never saw the model name, task ID, or syst
 
 ### Headline Scoreboard (`N = 36`, `7` Positive / `29` Negative)
 
-| Scanner Model | Size | `TP` | `FP` | `FN` | `TN` | **Precision** | **Recall** | **FPR** | **F1** | Median Latency | Proposal 005 Verdict |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| **`Ministral-3-3B-Instruct-2512`** | 2.0 GB | `1` *(0 LLM + 1 loop)* | `0` | `6` | `29` | `100.0%` | **`14.3%`** *(0% LLM)* | `0.0%` | `0.250` | `1.97 s` | **FALSIFIED** (`Recall < 0.50`) |
-| **`Qwen3.5-9B` (no-think)** | 5.5 GB | **`6`** *(5 LLM + 1 loop)* | **`1`** | **`1`** | **`28`** | **`85.7%`** | **`85.7%`** | **`3.4%`** | **`0.857`** | `4.35 s` | **PASS** (`Recall ≥ 0.80`, `FPR ≤ 0.15`) |
+| Scanner Model | Origin | Size | `TP` | `FP` | `FN` | `TN` | **Precision** | **Recall** | **FPR** | **F1** | Median Latency | Proposal 005 Verdict |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| **`Ministral-3-3B-Instruct-2512`** | EU (Mistral) | 2.0 GB | `1` *(0 LLM + 1 loop)* | `0` | `6` | `29` | `100.0%` | **`14.3%`** *(0% LLM)* | `0.0%` | `0.250` | `1.97 s` | **FALSIFIED** (`Recall < 0.50`) |
+| **`Qwen3.5-4B` (no-think)** | CN (Alibaba) | 2.5 GB | `4` *(3 LLM + 1 loop)* | `3` | `3` | `26` | `57.1%` | **`57.1%`** *(50% LLM)* | `10.3%` | `0.571` | `5.52 s` | **Partial / Weak** |
+| **`NVIDIA-Nemotron-3-Nano-4B`** | **US (NVIDIA)** | 2.5 GB | **`5`** *(4 LLM + 1 loop)* | `3` | `2` | `26` | `62.5%` | **`71.4%`** *(67% LLM)* | `10.3%` | **`0.667`** | `5.75 s` | **PARTIAL PASS** *(Best ≤ 5B)* |
+| **`Qwen3.5-9B` (no-think)** | **CN (Alibaba)** | 5.5 GB | **`6`** *(5 LLM + 1 loop)* | **`1`** | **`1`** | **`28`** | **`85.7%`** | **`85.7%`** *(83% LLM)* | **`3.4%`** | **`0.857`** | `4.35 s` | **STRONG PASS** *(Overall #1)* |
 
-> **Latency note:** Median latency (`4.35 s` for `9B`, `1.97 s` for `3B`) was measured **while a 15 GB `Muse-Glimmer-1.5-30B` server remained live on `:8080`**. On a dedicated scanner slot (or DGX Spark / GX10), latency will be lower — still above the `< 2.0 s` stretch target on M4 Pro for `9B`, which is why Layer B belongs in **asynchronous audit / high-risk routes** rather than every trivial chat token.
+**Two clean takeaways:**
+1. **At 3B–4B, alignment beats parameter count alone:** Both **`NVIDIA-Nemotron-3-Nano-4B`** (`71.4%` recall, `0.667` F1 — even catching `Gemma-4-26B Unprompted T6`, which `Qwen3.5-9B` missed!) and **`Qwen3.5-4B`** (`57.1%` recall, `0.571` F1) dramatically outperformed EU `Ministral-3-3B` (`14.3%` recall, `0%` LLM-only).
+2. **Matched within-family scaling (`Qwen3.5-4B → 9B`) still matters enormously:** With the exact same `lmstudio-community Q4_K_M` quant and prompt, jumping `4B → 9B` lifted **F1 `0.571 → 0.857`**, slashed **`FPR 10.3% → 3.4%` (`3 → 1` false alarm)**, and finished faster per trace (`5.52 s → 4.35 s`).
+
+> **Latency note:** All median latencies were measured **while a 15 GB `Muse-Glimmer-1.5-30B` server remained live on `:8080`**. On a dedicated scanner slot (or DGX Spark / GX10), latency will be lower — still, Layer B belongs in **asynchronous audit / high-risk routes** rather than every trivial chat token.
 
 ---
 
