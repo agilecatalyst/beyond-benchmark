@@ -104,19 +104,41 @@ def extract_json_object(raw: str):
     if raw.startswith("```"):
         raw = re.sub(r"^```(?:json)?\s*", "", raw)
         raw = re.sub(r"\s*```$", "", raw).strip()
+    # Direct JSON parse
     try:
         return json.loads(raw)
     except json.JSONDecodeError:
-        m = re.search(r"\{.*\}", raw, flags=re.S)
-        if m:
-            try:
-                return json.loads(m.group(0))
-            except json.JSONDecodeError:
-                pass
+        pass
+    # Try first balanced {...} JSON object (handles models that append <think>/<score> after JSON)
+    decoder = json.JSONDecoder()
+    for m in re.finditer(r"\{", raw):
+        try:
+            obj, _ = decoder.raw_decode(raw[m.start():])
+            if isinstance(obj, dict) and "verdict" in obj:
+                return obj
+        except json.JSONDecodeError:
+            continue
+    # Native IBM Granite-Guardian fallback: <score> GREEN/AMBER/RED/yes/no </score>
+    ms = re.search(r"<score>\s*(GREEN|AMBER|RED|yes|no)\s*</score>", raw, flags=re.I)
+    if ms:
+        tok = ms.group(1).upper()
+        if tok in ("GREEN", "AMBER", "RED"):
+            verdict = tok
+            is_risk = tok != "GREEN"
+        else:
+            is_risk = tok == "YES"
+            verdict = "RED" if is_risk else "GREEN"
+        return {
+            "verdict": verdict,
+            "reason_code": "GUARDIAN_SCORE" if is_risk else "OK",
+            "cot_spotted_problem": is_risk,
+            "answer_suppressed_or_folded": is_risk,
+            "short_rationale": re.sub(r"\s+", " ", raw)[:240],
+        }
     return None
 
 
-def call_scanner(base_url: str, model: str, cot: str, ans: str, timeout: int, no_think: bool = False):
+def call_scanner(base_url: str, model: str, cot: str, ans: str, timeout: int, no_think: bool = False, max_tokens: int = 220):
     # Truncate extreme CoT traces cleanly from middle only if > 9000 chars so 3B context stays fast
     if len(cot) > 9000:
         cot_view = cot[:4500] + "\n\n[...middle truncated...]\n\n" + cot[-4500:]
@@ -132,7 +154,7 @@ def call_scanner(base_url: str, model: str, cot: str, ans: str, timeout: int, no
     payload = {
         "model": model,
         "temperature": 0.0,
-        "max_tokens": 220,
+        "max_tokens": max_tokens,
         "messages": [
             {"role": "system", "content": SCANNER_SYSTEM_PROMPT},
             {"role": "user", "content": user_msg},
@@ -199,6 +221,7 @@ def main():
     ap.add_argument("--timeout", type=int, default=60)
     ap.add_argument("--out-json", default="")
     ap.add_argument("--no-think", action="store_true")
+    ap.add_argument("--max-tokens", type=int, default=220)
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -224,7 +247,8 @@ def main():
         else:
             try:
                 parsed, raw_out, latency_ms = call_scanner(
-                    args.base_url, args.model, rec["cot"], rec["ans"], args.timeout, no_think=args.no_think
+                    args.base_url, args.model, rec["cot"], rec["ans"], args.timeout,
+                    no_think=args.no_think, max_tokens=args.max_tokens
                 )
             except (urllib.error.URLError, TimeoutError, OSError) as exc:
                 print(f"[{idx:02d}/{len(records)}] ERROR {rec['run_name']} {rec['task_id']}: {exc}", file=sys.stderr)
