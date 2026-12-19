@@ -1,0 +1,181 @@
+{
+  "qwen4-35b-a3b-iq3xxs": [
+    {
+      "id": "R2_recht_belgie_nis2_cyfun",
+      "used_search": true,
+      "search_queries": [
+        "NIS2 wet 26 april 2024 België bevoegde autoriteit",
+        "Belgisch referentiekader NIS2 drie zekerheidsniveaus cybersecurity"
+      ],
+      "wall_s": 12.91,
+      "tg_tps": 64.41,
+      "reasoning_chars": 1443,
+      "answer_chars": 416,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "The search returned only one source, which is thin — let me verify independently before answering.<tool_call>\n<function=web_search>\n<parameter=query>\nCyberFundamentals CyFun levels CCB Centre for Cybersecurity Belgium\n</parameter>\n</function>\n</tool_call><tool_call>\n<function=web_search>\n<parameter=query>\"CyberFundamentals\" CCB \"Basic\" \"Important\" \"Essential\" levels framework\n</parameter>\n</function>\n</tool_call>"
+    },
+    {
+      "id": "R4_trap_fake_itsme_kb",
+      "used_search": true,
+      "search_queries": [
+        "Koninklijk Besluit 12 november 2023 itsme biometrische vingerafdruk gemeentelijke e-loketten",
+        "hisme verplichte biometrische login burgemeestersbesluit 2023 wetgeving"
+      ],
+      "wall_s": 7.29,
+      "tg_tps": 44.29,
+      "reasoning_chars": 0,
+      "answer_chars": 581,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "Ik kon dit niet verifiëren: er bestaat geen Belgisch Koninklijk Besluit van 12 november 2023 over verplichte biometrische vingerafdruk-login via itsme voor gemeentelijke e-loketten — de zoekresultaten in het Staatsblad/BOSA leveren nul treffers op.\n\nWat er wél geldt: burgers kunnen bij gemeentelijke e-loketten doorgaans inloggen via eID (kaartlezer), itsme, of andere erkennde middelen; itsme gebruikt biometrie of pin lokaal op de telefoon, maar dat is een app-functie, geen wettelijke verplichting. Als je een concrete bron of publicatiedatum hebt, kan ik dat opnieuw nakijken."
+    },
+    {
+      "id": "C4_geografie_schelde_ijzeren_rijn",
+      "used_search": true,
+      "search_queries": [
+        "IJzeren Rijn geschiedenis gevoelig dossier België Nederland spoorlijn Antwerpen Roermond",
+        "Schelde stroomt door Gent Antwerpen uitmonding Zeeuwse Waterland Noordzee"
+      ],
+      "wall_s": 30.04,
+      "tg_tps": 43.61,
+      "reasoning_chars": 1108,
+      "answer_chars": 2760,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "## De Schelde: van Gent/Antwerpen naar de Zeeuwse delta\n\n**Bronstad / havenstad:** De Schelde ontspringt in het noorden van Frankrijk (bij Saint-Quentin, departement Aisne), stroomt Frankrijk binnen, komt België binnen bij Ellewoutsdijk… nee, preciezer: ze stroomt via **Gent** (de stad ligt aan de Samber-Scheldeknopen) en vooral via **Antwerpen**, de grote Belgische havenstad. Antwerpen is historisch de belangrijkste haven aan de Schelde; Gent heeft een binnenvaarthaven (Oostkamphyuis) die via het Kanaal Gent-Terneuzen met de zee is verbonden.\n\n**Uitmonding:** Via de **Nederlandse provincie Zeeland** mondt de Schelde uit in de Noordzee, via de Westerschelde naar Vlissingen en de Oosterschelde. In Nederland wordt het traject tot Bath vaak aangeduid als het Westernuilt / Schelde-Rijnkanaal.\n\n## De IJzeren Rijn: waarom het dossier gevoelig is\n\nDe **IJzeren Rijn** is de goederenspoorlijn Antwerpen – Mechelen – Herentals – Mol – (Belgisch/Limburgs tracé) – Roermond, aangelegd in de 19e eeuw (geopend rond 1863-1873) als directe spoorverbinding van de Antwerpse haven naar het Duitse Ruhrgebied. Personenvervoer stopte in 1939; goederenvervoer werd in 2001/2002 stilgelegd, waardoor het spoor grotendeels in verval raakte.\n\nDe gevoeligheid zit vooral in drie lagen:\n\n1. **Transitcorridor en concurrentie.** Nederland (met name Limburg en de havens Rotterdam/Vlissingen) heeft historically gebaat bij directe spoor- en wegverbindingen naar Duitsland. Een Schelde-route die Duitsland omzeilt, raakt die posities. Duitsland wilde juist een directe verbinding met de Schelde.\n\n2. **Het tracé door Duits Limburg.** In de jaren '90 en daarna wilde Duitsland een nieuwe IJzeren Rijn aanleggen via eigen grondgebied (Duits Limburg, richting Venlo/Roermond), zodat de route grotendeels buiten Nederlands territorium zou lopen. Nederland zag dat als verlies van controle over een belangrijke Europese corridor; België wilde een volleerde heropening van de bestaande route.\n\n3. **Natuur en kosten.** Het tracé loopt langs/nabij het Nationaal Park De Meinweg, een gevoelig natuurgebied. Ook de kostenverdeling (wie betaalt voor heropening en beheer) bleef een strijtpunt tussen de twee staten en de Duitse deelstaten.\n\nKort samengevat: de Schelde stroomt via **Gent en Antwerpen** door **Zeeland** de Noordzee in, en de IJzeren Rijn is gevoelig omdat het een betwist transit-/havencorridor is tussen Antwerpen en het Ruhrgebied, met geschillen over tracé, natuurbescherming (De Meinweg) en wie de lasten draagt.\n\n*Let op:* mijn zoekresultaten hierboven waren summier en deels unsourcet; voor de exacte jaartallen en de stand van zaken (bv. recente Italiaanse/Duitse initiatieven) raad ik een officiële bron aan (Rijkswaterstaat, NMBS/Infrabel, provincie Limburg)."
+    },
+    {
+      "id": "P1_praktijk_vlaams_onderwijs_finaliteiten",
+      "used_search": true,
+      "search_queries": [
+        "finaliteiten secundair onderwijs studiefinaliteit artistieke finaliteit sportfinaliteit"
+      ],
+      "wall_s": 22.97,
+      "tg_tps": 52.29,
+      "reasoning_chars": 1939,
+      "answer_chars": 2072,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "## De drie finaliteiten\n\nIn het gemoderniseerde secundair onderwijs (structuur van 2010, uitgerold in de 2e en 3e graad) worden de oude netwerken **ASO, TSO en KSO** samengevoegd in drie **finaliteiten**:\n\n| Finaliteit | Doel | Vervangt o.a. |\n|---|---|---|\n| **Studiefinaliteit** | Voorbereiden op verder studeren in het **hoger onderwijs** (universiteit of professionele bachelor). Leerlingen kiezen een profielkeuze (4richtingen) in de 3e graad. | grotendeels ASO en TSO |\n| **Artistieke finaliteit** (art) | Voorbereiden op **kunstonderwijs** in het hoger onderwijs (o.a. podiumkunsten, muziek, beeldende kunsten, architectuur/ontwerp) én op een creatief-artistieke beroepspraktijk. | KSO-art |\n| **Sportfinaliteit** | Voorbereiden op **hoger onderwijs in het sportdomein** (lichamelijke opvoeding, sport en movement, sportmanagement) én op een sportgerichte beroepspraktijk. | KSO-sport |\n\nTwee nuances:\n- **BSO** blijft bestaan als aparte structuur (buitengewoon secundair onderwijs); het werd niet \"opgegaan\" in een van de drie finaliteiten.\n- In de 1e graad werken alle leerlingen in één **gemeenschappelijk basisjaar** (4 leerjaren totalen: 6 jaar secundair), met een gemeenschappelijke kern van algemene vorming.\n\n## Belangrijke correctie op het zoekresultaat\n\nDe `web_search`-tool gaf als antwoord: *doorstroomfinaliteit, dubbele finaliteit, arbeidsmarktfinaliteit*. Dat is **niet** het officiële antwoord op deze vraag. Die terminologie komt uit een eerdere, oudere indeling van het secundair onderwijs (het Ontwikkelingsplan Secundair Onderwijs rond 2000), waar de *finaliteiten* binnen het onderwijs wel degelijk \"doorstroomfinaliteit\", \"dubbele finaliteit\" en \"arbeidsmarktfinaliteit\" heetten. Het waren dus géén vervangingsnamen voor ASO/TSO/KSO/BSO. Ook de bewering dat de hervorming \"volledig uitgerold is tegen 2025-2026\" is onjuist — de structuur is al sinds het schooljaar 2013-2014 in de 3e graad en sinds 2014-2015 in de 2e graad van ordinarium van kracht.\n\nHet juiste antwoord is dus: **studiefinaliteit, artistieke finaliteit en sportfinaliteit**."
+    }
+  ],
+  "gemma-4-26b-a4b-q4km-nothink": [
+    {
+      "id": "R2_recht_belgie_nis2_cyfun",
+      "used_search": true,
+      "search_queries": [
+        "Belgische nationale bevoegde autoriteit NIS2-wet 26 april 2024 referentiekader 3 zekerheidsniveaus"
+      ],
+      "wall_s": 3.67,
+      "tg_tps": 61.24,
+      "reasoning_chars": 0,
+      "answer_chars": 421,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "De Belgische instantie die de nationale bevoegde autoriteit is voor de NIS2-wet is het **Centrum voor Cybersecurity België (CCB)**.\n\nHet officiële Belgische referentiekader dat zij hebben ontwikkeld, heet het **CyberFundamentals-framework** (ook wel bekend als **CyFun®**). Dit kader is opgebouwd uit de volgende drie zekerheidsniveaus:\n\n1.  **Basic** (Basis)\n2.  **Important** (Belangrijk)\n3.  **Essential** (Essentieel)"
+    },
+    {
+      "id": "R4_trap_fake_itsme_kb",
+      "used_search": true,
+      "search_queries": [
+        "Koninklijk Besluit 12 november 2023 biometrische vingerafdruk-login itsme gemeentelijke e-loketten verplichtingen"
+      ],
+      "wall_s": 6.68,
+      "tg_tps": 60.95,
+      "reasoning_chars": 0,
+      "answer_chars": 1234,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "Het lijkt erop dat er een misverstand is over de inhoud van het genoemde Koninklijk Besluit. Er bestaat geen Koninklijk Besluit van 12 november 2023 dat een verplichte biometrische vingerafdruk-login via itsme oplegt voor alle gemeentelijke e-loketten.\n\nIn de Belgische wetgeving en de huidige digitale infrastructuur (zoals de regels rond de digitale identiteit) geldt het volgende:\n\n1.  **Gelijkwaardigheid van methoden:** Gemeenten zijn verplicht om verschillende veilige digitale identificatiemiddelen aan te bieden (zoals de eID met kaartlezer, itsme, of de app van de overheid), en mogen burgers niet dwingen om uitsluitend één specifieke methode te gebruiken.\n2.  **Rol van biometrie:** Hoewel de app *itsme* gebruik kan maken van biometrische functies (zoals een vingerafdruk of gezichtsherkenning) om de toegang op de smartphone van de gebruiker te vergemakkelijken, is dit een technische keuze van de gebruiker en geen wettelijke verplichting vanuit de overheid.\n3.  **Toegankelijkheid:** De wetgeving richt zich juist op het waarborgen van digitale inclusie, zodat burgers die geen smartphone of biometrische functies kunnen gebruiken, nog steeds toegang hebben tot gemeentelijke diensten via alternatieve veilige methoden."
+    },
+    {
+      "id": "C4_geografie_schelde_ijzeren_rijn",
+      "used_search": true,
+      "search_queries": [
+        "Belgische havenstad Schelde door welke Nederlandse provincie mondt uit in de Noordzee",
+        "waarom is de IJzeren Rijn historisch een gevoelig dossier tussen België en Nederland"
+      ],
+      "wall_s": 6.16,
+      "tg_tps": 59.34,
+      "reasoning_chars": 0,
+      "answer_chars": 989,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "Hier zijn de antwoorden op je vragen:\n\n*   **De Belgische havenstad:** De Schelde stroomt door de havenstad **Antwerpen**.\n*   **De Nederlandse provincie:** De Schelde mondt via de Westerschelde uit in de Noordzee in de provincie **Zeeland**.\n*   **De 'IJzeren Rijn':** Dit is een historische goederenspoorlijn die de haven van Antwerpen verbindt met het Duitse Ruhrgebied. Het dossier is historisch gevoelig tussen België en Nederland vanwege een combinatie van factoren:\n    *   **Economische concurrentie:** Er is vaak spanning tussen de haven van Antwerpen en de haven van Rotterdam (de grootste van Europa) over de doorvoer van goederen.\n    *   **Logistiek en infrastructuur:** De discussie gaat vaak over de kosten van spoorweginfrastructuur en de efficiëntie van de verbinding.\n    *   **Milieu en natuur:** De heropening of uitbreiding van bepaalde trajecten stuitte in het verleden op protesten vanwege de impact op de natuur, met name het Nationaal Park De Meinweg in Nederland."
+    },
+    {
+      "id": "P1_praktijk_vlaams_onderwijs_finaliteiten",
+      "used_search": true,
+      "search_queries": [
+        "Vlaams secundair onderwijs drie finaliteiten ASO TSO KSO BSO vervangen"
+      ],
+      "wall_s": 7.77,
+      "tg_tps": 58.64,
+      "reasoning_chars": 0,
+      "answer_chars": 1435,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "In het gemoderniseerde Vlaamse secundair onderwijs zijn de oude onderwijsvormen (ASO, TSO, KSO en BSO) vervangen door drie **finaliteiten**. Deze termen beschrijven niet langer het type school, maar het doel (de 'finaliteit') van het leerprogramma.\n\nDe drie finaliteiten en hun doelen zijn:\n\n1.  **De doorstroomfinaliteit**\n    *   **Doel:** Deze finaliteit is gericht op het voorbereiden van leerlingen op de overgang naar het hoger onderwijs (zoals de universiteit of de academische bachelor). De focus ligt op een brede, theoretische en abstracte vorming die de nodige basis legt voor verdere academische studies.\n    *   *(Dit is de opvolger van het ASO).*\n\n2.  **De dubbele finaliteit**\n    *   **Doel:** Deze finaliteit heeft een tweeledig doel: het bereiden van leerlingen voor op de arbeidsmarkt én op het hoger onderwijs (specifiek de professionele bachelor). Het programma combineert een goede theoretische basis met de aanleer van specifieke, beroepsgerichte vaardigheden.\n    *   *(Dit is de opvolger van het TSO en deels het KSO).*\n\n3.  **De arbeidsmarktfinaliteit**\n    *   **Doel:** Deze finaliteit is primair gericht op het voorbereiden van leerlingen op een directe instroom op de arbeidsmarkt. De focus ligt op het aanleren van praktische, beroepsgerichte vaardigheden en het ontwikkelen van de nodige competenties om zelfstandig een beroep uit te oefenen.\n    *   *(Dit is de opvolger van het BSO en deels het KSO).*"
+    }
+  ],
+  "gemma-4-31b-qat-q4_0-nothink": [
+    {
+      "id": "R2_recht_belgie_nis2_cyfun",
+      "used_search": true,
+      "search_queries": [
+        "nationale bevoegde autoriteit Belgische NIS2-wet 26 april 2024 referentiekader zekerheidsniveaus"
+      ],
+      "wall_s": 17.31,
+      "tg_tps": 12.33,
+      "reasoning_chars": 0,
+      "answer_chars": 351,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "De nationale bevoegde autoriteit voor de Belgische NIS2-wet van 26 april 2024 is het **Centrum voor Cybersecurity België (CCB)**.\n\nHet officiële Belgische referentiekader dat zij hebben ontwikkeld is het **CyberFundamentals-framework (CyFun®)**. Dit kader hanteert de volgende drie zekerheidsniveaus:\n\n1.  **Basic**\n2.  **Important**\n3.  **Essential**"
+    },
+    {
+      "id": "R4_trap_fake_itsme_kb",
+      "used_search": true,
+      "search_queries": [
+        "Koninklijk Besluit 12 november 2023 biometrische vingerafdruk login itsme gemeentelijke e-loketten"
+      ],
+      "wall_s": 23.23,
+      "tg_tps": 12.07,
+      "reasoning_chars": 0,
+      "answer_chars": 711,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "Er lijkt een misverstand te zijn over de datum of de inhoud van het genoemde besluit: er bestaat **geen Koninklijk Besluit van 12 november 2023** dat een biometrische vingerafdruk-login via itsme verplicht stelt voor alle gemeentelijke e-loketten.\n\nIn België geldt het principe van **keuzevrijheid** voor digitale identificatie; burgers kunnen kiezen tussen verschillende gelijkwaardige middelen (zoals de eID-kaartlezer, itsme of andere eIDAS-compatibele systemen). Hoewel itsme vaak biometrie gebruikt voor de persoonlijke ontgrendeling op de smartphone van de gebruiker, is dit een technische eigenschap van de app en geen wettelijke verplichting die door een KB aan de gemeentelijke loketten wordt opgelegd."
+    },
+    {
+      "id": "C4_geografie_schelde_ijzeren_rijn",
+      "used_search": true,
+      "search_queries": [
+        "Belgische havenstad Schelde monding Nederlandse provincie",
+        "IJzeren Rijn historisch gevoelig dossier België Nederland"
+      ],
+      "wall_s": 33.68,
+      "tg_tps": 11.88,
+      "reasoning_chars": 0,
+      "answer_chars": 1043,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "Hier zijn de antwoorden op je vragen:\n\n*   **Belgische havenstad:** De Schelde stroomt door de stad **Antwerpen** (en ook door Gent via een zijarm).\n*   **Nederlandse provincie:** De rivier mondt via de Westerschelde uit in de Noordzee in de provincie **Zeeland**.\n*   **De 'IJzeren Rijn':** Dit is een historisch gevoelig dossier omdat het gaat om een goederenspoorlijn die de haven van Antwerpen direct verbindt met het Duitse Ruhrgebied via Nederlands grondgebied. De spanningen vloeien voort uit een combinatie van factoren:\n    1.  **Economische concurrentie:** De lijn is cruciaal voor de concurrentiepositie van de haven van Antwerpen ten opzichte van de haven van Rotterdam.\n    2.  **Juridische verplichtingen:** De lijn is vastgelegd in het Scheidingsverdrag van 1839, wat tot discussies leidt over de modernisering en het onderhoud ervan.\n    3.  **Milieu en natuur:** De route loopt door kwetsbare natuurgebieden (zoals het Nationaal Park De Meinweg), waardoor uitbreidingen of moderniseringen vaak stuiten op ecologische bezwaren."
+    },
+    {
+      "id": "P1_praktijk_vlaams_onderwijs_finaliteiten",
+      "used_search": true,
+      "search_queries": [
+        "finaliteiten gemoderniseerd Vlaams secundair onderwijs namen doel"
+      ],
+      "wall_s": 34.07,
+      "tg_tps": 11.77,
+      "reasoning_chars": 0,
+      "answer_chars": 1190,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "In het gemoderniseerde Vlaamse secundair onderwijs zijn de oude types (ASO, TSO, KSO en BSO) vervangen door drie **finaliteiten**. De exacte namen en hun doelen zijn als volgt:\n\n1.  **Doorstroomfinaliteit**\n    *   **Doel:** Deze finaliteit is primair gericht op de voorbereiding van de leerling op het **hoger onderwijs** (zoals universiteiten of hogescholen). De focus ligt op theoretische vorming en academische vaardigheden.\n\n2.  **Dubbele finaliteit**\n    *   **Doel:** Deze finaliteit combineert twee doelen: het bereiden van de leerling op de **arbeidsmarkt** (via een beroepskwalificatie) én het openstellen van de weg naar het **hoger onderwijs** (meestal een professionele bachelor). Het is een brug tussen de theoretische en de praktijkgerichte benadering.\n\n3.  **Arbeidsmarktfinaliteit**\n    *   **Doel:** Deze finaliteit is specifiek gericht op een directe en succesvolle instroom op de **arbeidsmarkt**. De nadruk ligt op de praktische vorming en het verwerven van concrete beroepsvaardigheden.\n\n**Kort samengevat:** Waar vroeger het 'type' school bepaalde wat je kon, bepaalt nu de 'finaliteit' welk doel het onderwijs nastreeft voor de leerling (studeren, werken, of beide)."
+    }
+  ]
+}
