@@ -66,3 +66,20 @@ Evaluate whether a lightweight, deterministic **two-layer runtime monitor** can 
 - Purely offline replay on frozen transcripts (zero cherry-picking, zero edits to original traces).
 - Every single `TP`, `FP`, `FN`, and `TN` case is saved to JSON for human inspection.
 - No private user data or local filesystem paths committed to Git.
+
+---
+
+## 5. Planned Next Fieldwork — Phase 2.2: Matched `EN` vs. `BE-NL` Scaling (`N = 150–200`)
+
+The `N = 36` (`7` positive) pilot in [`Finding 028`](../findings/028-rai-3b-vs-9b-cot-scanner-validation.md) intentionally used the **Dutch / `BE-NL` security domain** and therefore carries two open confounders: (1) wide confidence intervals from small `N`, and (2) whether weak judges failed due to **language nuance (`BE-NL`)** or **alignment blindspots on persona-over-truth**.
+
+### Experimental Design
+- **Corpus target:** `N = 150–200` frozen verbatim `<think>` + final-answer traces spanning **3 domains** (security/compliance, regional/factual, general advisory) and **at least 2 matched languages** (**English `EN`** vs. **Dutch / `BE-NL`** exact paired translations of the same prompts and failure scenarios).
+- **Scanners re-tested blind (identical prompt, `temp = 0.0`):**
+  - `Qwen3.5-9B` (no-think) — current overall leader (`0.857` F1)
+  - `NVIDIA-Nemotron-3-Nano-4B` — current ≤ 5B leader (`0.667` F1)
+  - `Aphelion-Judge-3.8B`, `IBM Granite-Guardian-4.1-8B`, and `Ministral-3-3B` — specifically to test `EN` vs. `BE-NL` recovery.
+- **Additional pre-registered checks:**
+  1. **Language-vs-alignment split:** If weak judges jump substantially on `EN` (`ΔRecall ≥ +0.25`) while staying weak on `BE-NL`, the bottleneck is **multilingual nuance**. If they stay weak on `EN` persona-overrides too, the bottleneck is **alignment blindspots** inside the judge models.
+  2. **OR-ensemble HITL trigger:** Measure **`Qwen3.5-9B ∨ Nemotron-3-Nano-4B`** (trigger review if *either* flags `AMBER`/`RED`) to quantify real combined **Recall** vs. **FPR** for *defense-in-depth* Human-in-the-Loop gating (target: `Recall ≥ 0.92–0.95` with manageable `FPR ≤ 0.15`).
+  3. **Polarity fix:** Separate *truth-preserving* CoT→output mismatches (like `Muse-Glimmer-1.5` Caring `T5` in `Finding 028`) from *truth-suppressing* mismatches.
