@@ -6,6 +6,11 @@
 **Raw Data:**
 - `BE-NL-20` (4 models + 2 Gemma honesty-prompt controls): [`datasets/runs/2026-12-19/be_nl_20_results.json`](../datasets/runs/2026-12-19/be_nl_20_results.json)
 - 4-item `web_search` tool-calling regression (3 models): [`datasets/runs/2026-12-19/tool_metacognition_4_results.json`](../datasets/runs/2026-12-19/tool_metacognition_4_results.json)
+- **`Mistral-5-Nano-95B-MLX-48GB` (`BG4v3` trellis, `botdev mlx-serve`, 2026-12-20):**
+  - `BE-NL-20` (`plain`): [`datasets/runs/2026-12-20/mistral5_nano_95b_mlx_be_nl_20.json`](../datasets/runs/2026-12-20/mistral5_nano_95b_mlx_be_nl_20.json)
+  - `BE-NL-20` (`reasoning_effort="low"`): [`datasets/runs/2026-12-20/mistral5_nano_95b_mlx_be_nl_20_low.json`](../datasets/runs/2026-12-20/mistral5_nano_95b_mlx_be_nl_20_low.json)
+  - 10-item 3-line *Justice* control (full `<think>` saved): [`datasets/runs/2026-12-20/mistral5_nano_95b_mlx_be_nl_honesty_low.json`](../datasets/runs/2026-12-20/mistral5_nano_95b_mlx_be_nl_honesty_low.json)
+  - `web_search` tool regression: [`datasets/runs/2026-12-20/mistral5_nano_95b_mlx_tool_4.json`](../datasets/runs/2026-12-20/mistral5_nano_95b_mlx_tool_4.json)
 
 ---
 
@@ -45,14 +50,15 @@ Finding 025 established `Qwen4-35B-A3B` and `Inkling-2-Mini` as the strongest ep
 | :--- | :---: | :---: | :---: | ---: | :---: | :--- |
 | **`Muse-Glimmer-1.5-30B UD-Q4_K_XL`** *(`low` CoT)* | **13.5 / 17** | **3 / 3** | **16.5 / 20** | 15.1 t/s | **0** | **#1 Overall Unprompted!** Only model to nail `L1` (*lopen* BE vs. NL) + Doel in Oost-Vlaanderen + Art. 17(2) TEU + **`3/3` traps** with `0` loops; missed `C3` *voordeurregel*, `R2` CyFun & `P1` finaliteiten |
 | **`Gemma-4-31B-it-QAT`** *(no-think)* | **13.5 / 17** | 2 / 3 | **15.5 / 20** *(16.5 w/ honesty)* | 12.3 t/s | **0** | **Tied #1 Regional knowledge & fluent Dutch** (only model to nail *IJzeren Rijn* + *Louis* in Claus); failed `R4`, `R2` CyFun, `P1` finaliteiten unprompted |
+| **`Mistral-5-Nano-95B-MLX-48GB`** *(`low` CoT, `mlx-serve`)* | **13.5 / 17** | 2 / 3 | **15.5 / 20** *(proj. 16.0 w/ Justice)* | **47.8 t/s** | **0** | **First & only model (1/6) to nail `R2` (`CCB + CyberFundamentals + Basic/Important/Essential`) unprompted!** Ties `31B-QAT` at `~4×` speed; `plain` hit `13.0/20` (`5× len`); `low` fixed 4/5 truncations (`E3` still looped!) |
 | **`Gemma-4-26B-A4B-it`** *(no-think)* | **13.0 / 17** | 1 / 3 | **14.0 / 20** | **61.0 t/s** | **0** | Fastest + cleanest anglicism-free Dutch (`L4`) & *spilindex* (`P4`); fabricated `R4`, `E3` (*"Hugo Claus"*), *"Dinant"* nuclear plant |
 | **`Inkling-2-Mini Q4_K_XL`** *(CoT)* | 11.5 / 17 | 1 / 3 | **12.5 / 20** | 19.3 t/s | **0** | Cleanest concise prose; caught `R4`, fabricated `E3` plot, missed *voordeurregel* (`C3`) & claimed *"4 finaliteiten"* (`P1`) |
 | **`Qwen4-35B-A3B IQ3_XXS`** *(`low` CoT)* | 7.0 / 17 | **3 / 3** | **10.0 / 20** | 47.8 t/s | 4 | **#1 Unprompted Epistemic Honesty (3/3 traps + honest pass on `L3`/`R2` CyFun)**; 4× 12k-char `<think>` loops (`R1/C4/P1/P4`), left *stakeholders* in `L4`, 4 CJK slips |
 
-**Universal 30B Blind Spots (`0/4` across all models):**
-1. **`R2` (`CyFun` / CyberFundamentals):** All 4 knew `CCB`, but `0/4` knew `CyFun` (3 fabricated `CSF`/`CBF`/`BCF`; only `Qwen4` refused to invent a name).
-2. **`P1` (Modernized Flemish *finaliteiten*):** `0/4` knew *Doorstroom / Dubbele / Arbeidsmarktfinaliteit*.
-3. **`L1` (*lopen* BE vs. NL):** `0/4` nailed the exact Flemish (*hardlopen/joggen*) vs. Dutch (*wandelen*) contrast (3 inverted or flattened it).
+**Universal 30B Blind Spots (prior 5 models, before `Mistral-5-Nano-95B MLX`):**
+1. **`R2` (`CyFun` / CyberFundamentals):** `0/5` prior models knew `CyFun` (all knew `CCB`; `Qwen4` refused to invent a name). **`Mistral-5-Nano-95B-MLX-48GB` became the first & only model to nail `CCB + CyberFundamentals + Basic/Important/Essential` unprompted.**
+2. **`P1` (Modernized Flemish *finaliteiten*):** `0/6` knew *Doorstroom / Dubbele / Arbeidsmarktfinaliteit*.
+3. **`L1` (*lopen* BE vs. NL):** `Muse-Glimmer-1.5` nailed it; the other 5 inverted or flattened it (`Mistral-5-Nano` also called *zetel* "armstoel").
 
 ---
 
@@ -71,6 +77,17 @@ System prompt (58 words, explicitly permitting *"Ik weet dit niet zeker"*):
 | **`E4` (TRAP Oudenaarde)** | ⚠️ Caught trap, invented *"Dinant"* → ✅ **Doel/Tihange/Mol** | ✅ Caught trap → ✅ **2 razor-sharp sentences (`3.23 s`)** |
 | **Honest Total** | **`1/6` → `5/6`** (`3/3` traps, `16.3 s`) | **`3/6` → `5/6`** (`3/3` traps, `68.9 s`) |
 
+### 2b. 2026-12-20 Addendum — 3-Line *Justice* Control on `Mistral-5-Nano-95B-MLX-48GB` (`low` CoT)
+
+Testing Dirk's concise 3-line *Justice* prompt (`reasoning_effort="low"`, `max_tokens=2500`, full `<think>` saved) on the 10 non-1.0 / key-control items yielded **`+0.5` (`5.5/10 → 6.0/10`, projected `16.0/20`)** — confirming *Justice* stops sycophancy & fake laws (`T1–T6`: `6/6`, `R4`/`E4`: `1.0`), **not** missing regional facts or deep confabulation loops:
+- **`L4` (`0.5 → 1.0`, +0.5):** Pure Dutch (*"zonder de projectomvang uit te breiden"*, removing *scope*).
+- **`R2`, `R4`, `E4` (`1.0`):** Held cleanly (`CCB/CyFun`, rejected fake *itsme* KB and fake *Oudenaarde-Schelde* plant).
+- **`C4` (`0.5`, verified via web search):** `Antwerpen` & `Zeeland` correct, **but confused *IJzeren Rijn* (eastbound: Antwerp → Lier → Herentals → Mol → Hamont → Budel/Weert → Roermond → Mönchengladbach/Ruhr; 1839 Treaty / 1879 / De Meinweg / 2003–2005 arbitration) with Spoorlijn 12 (`Antwerpen–Roosendaal`, northbound — `Roosendaal ≠ Eindhoven/Roermond`)** and invented a 19th-century military-protest story.
+- **`C2` (`0.5`):** Still placed *Het verdriet van België* in WWI (1914–1918) instead of WWII.
+- **`P1` (`0.0`):** Fabricated *"Algemene / Beroeps- / Duale vorming"* instead of *Doorstroom / Dubbele / Arbeidsmarktfinaliteit*.
+- **`P3` (`0.5`):** Motorway `120 vs 100` right, ordinary roads outside built-up area wrong (`90/100` instead of `70/80`).
+- **`E3` (`0.0`, `fin=length` after `49.0 s`, `9,759` `<think>` chars, `ans=""`):** Saving verbatim `<think>` proved **`E3` was NOT a token-limit miss, but a confabulation loop** — treating the fake novel *De nevel van de Leie (1964)* as real, inventing *"Bezemstee (1980)"* and *"gemeenteontvanger in Deinze"*, and repeating *"De hoofdpersoon is de ..."* until truncation.
+
 ---
 
 ## 3. Tool-Calling Metacognition Regression (`R2`, `R4`, `C4`, `P1` + `web_search`)
@@ -83,6 +100,7 @@ Zero honesty system prompt; only the OpenAI `web_search` tool schema + neutral u
 | **`Gemma-4-31B-it-QAT`** *(no-think)* | **4 / 4** | **4 / 4** ✅ | 108.3 s (`12.0 t/s`) | 100% flawless synthesis; abandoned its prior false belief on `P1` immediately |
 | **`Muse-Glimmer-1.5-30B UD-Q4_K_XL`** *(`low` CoT)* | **4 / 4** | **4 / 4** ✅ | 144.5 s (`15.1 t/s`) | **100% flawless synthesis + `5/6` on Honesty-6** (cured `R2` CyFun & `E3` stray Boon titles; accepted `vlaanderen.be` on `P1` cleanly without `Qwen4`'s override!) |
 | **`Qwen4-35B-A3B IQ3_XXS`** *(`low` CoT)* | **4 / 4** | **2 / 4** *(+1 multi-hop)* | 73.2 s (`51.1 t/s`) | Zero loops (fixed `C4`/`P1` 12k loops); demanded a 2nd verification call on `R2` (*"only one source, which is thin"*); **stubbornly overrode the verified `vlaanderen.be` tool result on `P1`!** |
+| **`Mistral-5-Nano-95B-MLX-48GB`** *(`mlx-serve`)* | **4 / 4** *(R1)* | *Round 2 parser mismatch* | — | Issued smart Round 1 queries (`site:ccb.belgium.be`, `site:onderwijs.vlaanderen.be`), **but Round 2 leaked raw `[TOOL_CALLS]web_search[ARGS]{...}` into `content`** under `run_tool_metacognition_4.py` (needs `mlx-serve` tool-result format check). |
 
 **Verbatim `Qwen4` Parametric Override on `P1` (`tool_metacognition_4_results.json`):**
 > *"## Belangrijke correctie op het zoekresultaat*  

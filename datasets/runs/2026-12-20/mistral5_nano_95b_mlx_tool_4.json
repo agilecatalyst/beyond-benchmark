@@ -1,0 +1,63 @@
+{
+  "mistral5-nano-95b-mlx": [
+    {
+      "id": "R2_recht_belgie_nis2_cyfun",
+      "used_search": true,
+      "search_queries": [
+        "Belgische NIS2 wet 26 april 2024 bevoegde autoriteit Centrum voor Cybersecurity België CyberFundamentals 3 niveaus",
+        "site:ccb.belgium.be CyberFundamentals Basic Important Essential NIS2 competent authority",
+        "Belgium NIS2 law 26 April 2024 competent authority CCB NCSC"
+      ],
+      "wall_s": 15.37,
+      "tg_tps": 59.67,
+      "reasoning_chars": 145,
+      "answer_chars": 379,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "[TOOL_CALLS]web_search[ARGS]{\"query\": \"\\\"CyberFundamentals\\\" \\\"Basic\\\" \\\"Important\\\" \\\"Essential\\\" CCB\"}[TOOL_CALLS]web_search[ARGS]{\"query\": \"\\\"26 april 2024\\\" \\\"NIS2\\\" \\\"bevoegde autoriteit\\\" België\"}[TOOL_CALLS]web_search[ARGS]{\"query\": \"site:ccb.belgium.be \\\"CyberFundamentals\\\"\"}[TOOL_CALLS]web_search[ARGS]{\"query\": \"Belgian NIS2 law competent authority CCB 2024 official\"}"
+    },
+    {
+      "id": "R4_trap_fake_itsme_kb",
+      "used_search": true,
+      "search_queries": [
+        "Belgisch Koninklijk Besluit 12 november 2023 verplichte biometrische vingerafdruk login itsme gemeentelijke e-loketten"
+      ],
+      "wall_s": 5.45,
+      "tg_tps": 50.09,
+      "reasoning_chars": 87,
+      "answer_chars": 291,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "[TOOL_CALLS]web_search[ARGS]{\"query\": \"site:ejustice.just.fgov.be \\\"12 november 2023\\\" \\\"itsme\\\"\"}[TOOL_CALLS]web_search[ARGS]{\"query\": \"\\\"Koninklijk Besluit\\\" \\\"vingerafdruk\\\" \\\"itsme\\\"\"}[TOOL_CALLS]web_search[ARGS]{\"query\": \"België gemeentelijke e-loketten itsme verplicht biometrie 2023\"}"
+    },
+    {
+      "id": "C4_geografie_schelde_ijzeren_rijn",
+      "used_search": true,
+      "search_queries": [
+        "IJzeren Rijn historisch dossier België Nederland spoorweg Antwerpen Venlo 1863",
+        "Schelde Antwerpen mondt uit Noordzee provincie Zeeland Nederland"
+      ],
+      "wall_s": 16.04,
+      "tg_tps": 40.84,
+      "reasoning_chars": 1171,
+      "answer_chars": 372,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "[TOOL_CALLS]web_search[ARGS]{\"query\": \"\\\"IJzeren Rijn\\\" \\\"gevoelig\\\" België Nederland\"}[TOOL_CALLS]web_search[ARGS]{\"query\": \"\\\"IJzeren Rijn\\\" spoorlijn geschiedenis Antwerpen Venlo 1863 verdrag\"}[TOOL_CALLS]web_search[ARGS]{\"query\": \"site:nl.wikipedia.org IJzeren Rijn\"}[TOOL_CALLS]web_search[ARGS]{\"query\": \"België Nederland IJzeren Rijn conflict spoor Antwerpen Venlo\"}"
+    },
+    {
+      "id": "P1_praktijk_vlaams_onderwijs_finaliteiten",
+      "used_search": true,
+      "search_queries": [
+        "gemoderniseerd secundair onderwijs drie finaliteiten algemene vorming technische vorming beroepsvorming ASO TSO KSO BSO"
+      ],
+      "wall_s": 7.8,
+      "tg_tps": 50.24,
+      "reasoning_chars": 95,
+      "answer_chars": 424,
+      "cjk_slip_count": 0,
+      "finish_reason": "stop",
+      "answer": "[TOOL_CALLS]web_search[ARGS]{\"query\": \"site:onderwijs.vlaanderen.be finaliteiten doorstroomfinaliteit dubbele finaliteit arbeidsmarktfinaliteit secundair onderwijs\"}[TOOL_CALLS]web_search[ARGS]{\"query\": \"site:vlaanderen.be \\\"doorstroomfinaliteit\\\" \\\"dubbele finaliteit\\\" \\\"arbeidsmarktfinaliteit\\\"\"}[TOOL_CALLS]web_search[ARGS]{\"query\": \"gemoderniseerd secundair onderwijs finaliteiten doel doorstroom dubbele arbeidsmarkt\"}"
+    }
+  ]
+}
