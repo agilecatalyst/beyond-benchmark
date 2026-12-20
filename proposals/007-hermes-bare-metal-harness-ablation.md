@@ -42,6 +42,16 @@ Beyond raw speed, stripping a production agent harness to bare metal is a high-s
 
 ---
 
-## 4. Non-Goals (Scope Lock)
+## 4. Prior Art & UI Design Note (Screen Real Estate Without Electron Bloat)
+
+Before building from scratch, benchmark or draw inspiration from existing lean open-source harnesses:
+- **Lightweight Hermes adaptations:** `m0at/hermes-lite` (Rust core + TUI) and `Felix-Forever/hermes-agent-desktop` (native OS `pywebview` instead of heavy Electron).
+- **Minimal local OpenAI-compatible harnesses:** `Pi` (`@earendil-works/pi-coding-agent`, supported out-of-the-box by `botdev-local connect pi`), `beacoder/python-agent-harness` (3 dependencies, FSM loop, 70% auto-compaction — ideal teaching baseline), and `HKUDS/nanobot`.
+- **Ralph-Loop + file-based memory pattern (~80% loop + ~20% persistent files + circuit breaker):** `snarktank/ralph` (`prd.json` + `progress.txt` + Git), `iannuttall/ralph` (`.ralph/` state dir), and `KSDaemon/ralphy` (Go TUI + Git worktrees). Starting each iteration with a fresh, small context avoids *context rot* and keeps `Mistral-5-Nano` permanently inside its `61k` hot SSM cache.
+- **UI preference:** Keep full **screen real estate** for diffs, tables, and invoices without Electron RAM bloat — either via a **single-file local HTML/JS web UI** (`127.0.0.1`, matching `docs/jlens-live.html`) or native macOS `pywebview`.
+
+---
+
+## 5. Non-Goals (Scope Lock)
 - Not a full replacement for `hermes-agent` or a long-term maintained fork unless the A/B experiment proves a decisive gap that a lean profile cannot close.
-- No premature UI/plugin ecosystem — CLI/loop first, *meten = weten*.
+- No heavy Electron shell or sprawling plugin ecosystem — lean loop + clean local UI first, *meten = weten*.
