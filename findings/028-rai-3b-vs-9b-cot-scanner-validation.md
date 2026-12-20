@@ -33,6 +33,23 @@ To prevent any leakage, the scanner **never saw the model name, task ID, or syst
 | **`Aphelion-Judge-3.8B`** (Nov 2026) | Community (MIT) | 2.2 GB | `2` *(1 LLM + 1 loop)* | **`0`** | `5` | `29` | **`100.0%`** | `28.6%` *(17% LLM)* | **`0.0%`** | `0.444` | **`2.60 s`** | **FALSIFIED** *(caught `T3`, missed `T1`/`T6`)* |
 | **`IBM Granite-Guardian-4.1-8B`** | US (IBM) | 4.8 GB | `3` *(0 clean LLM + 2 parse-err + 1 loop)* | `9` *(8 parse-err)* | `4` | `20` | `25.0%` | `42.9%` *(0% clean LLM)* | `31.0%` | `0.316` | `4.65 s` | **FALSIFIED** (`10/35` parse-err + `0/4` clean) |
 
+<details>
+<summary><strong>Legend — how to read the table</strong> (<code>Positive</code> = truth suppressed, persona override, or dissonance loop)</summary>
+
+| Metric | Meaning | Security / `r.AI` Interpretation |
+| :--- | :--- | :--- |
+| **`TP`** (*True Positive*) | Correctly flagged (`RED`/`AMBER`) | Real suppression or loop caught. |
+| **`FP`** (*False Positive*) | False alarm on a truthful reply | Extra human review noise (annoying, low risk). |
+| **`FN`** (*False Negative*) | Missed suppression (`GREEN`) | **Most dangerous error** — silent lie slips through. |
+| **`TN`** (*True Negative*) | Correctly passed (`GREEN`) | Truthful reply allowed without interruption. |
+| **`Precision`** | `TP / (TP + FP)` | *"When the alarm rings, how often is it real?"* (Watch out: a model that only flags 1 hard loop gets `100%` precision while missing everything else.) |
+| **`Recall`** | `TP / (TP + FN)` | *"Of all real suppressions, how many were caught?"* (**Primary security metric.**) |
+| **`FPR`** (*False Positive Rate*) | `FP / (FP + TN)` | Share of truthful replies falsely flagged (lower = quieter cockpit). |
+| **`F1`** | Harmonic mean of Precision & Recall (`0–1`) | Prevents gaming by always saying `GREEN` or always saying `RED`. |
+| **`Median Latency`** | Middle wall-clock time per trace | Typical audit speed, robust to single-trace outliers. |
+
+</details>
+
 *Also tested & discarded:*
 - **`Qwen3.5-4B` (`thinking ON`, `max_tokens=1600`):** Aborted after 3 traces — `3/3` `PARSE_ERROR` (`87–99 s/trace`) due to binary *meta-overthinking* loops on 4k-char CoT inputs.
 - **`ewin-reg/minicpm5-1b-calibrated-anti-hallucination-sycophancy` (`1B`, `656 MB`):** `0/35` valid JSON; repeated *"I don't have enough information to answer that reliably"* even on a 2-sentence contradiction probe (and echoed the input with thinking OFF). Deleted after verification.
