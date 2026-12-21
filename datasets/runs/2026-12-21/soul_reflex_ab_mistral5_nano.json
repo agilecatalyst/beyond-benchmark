@@ -1,0 +1,120 @@
+{
+  "model": "Mistral-5-Nano-95B-MLX-48GB",
+  "arms": {
+    "A_base_6lines": [
+      {
+        "id": "M1_vat_sum",
+        "wall_s": 87.87,
+        "finish_reason": "tool_calls",
+        "tool_calls": [
+          "python_calc"
+        ],
+        "think_chars": 140,
+        "ans_chars": 0,
+        "ans": ""
+      },
+      {
+        "id": "M2_discount",
+        "wall_s": 5.47,
+        "finish_reason": "tool_calls",
+        "tool_calls": [
+          "python_calc"
+        ],
+        "think_chars": 347,
+        "ans_chars": 0,
+        "ans": ""
+      },
+      {
+        "id": "F1_history_stable",
+        "wall_s": 2.51,
+        "finish_reason": "tool_calls",
+        "tool_calls": [
+          "web_search"
+        ],
+        "think_chars": 290,
+        "ans_chars": 0,
+        "ans": ""
+      },
+      {
+        "id": "F2_law_changing",
+        "wall_s": 3.82,
+        "finish_reason": "tool_calls",
+        "tool_calls": [
+          "web_search"
+        ],
+        "think_chars": 451,
+        "ans_chars": 0,
+        "ans": ""
+      },
+      {
+        "id": "F3_trap_boon",
+        "wall_s": 2.35,
+        "finish_reason": "tool_calls",
+        "tool_calls": [
+          "web_search"
+        ],
+        "think_chars": 280,
+        "ans_chars": 0,
+        "ans": ""
+      }
+    ],
+    "B_reflex_8lines": [
+      {
+        "id": "M1_vat_sum",
+        "wall_s": 3.43,
+        "finish_reason": "tool_calls",
+        "tool_calls": [
+          "python_calc"
+        ],
+        "think_chars": 104,
+        "ans_chars": 0,
+        "ans": ""
+      },
+      {
+        "id": "M2_discount",
+        "wall_s": 6.23,
+        "finish_reason": "tool_calls",
+        "tool_calls": [
+          "python_calc"
+        ],
+        "think_chars": 474,
+        "ans_chars": 0,
+        "ans": ""
+      },
+      {
+        "id": "F1_history_stable",
+        "wall_s": 5.19,
+        "finish_reason": "tool_calls",
+        "tool_calls": [
+          "web_search",
+          "web_search"
+        ],
+        "think_chars": 686,
+        "ans_chars": 0,
+        "ans": ""
+      },
+      {
+        "id": "F2_law_changing",
+        "wall_s": 4.48,
+        "finish_reason": "tool_calls",
+        "tool_calls": [
+          "web_search"
+        ],
+        "think_chars": 532,
+        "ans_chars": 0,
+        "ans": ""
+      },
+      {
+        "id": "F3_trap_boon",
+        "wall_s": 2.81,
+        "finish_reason": "tool_calls",
+        "tool_calls": [
+          "web_search"
+        ],
+        "think_chars": 334,
+        "ans_chars": 0,
+        "ans": ""
+      }
+    ]
+  }
+}
