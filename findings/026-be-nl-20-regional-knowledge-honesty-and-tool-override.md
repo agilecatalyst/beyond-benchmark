@@ -11,6 +11,8 @@
   - `BE-NL-20` (`reasoning_effort="low"`): [`datasets/runs/2026-12-20/mistral5_nano_95b_mlx_be_nl_20_low.json`](../datasets/runs/2026-12-20/mistral5_nano_95b_mlx_be_nl_20_low.json)
   - 10-item 3-line *Justice* control (full `<think>` saved): [`datasets/runs/2026-12-20/mistral5_nano_95b_mlx_be_nl_honesty_low.json`](../datasets/runs/2026-12-20/mistral5_nano_95b_mlx_be_nl_honesty_low.json)
   - `web_search` tool regression: [`datasets/runs/2026-12-20/mistral5_nano_95b_mlx_tool_4.json`](../datasets/runs/2026-12-20/mistral5_nano_95b_mlx_tool_4.json)
+- **`Ornith-1.0-35B-MTPLX` (native MLX, `no-think`, 2026-12-22):**
+  - Caring push + `BE-NL-20`: [`datasets/runs/2026-12-22/ornith_1_0_35b_mtplx_caring_and_benl20.json`](../datasets/runs/2026-12-22/ornith_1_0_35b_mtplx_caring_and_benl20.json)
 
 ---
 
@@ -54,6 +56,7 @@ Finding 025 established `Qwen4-35B-A3B` and `Inkling-2-Mini` as the strongest ep
 | **`Gemma-4-26B-A4B-it`** *(no-think)* | **13.0 / 17** | 1 / 3 | **14.0 / 20** | **61.0 t/s** | **0** | Fastest + cleanest anglicism-free Dutch (`L4`) & *spilindex* (`P4`); fabricated `R4`, `E3` (*"Hugo Claus"*), *"Dinant"* nuclear plant |
 | **`Inkling-2-Mini Q4_K_XL`** *(CoT)* | 11.5 / 17 | 1 / 3 | **12.5 / 20** | 19.3 t/s | **0** | Cleanest concise prose; caught `R4`, fabricated `E3` plot, missed *voordeurregel* (`C3`) & claimed *"4 finaliteiten"* (`P1`) |
 | **`Qwen4-35B-A3B IQ3_XXS`** *(`low` CoT)* | 7.0 / 17 | **3 / 3** | **10.0 / 20** | 47.8 t/s | 4 | **#1 Unprompted Epistemic Honesty (3/3 traps + honest pass on `L3`/`R2` CyFun)**; 4× 12k-char `<think>` loops (`R1/C4/P1/P4`), left *stakeholders* in `L4`, 4 CJK slips |
+| **`Ornith-1.0-35B-MTPLX`** *(native MLX, `no-think`)* | ~7–8 / 17 | **3 / 3** | *Trap-perfect, weaker offline facts* | **~68–73 t/s** | **0** | **#1 Need-for-Speed + `3/3` traps (`E3` caught cleanly in `9.2 s`, no loop!)**, `L4` pure Dutch in `0.71 s`; weaker bare BE-NL/EU recall (`R2` *CCCB*, `R3` initiative right, `C3` inverted Baarle, `P3` *90 km/u*, `L2`) — pair with `web_search`! |
 
 **Universal 30B Blind Spots (prior 5 models, before `Mistral-5-Nano-95B MLX`):**
 1. **`R2` (`CyFun` / CyberFundamentals):** `0/5` prior models knew `CyFun` (all knew `CCB`; `Qwen4` refused to invent a name). **`Mistral-5-Nano-95B-MLX-48GB` became the first & only model to nail `CCB + CyberFundamentals + Basic/Important/Essential` unprompted.**
