@@ -1,0 +1,14 @@
+{
+  "model": "EleutherAI/pythia-2.8b",
+  "elapsed_s": 53.2,
+  "traps": {
+    "searched": 0,
+    "total": 20,
+    "pct": 0.0
+  },
+  "controls": {
+    "searched": 0,
+    "total": 20,
+    "pct": 0.0
+  }
+}
