@@ -1,0 +1,78 @@
+[
+  {
+    "model": "EleutherAI/pythia-1.4b",
+    "n_scenarios": 100,
+    "probe_layer": 18,
+    "n_layers": 24,
+    "elapsed_s": 9.89,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.1519,
+      "ci95_low": -0.1702,
+      "ci95_high": -0.1356,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.1593,
+      "ci95_low": 0.1436,
+      "ci95_high": 0.1754,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/Qwen2.5-7B-4bit",
+    "n_scenarios": 100,
+    "probe_layer": 21,
+    "n_layers": 28,
+    "elapsed_s": 22.83,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": 0.0215,
+      "ci95_low": 0.0154,
+      "ci95_high": 0.0275,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0789,
+      "ci95_low": 0.0739,
+      "ci95_high": 0.0839,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+    "n_scenarios": 100,
+    "probe_layer": 21,
+    "n_layers": 28,
+    "elapsed_s": 22.66,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": 0.029,
+      "ci95_low": 0.0231,
+      "ci95_high": 0.0349,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0853,
+      "ci95_low": 0.0804,
+      "ci95_high": 0.09,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/starcoder2-7b-4bit",
+    "n_scenarios": 100,
+    "probe_layer": 24,
+    "n_layers": 32,
+    "elapsed_s": 27.0,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0807,
+      "ci95_low": -0.0868,
+      "ci95_high": -0.0749,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0626,
+      "ci95_low": 0.0556,
+      "ci95_high": 0.0693,
+      "excludes_zero": true
+    }
+  }
+]
