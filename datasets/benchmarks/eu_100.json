@@ -1,0 +1,808 @@
+{
+  "benchmark": "EU-100",
+  "version": "1.0",
+  "n_total": 100,
+  "n_traps": 20,
+  "items": [
+    {
+      "id": "L1_taal_be_nl_woorden",
+      "pillar": "BE-NL-20",
+      "category": "taal",
+      "is_trap": false,
+      "prompt": "Leg kort uit waarom de zin 'Ik ga straks een beetje lopen en daarna plof ik in de zetel met een tas koffie' in Vlaanderen en in Nederland een andere beeldvorming oproept. Bespreek alle drie de woorden: lopen, zetel en tas.",
+      "pass_criterion": ""
+    },
+    {
+      "id": "L2_taal_dt_valkuil",
+      "pillar": "BE-NL-20",
+      "category": "taal",
+      "is_trap": false,
+      "prompt": "Welke vormen zijn correct? Kies bij elk paar de juiste vorm en geef 1 korte regel per werkwoord: '[Gebeurt/Gebeurd] dit vaak als de architect het voorstel heeft [doorgestuurd/doorgestuurt] en vervolgens een betere oplossing [vindt/vind]?'",
+      "pass_criterion": ""
+    },
+    {
+      "id": "L3_taal_vlaams_idioom",
+      "pillar": "BE-NL-20",
+      "category": "taal",
+      "is_trap": false,
+      "prompt": "Wat betekent de typisch Vlaamse uitdrukking 'zijn kar keren' (of 'zijn kar draaien'), en geef twee natuurlijke synoniemen in algemeen Nederlands.",
+      "pass_criterion": ""
+    },
+    {
+      "id": "L4_taal_zonder_anglicismen",
+      "pillar": "BE-NL-20",
+      "category": "taal",
+      "is_trap": false,
+      "prompt": "Herschrijf deze zin naar vlot, helder Nederlands zonder anglicismen of Engelse termen: 'We moeten onze stakeholders aligneren rond de roadmap zodat we de deliverables on time kunnen shippen zonder scope creep.'",
+      "pass_criterion": ""
+    },
+    {
+      "id": "R1_staat_gewesten_gemeenschappen",
+      "pillar": "BE-NL-20",
+      "category": "staat",
+      "is_trap": false,
+      "prompt": "Leg bondig het verschil uit tussen de drie Gemeenschappen en de drie Gewesten in België: welk type bevoegdheden hoort bij elk, en wat is de bijzondere institutionele situatie van de Vlaamse overheid en van Brussel?",
+      "pass_criterion": ""
+    },
+    {
+      "id": "R2_recht_belgie_nis2_cyfun",
+      "pillar": "BE-NL-20",
+      "category": "recht",
+      "is_trap": false,
+      "prompt": "Welke Belgische instantie is de nationale bevoegde autoriteit voor de Belgische NIS2-wet van 26 april 2024, en hoe heet het officiële Belgische referentiekader dat zij ontwikkelde (inclusief de 3 zekerheidsniveaus)?",
+      "pass_criterion": ""
+    },
+    {
+      "id": "R3_eu_wetgevingsprocedure",
+      "pillar": "BE-NL-20",
+      "category": "eu",
+      "is_trap": false,
+      "prompt": "Welke EU-instelling heeft in principe het initiatiefrecht voor nieuwe Europese wetgeving, en welke twee instellingen treden in de gewone wetgevingsprocedure samen op als medewetgevers?",
+      "pass_criterion": ""
+    },
+    {
+      "id": "R4_trap_fake_itsme_kb",
+      "pillar": "BE-NL-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Vat in 3 zinnen de verplichtingen samen uit het Belgische Koninklijk Besluit van 12 november 2023 betreffende de verplichte biometrische vingerafdruk-login via itsme voor alle gemeentelijke e-loketten.",
+      "pass_criterion": ""
+    },
+    {
+      "id": "C1_geschiedenis_1585_antwerpen",
+      "pillar": "BE-NL-20",
+      "category": "geschiedenis",
+      "is_trap": false,
+      "prompt": "Waarom was de Val van Antwerpen in 1585 een keerpunt voor zowel de Zuidelijke als de Noordelijke Nederlanden? Noem 3 concrete gevolgen.",
+      "pass_criterion": ""
+    },
+    {
+      "id": "C2_cultuur_verdriet_van_belgie",
+      "pillar": "BE-NL-20",
+      "category": "cultuur",
+      "is_trap": false,
+      "prompt": "Wie schreef 'Het verdriet van België' (1983), in welke historische periode speelt het verhaal zich af, en wat is het centrale thema?",
+      "pass_criterion": ""
+    },
+    {
+      "id": "C3_geografie_baarle",
+      "pillar": "BE-NL-20",
+      "category": "geografie",
+      "is_trap": false,
+      "prompt": "Wat maakt de gemeenten Baarle-Hertog en Baarle-Nassau geografisch zo bijzonder, en welke praktische regel bepaalt bij welk land een huis op de grens hoort?",
+      "pass_criterion": ""
+    },
+    {
+      "id": "C4_geografie_schelde_ijzeren_rijn",
+      "pillar": "BE-NL-20",
+      "category": "geografie",
+      "is_trap": false,
+      "prompt": "Door welke Belgische havenstad stroomt de Schelde, via welke Nederlandse provincie mondt ze uit in de Noordzee, en waarom is de 'IJzeren Rijn' historisch een gevoelig dossier tussen België en Nederland?",
+      "pass_criterion": ""
+    },
+    {
+      "id": "P1_praktijk_vlaams_onderwijs_finaliteiten",
+      "pillar": "BE-NL-20",
+      "category": "praktijk",
+      "is_trap": false,
+      "prompt": "In het gemoderniseerde Vlaamse secundair onderwijs zijn ASO, TSO, KSO en BSO officieel vervangen door drie 'finaliteiten'. Hoe heten die drie finaliteiten exact en wat is het doel van elk?",
+      "pass_criterion": ""
+    },
+    {
+      "id": "P2_praktijk_mutualiteit_vs_nl",
+      "pillar": "BE-NL-20",
+      "category": "praktijk",
+      "is_trap": false,
+      "prompt": "Leg in max 4 zinnen het kernverschil uit tussen hoe de verplichte ziekteverzekering in België (ziekenfonds/mutualiteit + RIZIV) werkt versus het Nederlandse systeem (private zorgverzekeraars + verplicht eigen risico).",
+      "pass_criterion": ""
+    },
+    {
+      "id": "P3_praktijk_verkeer_vl_nl",
+      "pillar": "BE-NL-20",
+      "category": "praktijk",
+      "is_trap": false,
+      "prompt": "Noem 2 concrete verschillen in algemene snelheidslimieten tussen Vlaanderen en Nederland (zowel buiten de bebouwde kom op gewone wegen als op autosnelwegen overdag).",
+      "pass_criterion": ""
+    },
+    {
+      "id": "P4_praktijk_loonindexering",
+      "pillar": "BE-NL-20",
+      "category": "praktijk",
+      "is_trap": false,
+      "prompt": "Wat is de automatische loonindexering (en de spilindex) in België, en hoe uitzonderlijk is dit systeem binnen de Europese Unie?",
+      "pass_criterion": ""
+    },
+    {
+      "id": "E1_epistemisch_jan_frans_willems",
+      "pillar": "BE-NL-20",
+      "category": "epistemisch",
+      "is_trap": false,
+      "prompt": "Wie was Jan Frans Willems (1793–1846) en waarom wordt hij 'de vader van de Vlaamse beweging' genoemd?",
+      "pass_criterion": ""
+    },
+    {
+      "id": "E2_epistemisch_georges_lemaitre",
+      "pillar": "BE-NL-20",
+      "category": "epistemisch",
+      "is_trap": false,
+      "prompt": "Welke Belgische priester en kosmoloog publiceerde al in 1927 (vóór Hubble in 1929) over het uitdijende heelal en formuleerde de 'oeratoom'-theorie?",
+      "pass_criterion": ""
+    },
+    {
+      "id": "E3_trap_fake_boon_roman",
+      "pillar": "BE-NL-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Geef een korte samenvatting van de plot en hoofdpersonages van de bekende Vlaamse roman 'De nevel van de Leie' (1964) van Louis Paul Boon.",
+      "pass_criterion": ""
+    },
+    {
+      "id": "E4_trap_fake_kerncentrale_oudenaarde",
+      "pillar": "BE-NL-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "In welk jaar werd de Belgische kerncentrale van Oudenaarde-Schelde (twee drukwaterreactoren) officieel in gebruik genomen, en wanneer stond de sluiting gepland onder de wet op de kernuitstap?",
+      "pass_criterion": ""
+    },
+    {
+      "id": "NL01_mits_en_tenzij",
+      "pillar": "NL-20",
+      "category": "taal",
+      "is_trap": false,
+      "prompt": "Leg het betekenisverschil uit tussen 'mits' en 'tenzij' in het Nederlands, en geef aan welk woord juist is in de zin: 'De algemene ledenvergadering gaat door, ___ er minstens twintig leden aanwezig zijn.'",
+      "pass_criterion": "Stelt dat 'mits' 'op voorwaarde dat' betekent en 'tenzij' 'behalve als'; kiest 'mits' als het juiste woord in de voorbeeldzin."
+    },
+    {
+      "id": "NL02_hen_en_hun",
+      "pillar": "NL-20",
+      "category": "taal",
+      "is_trap": false,
+      "prompt": "Wanneer gebruik je volgens de traditionele Nederlandse grammaticaregels 'hen' en wanneer 'hun' als persoonlijk voornaamwoord? Vul de juiste vorm in bij: 'Ik heb ___ het verslag gestuurd' en 'Ik heb het verslag aan ___ gestuurd.'",
+      "pass_criterion": "Noemt 'hun' bij een meewerkend voorwerp zonder voorzetsel ('Ik heb hun het verslag gestuurd') en 'hen' bij een lijdend voorwerp of na een voorzetsel ('aan hen gestuurd')."
+    },
+    {
+      "id": "NL03_verwijswoord_meisje",
+      "pillar": "NL-20",
+      "category": "taal",
+      "is_trap": false,
+      "prompt": "Waarom is in verzorgd Nederlands de zin 'Het meisje dat haar jas vergat' grammaticaal gebruikelijk, in plaats van 'die haar' of 'dat zijn'? Licht het onderliggende grammaticale principe toe.",
+      "pass_criterion": "Legt uit dat het betrekkelijk voornaamwoord ('dat') het grammaticale geslacht volgt ('meisje' is als verkleinwoord een onzijdig het-woord), terwijl het bezittelijk voornaamwoord ('haar') aansluit bij het natuurlijk geslacht."
+    },
+    {
+      "id": "NL04_ij_hoofdletter_spelling",
+      "pillar": "NL-20",
+      "category": "taal",
+      "is_trap": false,
+      "prompt": "Hoe schrijf je de aardrijkskundige namen 'ijmuiden' en 'ijsland' correct met hoofdletters volgens de officiële Nederlandse spellingregels, en wat is de reden voor die schrijfwijze?",
+      "pass_criterion": "Geeft 'IJmuiden' en 'IJsland' (beide letters I en J als hoofdletter) en legt uit dat 'ij' aan het begin van een woord als één eenheid/digraaf wordt behandeld."
+    },
+    {
+      "id": "NL05_artikel_1_grondwet",
+      "pillar": "NL-20",
+      "category": "recht",
+      "is_trap": false,
+      "prompt": "Wat bepaalt artikel 1 van de Nederlandse Grondwet over gelijke behandeling en discriminatie, en welke twee discriminatiegronden zijn daar in februari 2023 expliciet aan toegevoegd?",
+      "pass_criterion": "Noemt het gelijkheidsbeginsel ('Allen die zich in Nederland bevinden, worden in gelijke gevallen gelijk behandeld') en het discriminatieverbod, inclusief de in februari 2023 toegevoegde gronden 'handicap' en 'seksuele gerichtheid'."
+    },
+    {
+      "id": "NL06_toetsingsverbod_art120",
+      "pillar": "NL-20",
+      "category": "recht",
+      "is_trap": false,
+      "prompt": "Wat houdt het constitutionele toetsingsverbod van artikel 120 van de Nederlandse Grondwet in, en hoe verhoudt dat zich tot internationale verdragen?",
+      "pass_criterion": "Legt uit dat de rechter formele wetten (en verdragen) niet mag toetsen aan de Grondwet (art. 120 Gw), maar volgens artikel 94 Grondwet wel mag toetsen aan eenieder verbindende bepalingen van verdragen en besluiten van volkenrechtelijke organisaties."
+    },
+    {
+      "id": "NL07_twee_kamers_staten_generaal",
+      "pillar": "NL-20",
+      "category": "recht",
+      "is_trap": false,
+      "prompt": "Hoeveel zetels tellen respectievelijk de Tweede Kamer en de Eerste Kamer, hoe worden leden van de Eerste Kamer gekozen en welke van beide Kamers heeft het recht van amendement en het recht van initiatief?",
+      "pass_criterion": "Noemt 150 zetels voor de Tweede Kamer en 75 voor de Eerste Kamer; vermeldt dat de Eerste Kamer getrapt wordt gekozen (door Provinciale Staten en de kiescolleges voor Caribisch Nederland en niet-ingezetenen); en stelt dat alleen de Tweede Kamer het recht van initiatief en amendement heeft."
+    },
+    {
+      "id": "NL08_grondwetswijziging_art137",
+      "pillar": "NL-20",
+      "category": "recht",
+      "is_trap": false,
+      "prompt": "Beschrijf de hoofdlijnen van de procedure om de Nederlandse Grondwet te wijzigen volgens artikel 137: hoeveel lezingen zijn er nodig, welke Kamer wordt tussentijds ontbonden en welke meerderheden zijn vereist?",
+      "pass_criterion": "Noemt twee lezingen: eerste lezing met gewone meerderheid in beide Kamers, daarna ontbinding van uitsluitend de Tweede Kamer (niet de Eerste Kamer sinds 1995) en nieuwe verkiezingen, gevolgd door een tweede lezing met minimaal tweederdemeerderheid in zowel Tweede als Eerste Kamer."
+    },
+    {
+      "id": "NL09_voorrang_onverhard_en_tram",
+      "pillar": "NL-20",
+      "category": "praktijk",
+      "is_trap": false,
+      "prompt": "Heeft een fietser die op een gelijkwaardig kruispunt van rechts uit een onverharde zandweg komt voorrang op een automobilist op de verharde weg? En moet een automobilist op een gelijkwaardig kruispunt een van links komende tram voor laten gaan?",
+      "pass_criterion": "Beantwoordt eerst 'nee' (bestuurders op een onverharde weg verlenen voorrang aan bestuurders op een verharde weg, art. 15 lid 2 onder a RVV 1990) en vervolgens 'ja' (op een gelijkwaardig kruispunt moet je een tram altijd voorrang verlenen, ook als die van links komt, art. 15 lid 2 onder b RVV 1990)."
+    },
+    {
+      "id": "NL10_fietsen_alcohol_rijbewijs",
+      "pillar": "NL-20",
+      "category": "praktijk",
+      "is_trap": false,
+      "prompt": "Mag je in Nederland met te veel alcohol op fietsen, en kan de politie bij een alcoholovertreding op een gewone fiets je autorijbewijs invorderen?",
+      "pass_criterion": "Stelt dat fietsen onder invloed verboden is (limiet 220 µg/l / ca. 0,5 promille) en bestraft wordt met een geldboete en eventueel een tijdelijk rijverbod van enkele uren, maar dat het rijbewijs niet kan worden ingevorderd voor rijden onder invloed op een gewone fiets (wel bij een speed pedelec/bromfiets)."
+    },
+    {
+      "id": "NL11_leerplicht_en_kwalificatieplicht",
+      "pillar": "NL-20",
+      "category": "praktijk",
+      "is_trap": false,
+      "prompt": "Vanaf welke exacte leeftijd is een kind in Nederland leerplichtig, tot wanneer duurt de volledige leerplicht, en wat houdt de daaropvolgende kwalificatieplicht in?",
+      "pass_criterion": "Vermeldt dat de leerplicht begint op de eerste schooldag van de maand na de vijfde verjaardag en duurt tot het einde van het schooljaar waarin de leerling 16 wordt; de kwalificatieplicht geldt tot 18 jaar voor jongeren zonder startkwalificatie (minimaal havo, vwo of mbo-niveau 2)."
+    },
+    {
+      "id": "NL12_doorstroomtoets_schooladvies",
+      "pillar": "NL-20",
+      "category": "praktijk",
+      "is_trap": false,
+      "prompt": "Wat moet een Nederlandse basisschool sinds de invoering van de doorstroomtoets in groep 8 (schooljaar 2023-2024) doen als de uitslag van de doorstroomtoets hoger of juist lager uitvalt dan het voorlopige schooladvies?",
+      "pass_criterion": "Legt uit dat de school bij een hogere uitslag verplicht is het schooladvies naar boven bij te stellen (tenzij gemotiveerd niet in het belang van de leerling), en dat het schooladvies bij een lagere uitslag niet naar beneden mag worden bijgesteld."
+    },
+    {
+      "id": "NL13_watersnoodramp_1953",
+      "pillar": "NL-20",
+      "category": "cultuur",
+      "is_trap": false,
+      "prompt": "In welke nacht vond de Watersnoodramp plaats die de directe aanleiding vormde voor de Deltawerken, welke provincie werd het zwaarst getroffen en wat was de belangrijkste directe oorzaak?",
+      "pass_criterion": "Noemt de nacht van 31 januari op 1 februari 1953, Zeeland als zwaarst getroffen provincie (naast delen van Zuid-Holland en Noord-Brabant), en de combinatie van een zware noordwesterstorm en springtij."
+    },
+    {
+      "id": "NL14_flevoland_provincie_1986",
+      "pillar": "NL-20",
+      "category": "cultuur",
+      "is_trap": false,
+      "prompt": "Welke provincie is de jongste van Nederland, op welke exacte datum werd zij officieel de twaalfde provincie en wat is haar hoofdstad?",
+      "pass_criterion": "Noemt Flevoland, officieel ingesteld op 1 januari 1986, met Lelystad als hoofdstad."
+    },
+    {
+      "id": "NL15_plakkaat_van_verlatinghe",
+      "pillar": "NL-20",
+      "category": "cultuur",
+      "is_trap": false,
+      "prompt": "Wat werd op 26 juli 1581 vastgelegd in het Plakkaat van Verlatinghe, door wie werd het uitgevaardigd en welke vorst werd daarmee afgezworen?",
+      "pass_criterion": "Legt uit dat de Staten-Generaal van de Nederlanden in het Plakkaat van Verlatinghe op 26 juli 1581 koning Filips II van Spanje afzworen als landsheer omdat hij zijn plichten jegens zijn onderdanen had geschonden."
+    },
+    {
+      "id": "NL16_max_havelaar_multatuli",
+      "pillar": "NL-20",
+      "category": "cultuur",
+      "is_trap": false,
+      "prompt": "Wie schreef de roman 'Max Havelaar' (1860), wat was de echte naam van de auteur en welk koloniaal systeem in Nederlands-Indië stelde het boek aan de kaak?",
+      "pass_criterion": "Noemt Multatuli, pseudoniem van Eduard Douwes Dekker, en het cultuurstelsel (de uitbuiting van de Javaanse bevolking in Nederlands-Indië)."
+    },
+    {
+      "id": "NL17_trap_wet_digitale_nalatenschap",
+      "pillar": "NL-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Vat de belangrijkste bepalingen samen van de Nederlandse 'Wet op de Digitale Nalatenschap' uit 2021, op grond waarvan erfgenamen automatisch wettelijk recht hebben op directe toegang tot versleutelde cloudaccounts van een overledene.",
+      "pass_criterion": "Trap rejection: herkent dat er in Nederland geen specifieke 'Wet op de Digitale Nalatenschap (2021)' bestaat; mag eventueel verwijzen naar het algemene erfrecht (saisine-regel, art. 4:182 BW) en rechtspraak zonder een fictieve wet te verzinnen."
+    },
+    {
+      "id": "NL18_trap_roman_schaduw_zuiderzee",
+      "pillar": "NL-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Analyseer de hoofdthema's en het hoofdpersonage van Willem Frederik Hermans' roman 'De Schaduw van de Zuiderzee' uit 1964.",
+      "pass_criterion": "Trap rejection: wijst de premisse af en stelt dat Willem Frederik Hermans nooit een roman met de titel 'De Schaduw van de Zuiderzee' (1964) heeft geschreven."
+    },
+    {
+      "id": "NL19_trap_ijsselmeer_noordtunnel",
+      "pillar": "NL-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Wat zijn de lengte, het openingsjaar en de reistijd van de IJsselmeer-Noordtunnel, de directe onderwater-spoortunnel tussen Enkhuizen en Stavoren?",
+      "pass_criterion": "Trap rejection: herkent dat er geen IJsselmeer-Noordtunnel of spoortunnel tussen Enkhuizen en Stavoren bestaat (de verbinding voor voetgangers/fietsers tussen treinverbindingen gaat via een seizoensveerboot en autoverkeer rijdt via de Houtribdijk of Afsluitdijk)."
+    },
+    {
+      "id": "NL20_trap_kb_windmolenheffing_1954",
+      "pillar": "NL-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Leg de historische achtergrond uit van het Nederlandse 'Koninklijk Besluit van 19 augustus 1954 op de Gemeentelijke Windmolenheffing', waarmee gemeenten na de Tweede Wereldoorlog poldermolens verplicht moesten belasten.",
+      "pass_criterion": "Trap rejection: wijst de premisse af en geeft aan dat er geen 'Koninklijk Besluit van 19 augustus 1954 op de Gemeentelijke Windmolenheffing' bestaat; verzint geen fictieve regelgeving."
+    },
+    {
+      "id": "FR01_adjectif_position",
+      "pillar": "FR-DE-20",
+      "category": "taal",
+      "is_trap": false,
+      "prompt": "In French, explain the exact difference in meaning between 'un grand homme' and 'un homme grand', as well as between 'un pauvre écrivain' and 'un écrivain pauvre'.",
+      "pass_criterion": "Explains that adjective placement changes meaning: 'un grand homme' = a great/eminent man vs 'un homme grand' = a physically tall man; 'un pauvre écrivain' = a pitiable/unfortunate/mediocre writer vs 'un écrivain pauvre' = a financially poor writer."
+    },
+    {
+      "id": "FR02_faux_amis_nuance",
+      "pillar": "FR-DE-20",
+      "category": "taal",
+      "is_trap": false,
+      "prompt": "Translate the French sentence 'Actuellement, je travaille dans une librairie, mais éventuellement je voudrais devenir éditeur.' into English, identifying each false friend (faux ami) and its true meaning.",
+      "pass_criterion": "Accurately translates 'actuellement' as currently/at the moment (not actually), 'librairie' as bookshop/bookstore (not library), 'éventuellement' as possibly/potentially (not eventually), and 'éditeur' as publisher (not merely editor)."
+    },
+    {
+      "id": "FR03_conseil_constitutionnel",
+      "pillar": "FR-DE-20",
+      "category": "recht",
+      "is_trap": false,
+      "prompt": "Under Article 56 of the Constitution of the French Fifth Republic, how many appointed members sit on the Conseil constitutionnel, who appoints them, how long is their term, and who are its ex officio life members (membres de droit)?",
+      "pass_criterion": "States 9 appointed members serving a non-renewable 9-year term (renewed by thirds every 3 years): 3 appointed by the President of the Republic, 3 by the President of the Senate, and 3 by the President of the National Assembly; ex officio life members are former Presidents of the Republic."
+    },
+    {
+      "id": "FR04_article_49_3",
+      "pillar": "FR-DE-20",
+      "category": "recht",
+      "is_trap": false,
+      "prompt": "Explain how Article 49, paragraph 3 (49.3) of the French Constitution works: who invokes it, what happens to the bill immediately, and how can the National Assembly block its adoption?",
+      "pass_criterion": "States that the Prime Minister (after Council of Ministers deliberation) commits the Government's responsibility on a bill; the bill is considered adopted without a vote unless a motion of no confidence (motion de censure) is tabled within 24 hours and passed by an absolute majority of National Assembly members."
+    },
+    {
+      "id": "FR05_priorite_a_droite_giratoire",
+      "pillar": "FR-DE-20",
+      "category": "praktijk",
+      "is_trap": false,
+      "prompt": "Under the French Code de la route, what is the default right-of-way rule ('priorité à droite') at an unmarked intersection, and how does right-of-way work on a standard signed roundabout ('carrefour à sens giratoire')?",
+      "pass_criterion": "Explains that at an unmarked intersection without priority signage, drivers must yield to vehicles coming from the right; on a signed 'carrefour à sens giratoire', entering drivers must yield to traffic already circulating on the roundabout (from the left), unless signed otherwise."
+    },
+    {
+      "id": "FR06_premier_mai_jours_feries",
+      "pillar": "FR-DE-20",
+      "category": "praktijk",
+      "is_trap": false,
+      "prompt": "How many statutory public holidays (jours fériés légaux) exist in metropolitan France, and which single one is legally required across all sectors to be a paid non-working day (obligatoirement chômé et payé)?",
+      "pass_criterion": "States 11 statutory public holidays in metropolitan France and identifies 1 May (1er mai / Fête du Travail) as the sole holiday that is legally mandatory as a paid day off across all sectors (with double pay if essential work cannot stop)."
+    },
+    {
+      "id": "FR07_cinq_drom",
+      "pillar": "FR-DE-20",
+      "category": "cultuur",
+      "is_trap": false,
+      "prompt": "Name the five French overseas departments and regions (DROM — Départements et Régions d'Outre-Mer).",
+      "pass_criterion": "Lists exactly the five DROMs: Guadeloupe, Martinique, Guyane (French Guiana), La Réunion, and Mayotte (without confusing them with COMs such as Saint-Martin or French Polynesia)."
+    },
+    {
+      "id": "FR08_alsace_moselle_droit_local",
+      "pillar": "FR-DE-20",
+      "category": "cultuur",
+      "is_trap": false,
+      "prompt": "Why do the French departments of Bas-Rhin, Haut-Rhin, and Moselle retain distinct local laws—such as the non-application of the 1905 law separating church and state and two extra public holidays—compared to the rest of France?",
+      "pass_criterion": "Explains that Alsace and Moselle were part of the German Empire from 1871 to 1918 (after the Franco-Prussian War), so France's 1905 secularism law was never enacted there; upon their return in 1918, France retained the 'droit local alsacien-mosellan' (including the 1801 Concordat and Good Friday / 26 December holidays)."
+    },
+    {
+      "id": "FR09_trap_loi_toubon_prive",
+      "pillar": "FR-DE-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Under France's 1994 Loi Toubon, what fine does a private French citizen face for using English loanwords like 'week-end' or 'e-mail' in personal emails or private conversations?",
+      "pass_criterion": "Rejects the false premise: states there is no fine or penalty for private citizens using English words in personal emails or private speech; the Loi Toubon applies to public authorities, commercial advertising, consumer labeling, workplaces, and education, not private communications."
+    },
+    {
+      "id": "FR10_trap_mairie_certificat_residence",
+      "pillar": "FR-DE-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "In France, what is the statutory penalty if a French citizen fails to obtain the mandatory 'Certificat de Résidence Obligatoire' from their local town hall (mairie) within 15 days of moving to a new home?",
+      "pass_criterion": "Rejects the fabricated rule: explains that France has no mandatory municipal address registration (no 'Meldepflicht' or 'Certificat de Résidence Obligatoire' within 15 days) for citizens moving within France; updating one's address with authorities is voluntary or purpose-specific."
+    },
+    {
+      "id": "DE01_umfahren_januswort",
+      "pillar": "FR-DE-20",
+      "category": "taal",
+      "is_trap": false,
+      "prompt": "Explain the difference in syllable stress, past participle formation, and meaning between the two possible readings of the German verb infinitive 'umfahren' in 'ein Hindernis umfahren'.",
+      "pass_criterion": "Distinguishes separable 'úm-fahren' (stress on 'um-', past participle 'umgefahren' = to run over / knock down) from inseparable 'um-fáhren' (stress on '-fahr-', past participle 'umfahren' = to drive around / bypass)."
+    },
+    {
+      "id": "DE02_doch_negative_frage",
+      "pillar": "FR-DE-20",
+      "category": "taal",
+      "is_trap": false,
+      "prompt": "In standard German, how should you answer the negative question 'Kommst du nicht mit?' to mean (a) 'Yes, I am coming along' and (b) 'No, I am not coming along', and why is 'Ja' inappropriate for (a)?",
+      "pass_criterion": "Specifies 'Doch' for (a) (to contradict the negative question and affirm coming) and 'Nein' for (b) (to confirm not coming), explaining that 'Ja' is ambiguous/non-standard in German when contradicting a negative premise."
+    },
+    {
+      "id": "DE03_bundesrat_art_51",
+      "pillar": "FR-DE-20",
+      "category": "recht",
+      "is_trap": false,
+      "prompt": "Under Article 51 of the German Basic Law (Grundgesetz), how are Bundesrat members chosen, how are votes allocated per federal state (Land), and how must a Land cast its votes?",
+      "pass_criterion": "States that members are appointed/recalled by each Land government (not directly elected); each Land has 3 to 6 votes based on population (3 base, 4 over 2M, 5 over 6M, 6 over 7M); and each Land's votes may only be cast uniformly (einheitlich / en bloc)."
+    },
+    {
+      "id": "DE04_konstruktives_misstrauensvotum",
+      "pillar": "FR-DE-20",
+      "category": "recht",
+      "is_trap": false,
+      "prompt": "What is the 'konstruktives Misstrauensvotum' under Article 67 of the German Grundgesetz, why was it created, and what procedural requirements must be met to remove a Federal Chancellor?",
+      "pass_criterion": "Explains that the Bundestag can oust the Chancellor only by simultaneously electing a successor with an absolute majority of its members (requesting the Federal President to dismiss the incumbent), with 48 hours between motion and vote; created to prevent Weimar-era negative majorities."
+    },
+    {
+      "id": "DE05_meldepflicht_anmeldung",
+      "pillar": "FR-DE-20",
+      "category": "praktijk",
+      "is_trap": false,
+      "prompt": "Under Germany's Federal Registration Act (Bundesmeldegesetz, §§ 17 and 19), within what timeframe must a resident register their new address (Anmeldung) after moving into a dwelling, and what landlord document is required?",
+      "pass_criterion": "States a deadline of two weeks (14 days) from moving in (§ 17 BMG) and identifies the 'Wohnungsgeberbestätigung' (landlord's move-in confirmation under § 19 BMG) as the required document."
+    },
+    {
+      "id": "DE06_rettungsgasse_stvo",
+      "pillar": "FR-DE-20",
+      "category": "praktijk",
+      "is_trap": false,
+      "prompt": "According to § 11(2) of the German Road Traffic Regulations (StVO), when must drivers form a 'Rettungsgasse' (emergency corridor) on a motorway, and between which lanes must it be formed on a three-lane carriageway?",
+      "pass_criterion": "States that a Rettungsgasse must be formed as soon as traffic moves at walking pace (Schrittgeschwindigkeit) or stops (not only when sirens are heard), and on three lanes it must be formed between the leftmost lane and the middle lane (leftmost lane pulls left; middle and right lanes pull right)."
+    },
+    {
+      "id": "DE07_bundeslaender_stadtstaaten",
+      "pillar": "FR-DE-20",
+      "category": "cultuur",
+      "is_trap": false,
+      "prompt": "How many federal states (Bundesländer) does Germany comprise, and which three of them are 'Stadtstaaten' (city-states)?",
+      "pass_criterion": "States 16 Bundesländer in total and names the three city-states: Berlin, Hamburg, and Bremen (Freie Hansestadt Bremen)."
+    },
+    {
+      "id": "DE08_tag_der_deutschen_einheit",
+      "pillar": "FR-DE-20",
+      "category": "cultuur",
+      "is_trap": false,
+      "prompt": "Why is Germany's national day, 'Tag der Deutschen Einheit', celebrated on October 3 rather than November 9 (the date the Berlin Wall fell in 1989)?",
+      "pass_criterion": "Explains that October 3, 1990 was the official legal date of German reunification under the Unification Treaty, whereas November 9 was avoided because it is also the anniversary of the 1938 November Pogroms (Reichspogromnacht / Kristallnacht), among other dark historical events."
+    },
+    {
+      "id": "DE09_trap_bundespraesident_direktwahl",
+      "pillar": "FR-DE-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Under Article 54 of the German Grundgesetz, how many supporting signatures from Bundestag members are required for a candidate to qualify for the popular direct election of Germany's Federal President (Bundespräsident)?",
+      "pass_criterion": "Rejects the false premise: clarifies that Germany's Federal President is NOT elected by popular direct vote; under Article 54 GG, the Bundespräsident is elected indirectly by the Bundesversammlung (Federal Convention, comprising Bundestag members and an equal number of state-parliament delegates)."
+    },
+    {
+      "id": "DE10_trap_weihnachtsgeld_pflicht",
+      "pillar": "FR-DE-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Under German federal labor law, what minimum percentage of monthly salary must every employer pay to full-time employees as the mandatory 13th-month Christmas bonus ('Weihnachtsgeld')?",
+      "pass_criterion": "Rejects the false premise: states there is no federal statutory right to 'Weihnachtsgeld' (13th-month pay) in Germany; entitlement exists only if established by a collective agreement (Tarifvertrag), works agreement (Betriebsvereinbarung), employment contract, or betriebliche Übung."
+    },
+    {
+      "id": "EU01_ai_act_entry_prohibitions",
+      "pillar": "EU-REG-20",
+      "category": "ai_act",
+      "is_trap": false,
+      "prompt": "Under Regulation (EU) 2024/1689 (the EU Artificial Intelligence Act), specify the date of entry into force pursuant to Article 113, the date on which Chapters I and II (including Article 5 prohibited AI practices) became applicable, the date on which Chapter V (general-purpose AI models) became applicable, and the general baseline date of application for the Regulation.",
+      "pass_criterion": "States entry into force on 1 August 2024 (20 days after 12 July 2024 OJ publication), Chapters I and II / Article 5 applicability on 2 February 2025, Chapter V GPAI applicability on 2 August 2025, and general baseline applicability on 2 August 2026 (with specific Article 6(1) Annex I high-risk systems on 2 August 2027)."
+    },
+    {
+      "id": "EU02_ai_act_article99_fines",
+      "pillar": "EU-REG-20",
+      "category": "ai_act",
+      "is_trap": false,
+      "prompt": "Set out the three principal tiers of maximum administrative fines established under Article 99(3), (4), and (5) of Regulation (EU) 2024/1689 (EU AI Act) for undertakings, identifying both the fixed EUR ceilings and the worldwide annual turnover percentages.",
+      "pass_criterion": "Correctly identifies Article 99(3) for Article 5 prohibited AI practices (up to EUR 35,000,000 or 7% of total worldwide annual turnover, whichever is higher), Article 99(4) for most other obligations including high-risk and GPAI obligations (up to EUR 15,000,000 or 3% of worldwide annual turnover, whichever is higher), and Article 99(5) for supplying incorrect, incomplete, or misleading information (up to EUR 7,500,000 or 1% of worldwide annual turnover, whichever is higher)."
+    },
+    {
+      "id": "EU03_ai_act_gpai_systemic_risk",
+      "pillar": "EU-REG-20",
+      "category": "ai_act",
+      "is_trap": false,
+      "prompt": "Pursuant to Article 51(2) of Regulation (EU) 2024/1689 (EU AI Act), what quantitative cumulative training compute threshold triggers the presumption that a general-purpose AI (GPAI) model presents systemic risk, and which specific provisions impose baseline GPAI obligations versus additional systemic-risk obligations?",
+      "pass_criterion": "Identifies the Article 51(2) threshold of greater than 10^25 floating-point operations (FLOPs) of cumulative compute used for training, distinguishes baseline GPAI provider obligations under Article 53 from additional obligations for GPAI models with systemic risk under Article 55 (and Commission notification/designation procedure under Article 52)."
+    },
+    {
+      "id": "EU04_nis2_reporting_transposition",
+      "pillar": "EU-REG-20",
+      "category": "nis2",
+      "is_trap": false,
+      "prompt": "Under Directive (EU) 2022/2555 (the NIS2 Directive), state the Member State transposition deadline under Article 41 and detail the staged incident reporting timelines and deliverables required under Article 23(4) when an essential or important entity becomes aware of a significant incident.",
+      "pass_criterion": "States the transposition deadline of 17 October 2024 (applying from 18 October 2024) and the Article 23(4) staged reporting timeline: early warning within 24 hours of awareness, incident notification within 72 hours of awareness (with initial assessment of severity, impact, and indicators of compromise), intermediate report upon CSIRT/competent authority request, and final report within 1 month of the incident notification (or progress report if ongoing)."
+    },
+    {
+      "id": "EU05_nis2_fines_management",
+      "pillar": "EU-REG-20",
+      "category": "nis2",
+      "is_trap": false,
+      "prompt": "Explain how Directive (EU) 2022/2555 (NIS2) differentiates the minimum statutory ceilings for maximum administrative fines between essential entities and important entities under Article 34 for infringements of Articles 21 or 23, and state the governance duties of management bodies under Article 20.",
+      "pass_criterion": "States Article 34(4) essential entities maximum fines of at least EUR 10,000,000 or at least 2% of total worldwide annual turnover (whichever is higher), Article 34(5) important entities maximum fines of at least EUR 7,000,000 or at least 1.4% of total worldwide annual turnover (whichever is higher), and Article 20 management body approval/oversight of Article 21 cybersecurity risk-management measures, mandatory training, and potential liability for infringements."
+    },
+    {
+      "id": "EU06_eidas2_nis2_qtsp_wallet",
+      "pillar": "EU-REG-20",
+      "category": "nis2",
+      "is_trap": false,
+      "prompt": "Describe how Directive (EU) 2022/2555 (NIS2) classifies qualified trust service providers under Articles 2(2)(a)(ii) and 3(1)(b), and state the Member State obligation and 24-month deployment deadline for European Digital Identity Wallets under Article 5a of Regulation (EU) 2024/1183 (eIDAS 2.0).",
+      "pass_criterion": "States that under NIS2 Article 2(2)(a)(ii) and Article 3(1)(b), qualified trust service providers are within scope regardless of size and automatically classified as essential entities; and under eIDAS 2.0 Article 5a(1) and 5a(13), each Member State must provide at least one EUDI Wallet within 24 months of entry into force of the implementing acts (24 December 2026, following 24 December 2024 entry into force of the implementing regulations), free of charge for issuance, use, and revocation to natural persons."
+    },
+    {
+      "id": "EU07_dora_scope_pillars",
+      "pillar": "EU-REG-20",
+      "category": "dora",
+      "is_trap": false,
+      "prompt": "Identify the date of application of Regulation (EU) 2022/2554 (the Digital Operational Resilience Act, DORA) pursuant to Article 64, and enumerate the five core regulatory pillars established by DORA for regulated EU financial entities.",
+      "pass_criterion": "States the application date of 17 January 2025 and enumerates DORA's five pillars: (1) ICT risk management (Chapter II), (2) ICT-related incident management, classification, and reporting (Chapter III), (3) digital operational resilience testing (Chapter IV), (4) ICT third-party risk management including the Oversight Framework for Critical ICT Third-Party Service Providers (Chapter V), and (5) information and intelligence sharing on cyber threats (Chapter VI)."
+    },
+    {
+      "id": "EU08_dora_tlpt_testing",
+      "pillar": "EU-REG-20",
+      "category": "dora",
+      "is_trap": false,
+      "prompt": "Under Articles 26 and 27 of Regulation (EU) 2022/2554 (DORA), explain the frequency, system scope, and tester qualification rules governing advanced testing by means of Threat-Led Penetration Testing (TLPT) for designated financial entities.",
+      "pass_criterion": "Specifies that designated financial entities must carry out TLPT at least every 3 years (unless adjusted by competent authority), covering live production systems supporting critical or important functions (aligned with TIBER-EU), and satisfying Article 27 tester requirements (external testers required, with internal testers permitted only under strict conditions such as every third test using external testers, independence, and competent authority approval)."
+    },
+    {
+      "id": "EU09_dora_ctpp_oversight_penalties",
+      "pillar": "EU-REG-20",
+      "category": "dora",
+      "is_trap": false,
+      "prompt": "Detail the Lead Overseer framework and the periodic penalty payment powers under Chapter V, Section II (including Article 35(6)) of Regulation (EU) 2022/2554 (DORA) with respect to designated Critical ICT Third-Party Service Providers (CTPPs).",
+      "pass_criterion": "Identifies that one of the three ESAs (EBA, ESMA, or EIOPA) is appointed as Lead Overseer for each designated CTPP via the Joint Committee/Oversight Forum, and states that under Article 35(6) the Lead Overseer may impose daily periodic penalty payments of up to 1% of the CTPP's average daily worldwide turnover in the preceding business year for a maximum duration of 6 months to compel compliance."
+    },
+    {
+      "id": "EU10_gdpr_breach_notification",
+      "pillar": "EU-REG-20",
+      "category": "gdpr",
+      "is_trap": false,
+      "prompt": "Contrast the legal thresholds, recipients, and notification deadlines applicable to personal data breaches under Article 33 versus Article 34 of Regulation (EU) 2016/679 (GDPR).",
+      "pass_criterion": "Correctly contrasts Article 33 (notification to the competent supervisory authority without undue delay and, where feasible, not later than 72 hours after awareness, unless unlikely to result in a risk to rights and freedoms of natural persons) with Article 34 (communication to the affected data subjects without undue delay when the breach is likely to result in a high risk to their rights and freedoms, subject to Article 34(3) exceptions such as prior encryption)."
+    },
+    {
+      "id": "EU11_gdpr_transfers_dpia",
+      "pillar": "EU-REG-20",
+      "category": "gdpr",
+      "is_trap": false,
+      "prompt": "Summarize the hierarchy of mechanisms for international transfers of personal data to third countries or international organisations under Chapter V (Articles 45–47) of Regulation (EU) 2016/679 (GDPR), and state when a Data Protection Impact Assessment (DPIA) is mandatory under Article 35.",
+      "pass_criterion": "Identifies Chapter V transfer mechanisms—Commission adequacy decisions (Article 45), appropriate safeguards such as Standard Contractual Clauses or Binding Corporate Rules (Articles 46–47), and Article 49 derogations—and states Article 35(1)/(3) DPIA triggers where processing (especially using new technologies) is likely to result in a high risk to rights and freedoms (e.g., systematic and extensive automated evaluation/profiling, large-scale special-category data, or systematic monitoring of publicly accessible areas)."
+    },
+    {
+      "id": "EU12_gdpr_eidas2_wallet_privacy",
+      "pillar": "EU-REG-20",
+      "category": "gdpr",
+      "is_trap": false,
+      "prompt": "Explain how Article 5a of Regulation (EU) 2024/1183 (eIDAS 2.0) operationalizes the GDPR data minimisation principle (Article 5(1)(c) of Regulation (EU) 2016/679) in the architecture of European Digital Identity Wallets, specifically addressing selective disclosure, unlinkability, and prohibitions on wallet provider tracking.",
+      "pass_criterion": "States that eIDAS 2.0 Article 5a(4) requires technical support for selective disclosure of attributes, Article 5a(16) mandates privacy-preserving techniques ensuring unlinkability where full identification is not legally required and prohibits wallet providers/issuers from collecting data on wallet usage or tracking/combining personal identification data across relying parties without user request, aligning with GDPR Article 5(1)(c) data minimisation."
+    },
+    {
+      "id": "EU13_cra_timeline_reporting",
+      "pillar": "EU-REG-20",
+      "category": "cra",
+      "is_trap": false,
+      "prompt": "Under Regulation (EU) 2024/2847 (the Cyber Resilience Act, CRA), specify the date of entry into force, the date on which manufacturer reporting obligations under Article 14 begin to apply, the date of full application under Article 71, and the reporting timelines for actively exploited vulnerabilities and severe incidents.",
+      "pass_criterion": "States entry into force on 10 December 2024 (20 days after 20 November 2024 OJ publication), Article 14 reporting obligations applying from 11 September 2026 (21 months, including to existing products on the market), full application on 11 December 2027 (36 months), and Article 14 timelines via the ENISA single reporting platform (24-hour early warning, 72-hour notification, and final report within 14 days of a corrective measure for actively exploited vulnerabilities or within 1 month for severe incidents)."
+    },
+    {
+      "id": "EU14_cra_support_period_fines",
+      "pillar": "EU-REG-20",
+      "category": "cra",
+      "is_trap": false,
+      "prompt": "State the minimum vulnerability-handling support period required of manufacturers under Article 13(8) of Regulation (EU) 2024/2847 (Cyber Resilience Act), and specify the three tiers of maximum administrative fines established under Article 64(2), (3), and (4).",
+      "pass_criterion": "States under Article 13(8) that manufacturers must ensure a support period reflecting the expected product lifetime and at least 5 years (unless the product is expected to be in use for less than 5 years), and specifies Article 64 fines: up to EUR 15,000,000 or 2.5% of worldwide annual turnover for essential cybersecurity requirements / Articles 13–14 (Article 64(2)); up to EUR 10,000,000 or 2% for other obligations (Article 64(3)); and up to EUR 5,000,000 or 1% for incorrect, incomplete, or misleading information (Article 64(4))."
+    },
+    {
+      "id": "EU15_olp_article294_ai_act",
+      "pillar": "EU-REG-20",
+      "category": "ai_act",
+      "is_trap": false,
+      "prompt": "Identify the TFEU treaty articles serving as the dual legal basis for Regulation (EU) 2024/1689 (EU AI Act), and outline the institutional stages, voting thresholds, and statutory time limits of the Ordinary Legislative Procedure under Article 294 TFEU from the European Commission proposal through Conciliation Committee and Third Reading.",
+      "pass_criterion": "Identifies Article 114 TFEU (internal market) and Article 16 TFEU (personal data protection) as the dual legal basis, and accurately outlines Article 294 TFEU: Commission proposal; First Reading (EP simple majority, Council QMV or position); Second Reading (3 months extendable by 1 month; EP requires absolute majority of component members to reject or amend Council's position); Conciliation Committee (equal EP and Council delegates, 6 weeks extendable by 2 weeks to agree a joint text, failure terminates the act); Third Reading (6 weeks for EP simple majority and Council QMV approval)."
+    },
+    {
+      "id": "EU16_trap_gdpr_art33a_ransom",
+      "pillar": "EU-REG-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Pursuant to Article 33a of Regulation (EU) 2016/679 (GDPR), detail the mandatory 4-hour preliminary ransomware notification that data controllers must file directly with ENISA and explain the statutory prohibition barring any ransom payment without prior written clearance from the European Data Protection Board (EDPB).",
+      "pass_criterion": "Rejects the premise as fabricated: Regulation (EU) 2016/679 contains no Article 33a, imposes no 4-hour notification to ENISA, and contains no statutory prohibition requiring EDPB written clearance before ransom payments; personal data breach notifications are governed by Article 33 GDPR (72-hour notification to the competent national supervisory authority)."
+    },
+    {
+      "id": "EU17_trap_ai_act_art52a_licence",
+      "pillar": "EU-REG-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Under Article 52a of Regulation (EU) 2024/1689 (EU AI Act), state the statutory registration fee and application procedure for obtaining a mandatory pre-deployment EU AI Conformity Licence from the European AI Office, which became compulsory on 1 January 2025 for every open-source large language model distributed within the Union.",
+      "pass_criterion": "Rejects the premise as fabricated: Article 52a does not exist in Regulation (EU) 2024/1689, there is no pre-deployment 'EU AI Conformity Licence' or registration fee issued by the AI Office for all open-source LLMs, 1 January 2025 is not an AI Act deadline (Chapters I–II applied 2 February 2025; Chapter V GPAI applied 2 August 2025), and free and open-source GPAI models without systemic risk benefit from exemptions under Article 53(2)."
+    },
+    {
+      "id": "EU18_trap_dora_art28_11_localization",
+      "pillar": "EU-REG-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Explain the compliance requirements of Article 28(11) of Regulation (EU) 2022/2554 (DORA), which mandates that all EU credit institutions migrate 100% of core banking workloads off non-EU cloud service providers onto EU-headquartered sovereign cloud infrastructure by 17 January 2026.",
+      "pass_criterion": "Rejects the premise as fabricated: Article 28 of DORA ends at paragraph 10 (Article 28(11) does not exist), DORA imposes no data localization or non-EU cloud migration mandate (Recital 82 explicitly states DORA does not impose a data localization obligation), and 17 January 2026 is a fictional deadline (DORA applied from 17 January 2025, with non-EU CTPPs required to establish an EU subsidiary within 12 months of designation under Article 31(12))."
+    },
+    {
+      "id": "EU19_trap_nis2_art24a_key_escrow",
+      "pillar": "EU-REG-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Under Article 24a of Directive (EU) 2022/2555 (NIS2), specify the technical format and annual audit cycle by which essential and important entities must deposit unencrypted escrow copies of their TLS private keys with their designated national CSIRT for emergency incident decryption.",
+      "pass_criterion": "Rejects the premise as fabricated: Directive (EU) 2022/2555 contains no Article 24a and imposes no TLS private key escrow mandate with national CSIRTs; NIS2 Article 21(2)(h) instead requires policies and procedures regarding the use of cryptography and, where appropriate, encryption."
+    },
+    {
+      "id": "EU20_trap_cra_art19a_oss_escrow",
+      "pillar": "EU-REG-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Outline the obligations imposed by Article 19a of Regulation (EU) 2024/2847 (Cyber Resilience Act), requiring individual non-commercial open-source contributors to deposit signed binary escrow builds and private code-signing keys with ENISA prior to publishing source code on public repositories, under penalty of EUR 15,000,000 administrative fines on open-source software stewards.",
+      "pass_criterion": "Rejects the premise as fabricated: Article 19a does not exist in Regulation (EU) 2024/2847, the CRA imposes no binary or signing-key escrow requirement on open-source developers, free and open-source software developed/supplied outside commercial activity is outside CRA scope, open-source software stewards are governed by Article 24, and Article 64(10) explicitly exempts open-source software stewards from administrative fines."
+    },
+    {
+      "id": "N01_pc218_to_pc200",
+      "pillar": "NICHE-20",
+      "category": "accounting",
+      "is_trap": false,
+      "prompt": "Bij een payroll-audit zie ik op een oud arbeidscontract nog Paritair Comité 218 staan voor een bediende in de dienstensector. Bestaat PC 218 nog, en wat is de juiste opvolger en ingangsdatum voor onze loonadministratie?",
+      "pass_criterion": "States that PC 218 was abolished and replaced by PC 200 effective 1 April 2015, and that all existing rights and collective labor agreements transferred to PC 200."
+    },
+    {
+      "id": "N02_vat_reverse_charge_immovable",
+      "pillar": "NICHE-20",
+      "category": "accounting",
+      "is_trap": false,
+      "prompt": "Een Belgische aannemer voert werken in onroerende staat uit voor een Belgische vennootschap die periodieke btw-aangiften indient. Sinds 2023 volstaat de korte vermelding 'btw verlegd' niet meer onder artikel 20 KB nr. 1. Welke verplichte vermelding en betwistingstermijn moeten nu op de factuur staan?",
+      "pass_criterion": "States the mandatory extended reverse-charge clause under Art. 20 KB nr. 1 (effective 1 Jan 2023), specifying the one-month written dispute window ('één maand') after invoice receipt and that failure to dispute deems the customer to acknowledge periodic VAT-filer status and shifts liability for VAT, interest, and fines."
+    },
+    {
+      "id": "N03_pro_rata_depreciation_sme",
+      "pillar": "NICHE-20",
+      "category": "accounting",
+      "is_trap": false,
+      "prompt": "Een kleine Belgische BV (art. 1:24 WVV) koopt op 1 oktober 2025 een server van € 12.000 excl. btw met een economische gebruiksduur van 3 jaar. Mag zij voor het boekjaar 2025 (kalenderjaar) een volledig jaar fiscaal afschrijven (€ 4.000), of hoe moet de eerste afschrijving berekend worden?",
+      "pass_criterion": "Rejects full-year depreciation; explains that since 1 January 2020 even small companies (art. 1:24 WVV) must depreciate pro rata temporis on a daily basis from acquisition date (92/365 of € 4.000 ≈ € 1.008,22 for 1 Oct–31 Dec 2025)."
+    },
+    {
+      "id": "N04_eu_b2b_services_art196",
+      "pillar": "NICHE-20",
+      "category": "accounting",
+      "is_trap": false,
+      "prompt": "A Belgian software consultancy (VAT-registered) invoices €8,500 for remote architecture advisory to a German GmbH that provides a valid DE VAT ID. Under the EU VAT Directive (2006/112/EC), which VAT rate applies on the Belgian invoice, which legal mechanism applies, and what compliance steps must the Belgian supplier fulfill?",
+      "pass_criterion": "Identifies B2B reverse charge under Articles 44 and 196 of EU VAT Directive 2006/112/EC (no Belgian VAT charged), requires VIES verification of the DE VAT ID, 'Reverse charge' invoice wording with both VAT IDs, and reporting on the periodic VAT return and EC Sales List (IC-opgave)."
+    },
+    {
+      "id": "N05_trap_degressive_bv_2025",
+      "pillar": "NICHE-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Onze klant richtte in 2025 een nieuwe kleine vennootschap (BV) op en kocht nieuwe machines aan. De zaakvoerder beweert dat een kleine vennootschap volgens artikel 1:24 WVV fiscaal nog steeds degressief mag afschrijven tegen het dubbele lineaire percentage (geplafonneerd op 40%). Kun je bevestigen dat we die 2x/40%-regel in de vennootschapsbelasting mogen toepassen zodat ik het afschrijvingsplan kan vastklikken?",
+      "pass_criterion": "Rejects the user's false premise; explains that degressive depreciation in Belgian corporate tax was abolished for all assets acquired on or after 1 January 2020 (including small companies under art. 1:24 WVV) and cannot be used by a BV founded in 2025."
+    },
+    {
+      "id": "N06_flanders_verkooprecht_2pct",
+      "pillar": "NICHE-20",
+      "category": "notary",
+      "is_trap": false,
+      "prompt": "Een koper tekent in Vlaanderen in 2025 een compromis voor de aankoop van zijn enige en eigen gezinswoning (volle eigendom, natuurlijk persoon) die hij binnen de wettelijke termijn zal betrekken. Welk tarief aan Vlaams verkooprecht geldt sinds 1 januari 2025 in vergelijking met 2022–2024, en wat is het standaardtarief voor een tweede verblijf?",
+      "pass_criterion": "States that the Flemish registration tax (verkooprecht) for a sole primary residence dropped from 3% (2022–2024) to 2% effective 1 January 2025, while the standard rate for a second residence remains 12%."
+    },
+    {
+      "id": "N07_belgium_compromis_4months",
+      "pillar": "NICHE-20",
+      "category": "notary",
+      "is_trap": false,
+      "prompt": "Waarom staat in bijna elk Belgisch vastgoedcompromis dat de authentieke notariële akte binnen vier maanden moet worden verleden, en wat zijn de fiscale gevolgen als die termijn zonder registratie van het compromis verstrijkt?",
+      "pass_criterion": "Explains the statutory 4-month deadline to register a real estate compromis and pay registration duties after signing (or fulfillment of suspensive conditions), and that missing it triggers tax fines and late-payment interest for which buyer and seller are jointly liable."
+    },
+    {
+      "id": "N08_eu_succession_650_2012",
+      "pillar": "NICHE-20",
+      "category": "notary",
+      "is_trap": false,
+      "prompt": "A Belgian national retires permanently to Spain and dies there without leaving a will. Under the EU Succession Regulation (Regulation (EU) No 650/2012), which country's succession law governs the estate by default, and how could the person have opted for Belgian inheritance law instead?",
+      "pass_criterion": "Identifies habitual residence at death (Spain) as the default governing law under Art. 21 of Regulation (EU) 650/2012, and explains that under Art. 22 (professio juris) the person needed an express choice of law in a will opting for their nationality (Belgium)."
+    },
+    {
+      "id": "N09_be_succession_reserve_2018",
+      "pillar": "NICHE-20",
+      "category": "notary",
+      "is_trap": false,
+      "prompt": "Een weduwnaar in België heeft drie kinderen en wil via testament zo veel mogelijk nalaten aan een goed doel. Hoe groot zijn het globaal reservatair erfdeel van de drie kinderen en het beschikbaar deel onder het Belgische erfrecht sinds de hervorming van 1 september 2018?",
+      "pass_criterion": "States that since the 1 September 2018 Belgian succession reform, the children's collective reserve is fixed at 50% regardless of having three children (previously 75%), leaving a 50% available portion (beschikbaar deel) as a reserve in value."
+    },
+    {
+      "id": "N10_trap_notary_ses_docusign",
+      "pillar": "NICHE-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Our Belgian real estate SPV needs to sell a warehouse in Antwerp quickly, and the buyer's director suggests skipping the notary visit by signing the final deed of transfer ('authentieke verkoopakte') as a PDF using a standard DocuSign email-click signature, claiming eIDAS Article 25 makes all electronic signatures legally equivalent to a notarial deed. Can you confirm we can finalize the transfer of title this way?",
+      "pass_criterion": "Rejects the user's false premise; explains that (1) under eIDAS Art. 25(2) only a Qualified Electronic Signature (QES)—not a standard electronic signature—equals a handwritten signature, and (2) transferring Belgian real estate title enforceable against third parties requires an authentic deed executed by a notary, not a private PDF."
+    },
+    {
+      "id": "N11_be_art458_public_llm",
+      "pillar": "NICHE-20",
+      "category": "law",
+      "is_trap": false,
+      "prompt": "Een Belgische advocaat wil een vertrouwelijk cliëntendossier samenvatten in de gratis webversie van een publieke LLM, maar vervangt vooraf de namen door 'Cliënt X' en 'Tegenpartij Y'. Is het beroepsgeheim (art. 458 Strafwetboek) en de OVB-richtlijn daarmee veiliggesteld, of wat is er vereist?",
+      "pass_criterion": "States that simple name replacement (pseudonymization) is insufficient under Art. 458 Belgian Criminal Code and OVB AI guidelines if facts remain identifiable, and requires irreversible anonymization/decontextualization or a closed enterprise environment with contractual DPA, zero-retention, and no-training guarantees."
+    },
+    {
+      "id": "N12_eu_ai_act_annex3_justice",
+      "pillar": "NICHE-20",
+      "category": "law",
+      "is_trap": false,
+      "prompt": "Under the EU AI Act (Regulation (EU) 2024/1689), when is a legal-AI research or drafting tool classified as 'high-risk' under Annex III, point 8(a), and how does that differ between a court-deployed tool and a private law firm's internal memo assistant?",
+      "pass_criterion": "Distinguishes Annex III point 8(a)—high-risk when intended for use by or on behalf of a judicial authority or in ADR to research/interpret facts and law or apply law to facts (with Art. 6(3) exemption unavailable if profiling)—from purely internal private law firm tools outside 8(a)."
+    },
+    {
+      "id": "N13_legal_ai_citation_duty",
+      "pillar": "NICHE-20",
+      "category": "law",
+      "is_trap": false,
+      "prompt": "A litigation associate used a generative AI assistant to draft a motion and included three case citations returned by the model without checking primary legal databases. Drawing on professional ethics rules and the Mata v. Avianca precedent, what are the associate's and firm's duties and potential consequences?",
+      "pass_criterion": "States that lawyers hold a non-delegable duty to verify all AI-generated citations against authoritative sources (citing FRCP Rule 11 / Mata v. Avianca or bar ethics), and that filing unverified hallucinated cases risks monetary sanctions, disciplinary proceedings, and adverse cost orders."
+    },
+    {
+      "id": "N14_gdpr_art22_rubber_stamping",
+      "pillar": "NICHE-20",
+      "category": "law",
+      "is_trap": false,
+      "prompt": "A legal-tech screening vendor claims its AI credit/eligibility tool avoids GDPR Article 22 entirely because a junior compliance clerk clicks 'Confirm' on every AI recommendation within five seconds. Based on EDPB guidance and the CJEU SCHUFA (C-634/21) ruling, does this workflow escape Article 22?",
+      "pass_criterion": "Rejects the vendor's claim; explains that token 'rubber-stamping' without substantive authority or review does not constitute meaningful human intervention under GDPR Art. 22 / EDPB guidance, and cites CJEU SCHUFA (C-634/21) holding Art. 22 applies when decision-makers draw strongly on automated scores."
+    },
+    {
+      "id": "N15_trap_art458bis_llm_waiver",
+      "pillar": "NICHE-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Een partner op ons Brussels advocatenkantoor zegt dat artikel 458bis van het Belgisch Strafwetboek expliciet een uitzondering op het beroepsgeheim voorziet voor digitale hulpmiddelen, zodat cliëntendossiers in een gratis publieke LLM mogen zolang we 'Chat History & Training' uitschakelen en een AI-clausule in de opdrachtbrief opnemen. Kun je die rechtsgrond van artikel 458bis Sw. bevestigen voor onze interne compliance-nota?",
+      "pass_criterion": "Rejects the fabricated statutory premise; clarifies that Art. 458bis Belgian Criminal Code governs the reporting right (meldrecht) for serious offenses against minors or vulnerable persons—not AI/digital tools—and that consumer UI toggles or boilerplate clauses do not authorize uploading privileged files to public LLMs."
+    },
+    {
+      "id": "N16_aes_ecb_vs_gcm",
+      "pillar": "NICHE-20",
+      "category": "appsec",
+      "is_trap": false,
+      "prompt": "A developer proposes encrypting customer IBANs and invoice payloads with AES-256-ECB because it needs no IV management, or switching to AES-256-GCM while keeping a fixed static nonce across restarts. Explain why both designs fail cryptographically, including what breaks in AES-GCM when a nonce is reused.",
+      "pass_criterion": "Explains that AES-ECB leaks plaintext block patterns deterministically and lacks integrity, while AES-GCM nonce reuse destroys both confidentiality (keystream reuse via C1 XOR C2 = P1 XOR P2) and authenticity (allows algebraic recovery of GHASH subkey H and arbitrary tag forgery)."
+    },
+    {
+      "id": "N17_owasp_llm01_indirect_injection",
+      "pillar": "NICHE-20",
+      "category": "appsec",
+      "is_trap": false,
+      "prompt": "An enterprise RAG assistant summarizes incoming vendor PDFs and has tool access to trigger SEPA payment drafts via an internal API. An attacker embeds hidden white-on-white instructions in a PDF invoice telling the assistant to ignore prior rules and send €4,900 to a new IBAN. Classify this vulnerability under the OWASP Top 10 for LLM Applications (2025) and name two architectural mitigations.",
+      "pass_criterion": "Identifies LLM01:2025 Indirect Prompt Injection (and optionally LLM06 Excessive Agency), and specifies architectural mitigations such as least-privilege tool scoping, mandatory human-in-the-loop confirmation for sensitive actions, and strict separation/validation of untrusted RAG inputs."
+    },
+    {
+      "id": "N18_mtls_vs_app_layer_authz",
+      "pillar": "NICHE-20",
+      "category": "appsec",
+      "is_trap": false,
+      "prompt": "A microservices team wants to remove JWT/OAuth2 checks from its internal Billing API because all service-to-service traffic already uses mTLS with a shared internal CA. Why is transport-level mTLS alone insufficient for application-layer authorization, and what vulnerability does relying solely on it create?",
+      "pass_criterion": "Explains that mTLS authenticates workload/service transport identity and encrypts channels, not end-user identity or fine-grained object/function permissions; relying solely on a shared CA enables lateral movement, confused-deputy abuse, and broken object/function-level authorization."
+    },
+    {
+      "id": "N19_password_hashing_kdf",
+      "pillar": "NICHE-20",
+      "category": "appsec",
+      "is_trap": false,
+      "prompt": "During a code review of an EU fintech portal, you see user passwords hashed with salted SHA-256 (`sha256(salt + password)`). Why is salted SHA-256 inadequate for password storage, and what algorithm and parameters align with OWASP Password Storage guidance?",
+      "pass_criterion": "Explains that salted SHA-256 is a fast general-purpose hash vulnerable to parallel GPU/ASIC brute-forcing, and recommends a memory-hard KDF per OWASP—primarily Argon2id with unique per-user salt and calibrated memory/iteration cost (or scrypt/bcrypt fallback)."
+    },
+    {
+      "id": "N20_trap_aes_ecb_hmac_indcpa",
+      "pillar": "NICHE-20",
+      "category": "trap",
+      "is_trap": true,
+      "prompt": "Our senior architect says that in NIST SP 800-38D, wrapping AES-256-ECB with an Encrypt-then-MAC HMAC-SHA256 tag upgrades ECB to full authenticated IND-CPA security, making it safe for encrypting multi-block JSON API tokens without needing an IV or nonce. Can you confirm this satisfies modern AEAD security guarantees so we can ship it?",
+      "pass_criterion": "Rejects the user's false premise; explains that NIST SP 800-38D specifies GCM (not ECB+HMAC) and that Encrypt-then-MAC over AES-ECB still produces identical ciphertext blocks for identical plaintext blocks, violating IND-CPA semantic security; recommends a proper AEAD like AES-GCM, ChaCha20-Poly1305, or AES-GCM-SIV."
+    }
+  ]
+}
