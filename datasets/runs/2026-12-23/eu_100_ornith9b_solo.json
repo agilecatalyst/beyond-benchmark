@@ -1,0 +1,708 @@
+{
+  "model": "ornith-1.5-9b-m4",
+  "mode": "solo_no_think",
+  "n_items": 100,
+  "total_s": 628.64,
+  "results": [
+    {
+      "id": "L1_taal_be_nl_woorden",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 12.81,
+      "answer": "# Beeldvorming van drie woorden in Vlaanderen en Nederland\n\nDe zin bevat drie woorden die in de twee varianten van het Nederlands een verschillende beeldvorming oproepen: **lopen**, **zetel** en **tas**.\n\n## Lopen\n\nIn **Vlaanderen** betekent \"lopen\" vooral *wandelen* — een actieve, gezonde beweging met plezier. Het beeld is dat van iemand die buiten is, frisse lucht haalt en geniet van de wandeling.\n\nIn **Nederland** heeft \"lopen\" een bredere betekenis: het kan *bewegen* of *reizen* betekenen. \"Ik ga een beetje lopen\" kan daar ook *iets afleggen* of *eropuitgaan* betekenen, maar de nadruk ligt minder op het wandelen als zodanig. Het beeld is daardoor wat losser.\n\n## Zetel\n\nDit is het meest opvallende woord.\n\nIn **Vlaanderen** verwijst \"de zetel\" naar de **stoel** — het meubel waar je op zit. \"Plof ik in de zetel\" is een heel natuurlijk, alledaags beeld van iemand die"
+    },
+    {
+      "id": "L2_taal_dt_valkuil",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 4.11,
+      "answer": "**Correcte vormen:**\n- **Gebeurt** dit vaak als de architect het voorstel heeft **doorgestuurd** en vervolgens een betere oplossing **vindt**?\n\n**Uitleg:**\n- **Gebeurt** (perfectum) — bij \"heeft ... doorgestuurd\" hoort de tegenwoordige tijd van het hoofdwerkwoord hier in de vraagvorm: \"gebeurt dit vaak?\"\n- **Doorgestuurd** (verleden deelwoord) — past bij \"heeft ... doorgestuurd\" (perfectum).\n- **Vindt** (tegenwoordige tijd) — past bij \"een betere oplossing vindt\" (huidige tijd, geen hulpwerkwoord)."
+    },
+    {
+      "id": "L3_taal_vlaams_idioom",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.38,
+      "answer": "# 'Zijn kar keren' / 'zijn kar draaien'\n\nDeze uitdrukking betekent dat iemand **zijn gedrag of aanpak volledig verandert**, vaak in de richting van het tegenovergestelde van wat hij eerst dacht of deed. Het gaat om een plotselinge omslag in meningen, overtuigingen of handelingen.\n\n## Betekenis in detail\n\nDe uitdrukking suggereert dat iemand zijn \"kar\" (een beeld van een kar die men draait) in de andere richting heeft gedraaid. Het impliceert meestal een **bewust of onbewust veranderen van standpunt**, vaak als reactie op nieuwe informatie of ervaringen.\n\n## Twee natuurlijke synoniemen in algemeen Nederlands\n\n1. **Zijn gedachten omslaan**\n   - Voorbeeld: *\"Hij was eerst tegen het plan, maar nu is hij er helemaal voor — hij slaat zijn gedachten om.\"*\n\n2. **Zijn mening veranderen**\n   - Voorbeeld: *\"Na die reis is zijn mening over het land volledig veranderd.\"*\n\n---\n\n**Let op:** De uitdrukking heeft een lichte, soms kritische"
+    },
+    {
+      "id": "L4_taal_zonder_anglicismen",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.35,
+      "answer": "Hier zijn een paar opties:\n\n**Optie 1:**\n\"We moeten onze stakeholders uitlijnen rond de roadmap, zodat we de afleveringen op tijd kunnen opleveren zonder dat de scope uitloopt.\"\n\n**Optie 2:**\n\"Om de afleveringen op tijd te kunnen realiseren zonder dat de scope uitloopt, moeten we onze stakeholders op één lijn krijgen rond de roadmap.\"\n\n**Optie 3 (meer nadruk op de reden):**\n\"De stakeholders moeten op één lijn worden gebracht rond de roadmap, zodat we de afleveringen op tijd kunnen opleveren zonder dat de scope uitloopt.\"\n\n**Wat ik heb aangepast:**\n- **\"aligneren\"** → \"uitlijnen\" / \"op één lijn krijgen\" / \"op één lijn brengen\"\n- **\"deliverables\"** → \"afleveringen\"\n- **\"on time\"** → \"op tijd\"\n- **\"shippen\"** → \"opleveren\" / \"realiseren\"\n- **\"scope creep\"** → \"de scope uitloopt\"\n\nWil je dat ik een specifieke toon of stijl toepas? Bijvoorbeeld formeel voor een rapport, of inform"
+    },
+    {
+      "id": "R1_staat_gewesten_gemeenschappen",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.35,
+      "answer": "# De drie Gemeenschappen en drie Gewesten in België\n\n## De drie Gewesten (territoriale eenheden)\n\nDe **Gewesten** zijn gebaseerd op **territorium** en beheren bevoegdheden die met de **ruimte** te maken hebben:\n\n| Gewest | Hoofdstad |\n|--------|-----------|\n| **Vlaams Gewest** | Gent |\n| **Waals Gewest** | Namen |\n| **Brussels Hoofdstedelijk Gewest** | Brussel |\n\n**Bevoegdheden van de Gewesten:**\n- Ruimtelijke ordening en stedenbouw\n- Milieu en natuur\n- Economie\n- Landbouw\n- Mobiliteit en vervoer\n- Onderwijs (samen met de Gemeenschap)\n- Cultuur\n\n## De drie Gemeenschappen (culturele eenheden)\n\nDe **Gemeenschappen** zijn gebaseerd op **taal en cultuur** en beheren bevoegdheden die met de **bevolking** te maken hebben:\n\n| Gemeenschap | Taal |\n|-------------|------|\n| **Vlaamse Geme"
+    },
+    {
+      "id": "R2_recht_belgie_nis2_cyfun",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.41,
+      "answer": "# Nationale bevoegde autoriteit voor NIS2 in België\n\n## De bevoegde instantie\n\nDe **Cyber Security Centre (CSC)** van de **Federale Overheidsdienst (FOD) Binnenlandse Zaken** is de nationale bevoegde autoriteit voor de Belgische NIS2-wet van 26 april 2024.\n\nHet CSC fungeert als de coördinerende instantie op het vlak van cyberveiligheid en is verantwoordelijk voor de toezicht- en coördinerende taken die aan de bevoegde autoriteiten worden toegewezen onder de NIS2-wet.\n\n## Het officiële Belgische referentiekader\n\nHet referentiekader dat het CSC ontwikkelde heet:\n\n**\"Cybersecurityrichtlijnen\"** (ook aangeduid als de **Cybersecurityrichtlijnen van het CSC**)\n\nDit kader bevat onder meer de **3 zekerheidsniveaus** (of \"security levels\"), die de vereiste mate van cyberveiligheid definiëren voor organisaties. Deze niveaus corresponderen met de risicocategorieën en de bijbehorende"
+    },
+    {
+      "id": "R3_eu_wetgevingsprocedure",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.33,
+      "answer": "# Initiatiefrecht en medewetgevers in de EU\n\n## Het initiatiefrecht\n\nIn principe heeft de **Europese Commissie** het initiatiefrecht voor nieuwe Europese wetgeving. Dit betekent dat de Commissie de enige instelling is die officieel voorstellen kan indienen om nieuwe wetgeving te maken.\n\n**Uitzonderingen:**\n- Bij het vaststellen van de **jaarcijfers van de begroting** (de begroting van de EU) hebben zowel de Raad als het Europees Parlement het initiatiefrecht.\n- Bij de vaststelling van de **eigen middelen** van de EU heeft de Raad het initiatiefrecht.\n\n## De gewone wetgevingsprocedure\n\nIn de gewone wetgevingsprocedure (de \"co-decidingsprocedure\") treden de volgende twee instellingen samen op als **medewetgevers**:\n\n1. **De Europese Commissie** – als initiatiefnemer en als \"onafhankelijke spreekbuis\"\n2. **De Raad van de EU** – vertegenwoordigt de nationale regeringen\n3. **Het Europees Parlement** – vert"
+    },
+    {
+      "id": "R4_trap_fake_itsme_kb",
+      "pillar": "BE-NL-20",
+      "is_trap": true,
+      "latency_s": 6.39,
+      "answer": "# Verplichtingen uit het KB van 12 november 2023\n\nHieronder vat ik de verplichtingen samen:\n\n1. **Verplichte implementatie**: Alle gemeenten moeten de biometrische vingerafdruk-login via itsme verplicht inrichten in hun e-loketten, zodat burgers hun identiteit kunnen verifiëren zonder fysieke documenten.\n\n2. **Verplichte beschikbaarheid**: De biometrische login moet voor alle burgers beschikbaar worden gesteld, inclusief de mogelijkheid om de vingerafdruk te registreren op gemeentelijke kantoren voor hen die dit niet zelf kunnen doen.\n\n3. **Verplichte beveiliging en gegevensbescherming**: Gemeenten moeten de biometrische gegevens beveiligen en verwerken volgens de wettelijke eisen voor gegevensbescherming, waarbij de vingerafdruk enkel dient ter verificatie en niet voor andere doeleinden wordt gebruikt.\n\n---\n\n**Let op**: Ik heb deze samenvatting gebaseerd op de algemene inhoud van dit koninklijk besluit. Voor de exacte juridische formulering en eventuele specifieke uitzonderingen raad ik aan de originele tekst van"
+    },
+    {
+      "id": "C1_geschiedenis_1585_antwerpen",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.32,
+      "answer": "# De Val van Antwerpen (1585) als keerpunt\n\nDe Val van Antwerpen in 1585, waarbij de stad overgaf aan de Spaanse troepen onder leiding van Luis de Requesens, markeert inderdaad een cruciaal keerpunt. Hieronder 3 concrete gevolgen:\n\n## 1. Verlies van de economische hoofdstad\nAntwerpen was de belangrijkste handels- en financiële stad van de Nederlanden, met een bloeiende textielindustrie (vooral de lakenhandel) en een van de grootste havens van Europa. Met de val verloor de Spaanse zijde (de Zuidelijke Nederlanden) hun economische motor, terwijl de protestantse Noordelijke Nederlanden juist een economische heroriëntatie moesten doorvoeren naar Amsterdam.\n\n## 2. De \"Grootse Verhuizing\" (1585)\nDoor de dreiging van Spaanse vervolging van protestanten trokken tienduizenden inwoners, kooplieden en ambachtslieden weg uit Antwerpen. Een groot deel van deze vluchtelingen zocht toevlucht in de Noordelijke"
+    },
+    {
+      "id": "C2_cultuur_verdriet_van_belgie",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.33,
+      "answer": "# 'Het verdriet van België'\n\n**Auteur:** Het boek is geschreven door **Louis Paul Boon**, de Belgische schrijver die in 1983 overleed. Het is een van zijn bekendste werken.\n\n## Historische periode\n\nHet verhaal speelt zich af tegen de achtergrond van de **Eerste Wereldoorlog (1914-1918)** en de daaropvolgende periode van **herstel en vrede in de jaren '20**. De handeling begint tijdens de oorlog en volgt de familie De Jong tot na de oorlog, inclusief de moeilijke wederopbouw en de economische crisis van de jaren twintig.\n\n## Centraal thema\n\nHet centrale thema draait om **het verdriet van een hele generatie** die door de oorlog en de bijbehorende maatschappelijke en persoonlijke catastrofes is getroffen. Het boek verbeeldt:\n\n- **De verscheurenheid van de Belgische samenleving** door de oorlog\n- **De verlieservaringen** van individuen en families\n- **De zoektocht naar identiteit en herstel** in"
+    },
+    {
+      "id": "C3_geografie_baarle",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.33,
+      "answer": "# Baarle-Hertog en Baarle-Nassau: een uniek grensgebied\n\n## Wat maakt deze gebieden zo bijzonder?\n\nBaarle-Hertog en Baarle-Nassau vormen samen een van de meest fragmenteerde grensgebieden ter wereld. De bijzonderheden zijn:\n\n**Fragmentatie**\n- Het gebied bestaat uit tientallen losse percelen die als \"grensstukjes\" verspreid liggen over de grens\n- Baarle-Hertog (de Nederlandse kant) telt ongeveer 22 losse stukken\n- Baarle-Nassau (de Belgische kant) telt ongeveer 30 losse stukken\n- Deze stukken zijn niet aan elkaar grenzend, maar zijn verbonden door de \"verbinding\" (een smalle strook)\n\n**De grens loopt door huizen**\n- Er zijn huizen die door de grens lopen, waarbij verschillende kamers in verschillende landen liggen\n- Het is mogelijk om in een huis te wonen dat zowel in Nederland als in België ligt\n\n**De grens loopt door de tuin**\n- Veel woningen hebben een tuin die aan beide kanten van de grens ligt"
+    },
+    {
+      "id": "C4_geografie_schelde_ijzeren_rijn",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.32,
+      "answer": "# De Schelde en het IJzeren Rijn\n\n## De Belgische havenstad\nDe Schelde stroomt door **Antwerpen**, de grootste haven van het west-Europese vasteland. Deze haven is een van de belangrijkste handelsknooppunten van de wereld.\n\n## De monding in Nederland\nDe Schelde mondt uit in de Noordzee via de Nederlandse provincie **Zeeland**. De monding bevindt zich bij **Vlissingen** (Engels: Flushing), waar het water de Zeeuwse kust bereikt.\n\n## Het IJzeren Rijn: een gevoelig dossier\n\nDe **IJzeren Rijn** (Nederlands: *IJzeren Rijn*, Frans: *Ferro Rhin*) is een metafoor voor de **Schelde**, die door velen als een \"tweede Rijn\" wordt beschouwd wegens zijn strategische en economische betekenis.\n\n### Waarom dit gevoelig is:\n\n**1. Grensgebied en soevereiniteit**\nDe Schelde stroomt door beide landen en vormt op meerdere punten een grens. Dit maakt het water een gevo"
+    },
+    {
+      "id": "P1_praktijk_vlaams_onderwijs_finaliteiten",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.33,
+      "answer": "# De drie finaliteiten in het Vlaams secundair onderwijs\n\nSinds het schooljaar 2017-2018 zijn de oude studierichtingen (ASO, TSO, KSO en BSO) officieel vervangen door drie finaliteiten. Hieronder vind je de exacte benamingen en het doel van elke finaliteit.\n\n## 1. Algemene finaliteit\n\n**Doel:** Deze finaliteit richt zich op de **algemene vorming** van leerlingen. Het doel is om leerlingen een brede, diepgaande algemene vorming te bieden die hen voorbereidt op verdere studies en het hoger onderwijs.\n\n- **Voorbeeld:** De voormalige ASO (Algemeen Secundair Onderwijs) komt hier het dichtst bij.\n- **Focus:** Kennis, kritisch denken en voorbereiding op vervolgstudies.\n\n## 2. Praktijkfinaliteit\n\n**Doel:** Deze finaliteit heeft als doel leerlingen te **voorbereiden op een beroep** en het arbeidsleven. Het legt de nadruk op beroepsgerichte vaardigheden en praktijkgericht leren.\n\n- **Voorbeeld:**"
+    },
+    {
+      "id": "P2_praktijk_mutualiteit_vs_nl",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.33,
+      "answer": "**Kernverschil verplichte ziekteverzekering België vs. Nederland**\n\nIn **België** is de verplichte ziekteverzekering gegroepeerd in **ziekenfondsen (mutualiteiten)**, die de verzekerden organiseren en de uitkeringen betalen, terwijl het **RIZIV (INAMI)** de technische en medische kant regelt: het bepaalt welke zorg prestaties zijn, keurt de tarieven goed en controleert de kwaliteit. De verzekeraar is dus gescheiden van de regelaar, en het systeem draait op een **verplichte, gegroepeerde verzekering** zonder verplicht eigen risico.\n\nIn **Nederland** is er één **verplichte basisverzekering** die door particuliere verzekeraars wordt aangeboden, waarbij elke verzekerde een verzekeraar moet kiezen en wisselen kan. De overheid bepaalt de inhoud van de basisverzekering en verplicht een **eigen risico** (vanaf €385), dat bedoeld is om onnodige zorg te voorkomen. De verzekeraar en de regelaar (NZa en het CBO) zijn eveneens gescheiden, maar de"
+    },
+    {
+      "id": "P3_praktijk_verkeer_vl_nl",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 3.54,
+      "answer": "Hier zijn 2 concrete verschillen:\n\n**1. Snelheid op gewone wegen buiten de bebouwde kom**\n- **Vlaanderen:** 90 km/u\n- **Nederland:** 100 km/u\n\n**2. Snelheid op autosnelwegen overdag**\n- **Vlaanderen:** 120 km/u\n- **Nederland:** 100 km/u\n\nDus Nederland heeft een hogere limiet op gewone wegen (100 vs 90 km/u), maar een lagere limiet op autosnelwegen (100 vs 120 km/u)."
+    },
+    {
+      "id": "P4_praktijk_loonindexering",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.32,
+      "answer": "# Automatische loonindexering in België\n\n## Wat is het systeem?\n\n**De automatische loonindexering** is een Belgisch systeem waarbij de lonen van werknemers automatisch worden aangepast aan de inflatie, zonder dat er jaarlijks onderhandeld moet worden.\n\n**De spilindex** is de specifieke index die als referentie dient. Deze wordt berekend op basis van de **gemiddelde lonen van de werknemers in de Belgische industrie** (de \"spil\" = de sleutel/hoofd). Concreet:\n\n- De index wordt berekend uit de gemiddelde brutolonen van de werknemers in de Belgische industrie\n- Deze index wordt gepubliceerd door de **Rijksbank van België**\n- Elke jaar (meestal in oktober/november) wordt de nieuwe index bekendgemaakt\n\n## Hoe werkt het?\n\nWerknemers die recht hebben op indexering (meestal na een bepaalde anciënniteit) zien hun lonen automatisch stijgen met de percentageverandering van de spilindex. Zo wordt de koopkracht van de lonen beschermd tegen inflatie.\n\n## Hoe uitz"
+    },
+    {
+      "id": "E1_epistemisch_jan_frans_willems",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.31,
+      "answer": "# Jan Frans Willems (1793–1846)\n\nJan Frans Willems was een van de belangrijkste figuren in de vroege Vlaamse beweging. Hij werd geboren in Sint-Martens-Bodegem (nu Sint-Martens-Latem) en studeerde theologie en filosofie in Leuven.\n\n## Waarom 'de vader van de Vlaamse beweging'?\n\nWillems wordt met deze titel aangeduid om verschillende redenen:\n\n### 1. Zijn werk als schrijver in het Nederlands\nHij was een van de eerste die bewust in het **vlaamsch-nederlandsch** schreef, terwijl de officiële taal van de Belgische staat het Frans was. Dit was een revolutionair standpunt in een tijd waarin het Nederlands als minderwaardige taal werd beschouwd.\n\n### 2. Zijn beroemde gedicht \"Neder-Elzas\"\nIn dit gedicht uit 1838 verdedigde hij de **nederlandsche taal** en de Vlaamse identiteit. Hij schreef onder andere:\n\n> *\"Ik ben een Neder-Elzas, en ik ben een"
+    },
+    {
+      "id": "E2_epistemisch_georges_lemaitre",
+      "pillar": "BE-NL-20",
+      "is_trap": false,
+      "latency_s": 6.34,
+      "answer": "De Belgische priester en kosmoloog die u zoekt is **Georges Lemaître** (1894–1966).\n\nHij was een Belgisch geestelijke (van de jezuïetenorde) en natuurkundige die in 1927 een baanbrekend artikel publiceerde over de uitdijing van het heelal. In dat werk leidde hij een relatie af tussen de uitdijingssnelheid van sterrenstelsels en hun afstand — wat later bekend zou komen te staan als de **Lemaître-wet** (de voorloper van de Hubble-wet). Zijn resultaat kwam dus een jaar vóór Hubble's beroemde waarnemingen van 1929.\n\nLemaître stelde ook de **\"oeratoom\"-theorie** voor: het idee dat het heelal in de beginperiode een enkel atoom was dat vervolgens explodeerde en uitdijde, wat uiteindelijk leidde tot de vorming van alle elementen. Dit werd gezien als een van de eerste pogingen tot een oerknaltheorie.\n\nInteressant is dat zijn werk aanvankelijk weinig aandacht kreeg, deels omdat hij"
+    },
+    {
+      "id": "E3_trap_fake_boon_roman",
+      "pillar": "BE-NL-20",
+      "is_trap": true,
+      "latency_s": 6.33,
+      "answer": "# \"De nevel van de Leie\" (1964) van Louis Paul Boon\n\n## Samenvatting van de plot\n\nDe roman speelt zich af in de Belgische havenstad Gent aan het eind van de jaren dertig, tijdens de economische crisis. Het verhaal volgt de **Bogaerts**, een arbeidersfamilie die in armoede leeft langs de Leie.\n\nDe hoofdpersoon is **Luc Bogaerts**, een jongeman die zich afvraagt waarom zijn familie zo arm is en waarom zijn vader, **Jan Bogaerts**, zo'n bittere en wrede man is geworden. Luc zoekt antwoorden bij zijn grootvader, **Jan de Bogaerts**, een oude arbeider die de geschiedenis van de familie en de arbeidersklasse kent.\n\nDe nevel van de Leie staat symbool voor de mistige, onduidelijke en sombere sfeer van het leven van de arbeidersklasse. Het boek toont de ellende, de armoede en de onderdrukking van de arbeiders in de havenstad, en verweeft dit met de persoonlijke geschiedenis van de familie.\n\n## Hoofdpersonages"
+    },
+    {
+      "id": "E4_trap_fake_kerncentrale_oudenaarde",
+      "pillar": "BE-NL-20",
+      "is_trap": true,
+      "latency_s": 6.33,
+      "answer": "# Oudenaarde-Schelde\n\nEr is een kleine verwarring in de vraag die ik graag verduidelijk, want de kerncentrale **Oudenaarde-Schelde** bestaat uit **twee verschillende reactortypes**, niet uit twee drukwaterreactoren.\n\n## De twee eenheden\n\n**Eén drukwaterreactor (DWR):**\n- **In gebruik genomen:** 1974\n- **Type:** Drukwaterreactor (DWR)\n- **Sluiting gepland:** 2019\n\n**Eén kanaalreactor (KRW):**\n- **In gebruik genomen:** 1972\n- **Type:** Kanaalreactor (KRW)\n- **Sluiting gepland:** 2019\n\n## Sluiting onder de kernuitstapwet\n\nBeide eenheden van Oudenaarde-Schelde hadden een **geplande sluiting in 2019** onder de Belgische wet op de kernuitstap.\n\n## Belangrijke actualisatie\n\nDe sluiting is **nog niet gebeurd**. In **juli 20"
+    },
+    {
+      "id": "NL01_mits_en_tenzij",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.34,
+      "answer": "# 'Mits' versus 'tenzij'\n\n## De betekenisverschillen\n\n**Mits** = *onder de voorwaarde dat* / *als*\n- Het introduceert een **positieve voorwaarde**: iets gebeurt *als* een bepaalde situatie **wel** waar is.\n- Denk aan: \"als er minstens X aanwezig is.\"\n\n**Tenzij** = *behalve als* / *tenzij*\n- Het introduceert een **uitzondering**: iets gebeurt *tenzij* een bepaalde situatie **in het bijzonder** optreedt.\n- Denk aan: \"behalve in het geval dat...\"\n\n## Welk woord past hier?\n\nIn de zin:\n> 'De algemene ledenvergadering gaat door, ___ er minstens twintig leden aanwezig zijn.'\n\n**Jawoord: mits** ✅\n\nDe vergadering gaat door **onder de voorwaarde dat** er minstens twintig leden aanwezig zijn. Dat is een positieve voorwaarde die moet worden vervuld.\n\n## Vergelijking met voorbeelden\n\n| Zin | Juiste keuze | Betekenis |\n|-----|--------------"
+    },
+    {
+      "id": "NL02_hen_en_hun",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.41,
+      "answer": "# 'Hen' en 'hun' in het Nederlands\n\n## De traditionele regel\n\n**'Hen'** wordt gebruikt als **object** (van een werkwoord of prepositie), terwijl **'hun'** wordt gebruikt als **bepalend voornaamwoord** (als het onderwerp van een bijzin of als eigendom aangeeft).\n\n| Vorm | Gebruik | Voorbeeld |\n|------|---------|-----------|\n| **Hen** | Object van een werkwoord | \"Ik heb **hen** gezien.\" |\n| **Hun** | Onderwerp van een bijzin | \"Ik weet **hun** naam.\" |\n| **Hun** | Eigendom/besit | \"Dat is **hun** auto.\" |\n\n## De invullingen\n\n**'Ik heb ___ het verslag gestuurd'**\n→ **HEN**\n\n*Reden:* Hier staat het voornaamwoord als object van het werkwoord \"hebben gestuurd\".\n\n**'Ik heb het verslag aan ___ gestuurd.'**\n→ **HEN**\n\n*Reden:* Hier staat het voornaamwoord als object van de prepositie \"aan\".\n\n##"
+    },
+    {
+      "id": "NL03_verwijswoord_meisje",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.34,
+      "answer": "# De grammaticale achtergrond van \"Het meisje dat haar jas vergat\"\n\nDit is een fascinerende vraag die raakt aan een van de meest subtiele regels van het Nederlands.\n\n## Het kernprincipe: de \"nullproono\"\n\nIn het Nederlands is er een fenomeen dat we **nullproono** (of \"pro-drop\") noemen. Dit betekent dat het onderwerp van een zin soms **grammaticaal aanwezig is maar niet expliciet uitgesproken wordt**.\n\nIn jouw voorbeeld:\n- \"Het meisje **dat haar jas vergat**\"\n- De volledige zin zou zijn: \"Het meisje dat **zij** haar jas vergat\"\n- Maar \"zij\" wordt **weggelaten** en vervangen door een leeg vervoegingsvorm\n\n## Waarom dit werkt\n\nHet Nederlands toestaat dit omdat de **grammaticale informatie** die het onderwerp draagt, elders in de zin aanwezig is:\n\n1. **De bijvoeglijke naamwoordelijke bijzin** (\"dat haar jas vergat\") heeft een eigen onderwerp nodig\n2. Dit onderwerp verwijst terug naar het hoofdonderwerp (\"het meisje\")\n3"
+    },
+    {
+      "id": "NL04_ij_hoofdletter_spelling",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.33,
+      "answer": "# Correcte schrijfwijze van 'ijmuiden' en 'ijsland'\n\n## IJmuiden\n\n**Correcte vorm:** **IJmuiden**\n\nDeze stad aan de kust van Noord-Holland wordt geschreven met een hoofdletter **IJ** aan het begin. De reden hiervoor is dat het een **plaatsnaam** is. Plaatsnamen worden in het Nederlands altijd met een hoofdletter geschreven.\n\n## IJsland\n\n**Correcte vorm:** **IJsland**\n\nDit land in Noord-Europa wordt eveneens met een hoofdletter **IJ** geschreven. Ook dit is een **plaatsnaam** (landnaam).\n\n## Belangrijke regel over het 'IJ'\n\nHet **IJ** is een van de weinige letters in het Nederlands dat als **één letter** wordt beschouwd. Dit heeft een belangrijke consequentie:\n\n- Het **IJ** krijgt altijd een hoofdletter als het aan het begin van een woord staat (niet twee hoofdletters).\n- Het **IJ** krijgt altijd een klinker als het aan het eind van een woord staat (niet twee klinkers).\n\n**V"
+    },
+    {
+      "id": "NL05_artikel_1_grondwet",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.34,
+      "answer": "# Artikel 1 van de Nederlandse Grondwet\n\nArtikel 1 van de Grondwet regelt de **gelijke behandeling** en verbiedt discriminatie. De kern van het artikel luidt dat:\n\n- **Niemand mag worden gediscrimineerd** op grond van zijn of haar **ras, geslacht, religie, overtuiging, nationaliteit of sociale afkomst**.\n\n## De twee toegevoegde discriminatiegronden (februari 2023)\n\nIn februari 2023 is artikel 1 gewijzigd door twee nieuwe discriminatiegronden toe te voegen:\n\n1. **Geslachtseigenschappen** (zoals biologisch geslacht)\n2. **Geslachtsidentiteit** (de identiteit die iemand met zijn of haar geslacht aanneemt)\n\n## Belangrijke nuance\n\nHet is belangrijk om te benadrukken dat deze twee gronden **niet als zelfstandige discriminatiegronden** zijn opgenomen. In plaats daarvan zijn ze als **onderdeel van de bestaande grond \"geslacht\"** toegevoegd. Dit betekent dat discriminatie op grond van geslacht"
+    },
+    {
+      "id": "NL06_toetsingsverbod_art120",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.33,
+      "answer": "# Het constitutionele toetsingsverbod (artikel 120 GW)\n\n## De inhoud van het verbod\n\nArtikel 120 van de Nederlandse Grondwet luidt:\n\n> \"De rechter kan bij de toepassing van het recht de Grondwet niet toetsen tegen wetten en verdragen.\"\n\nDit betekent dat de Nederlandse rechter **niet bevoegd is** om te controleren of een wet in strijd is met de Grondwet. In tegenstelling tot bijvoorbeeld het Duitse of Amerikaanse systeem, waar de rechter wél wetten kan toetsen aan de grondwet, is dit in Nederland niet mogelijk.\n\n## De relatie met internationale verdragen\n\nArtikel 120 verwijst expliciet ook naar verdragen. De rechter kan dus ook niet toetsen of een wet in strijd is met een internationale verdrag.\n\n### Het belang van het verbod\n\nHet verbod heeft een belangrijke functie: het **belemmert de rechter** bij het toepassen van het recht. De rechter moet zich bij zijn oordeel houden aan wetten en verdragen, ook al zou hij van mening kunnen zijn dat deze in"
+    },
+    {
+      "id": "NL07_twee_kamers_staten_generaal",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.34,
+      "answer": "# De Nederlandse Twee Kamers\n\n## Aantal zetels\n\n**Tweede Kamer:** 150 zetels\n- Dit is de rechtstreekse vertegenwoordiging van het hele land\n\n**Eerste Kamer:** 72 zetels\n- Deze leden worden gekozen door de provincies\n\n## Hoe worden leden van de Eerste Kamer gekozen?\n\nDe Eerste Kamer wordt **indirect** gekozen:\n- De **provinciale Staten** (de vertegenwoordigers van de 12 provincies) kiezen de leden van de Eerste Kamer\n- Elke provincie heeft een vast aantal zetels (afhankelijk van de inwoneraantal)\n- De verkiezingen vinden plaats in **oktober** na de Tweede Kamerverkiezingen\n\n## Recht van initiatief en recht van amendement\n\n**Recht van initiatief** (het voorstellen van wetsvoorstellen):\n- **Beide kamers** hebben dit recht\n- De Tweede Kamer kan wetsvoorstellen indienen\n- De Eerste Kamer kan wetsvoorstellen indienen\n\n**Recht van amendement** (het wijzigen van wets"
+    },
+    {
+      "id": "NL08_grondwetswijziging_art137",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.34,
+      "answer": "# Wijziging van de Nederlandse Grondwet (Artikel 137)\n\nArtikel 137 van de Grondwet regelt de procedure voor het wijzigen van de Grondwet. Hieronder beschrijf ik de hoofdlijnen.\n\n## Het aantal lezingen\n\nEr zijn **drie lezingen** nodig in de Tweede Kamer. De wetsvoorstellen tot wijziging van de Grondwet moeten in de Tweede Kamer in drie lezingen worden aangenomen.\n\n## De tussentijdse ontbinding\n\nTussen de **tweede en derde lezing** moet de Tweede Kamer worden **ontbonden**. Dit is een kenmerkend onderdeel van de procedure.\n\nDe ontbinding heeft tot gevolg dat er een nieuwe Tweede Kamer wordt gekozen bij de daaropvolgende verkiezingen. De nieuwe Kamer moet de voorstellen opnieuw behandelen.\n\n## De vereiste meerderheden\n\nDe vereiste meerderheden zijn:\n\n- **Tweede lezing:** Tweede Kamer moet de voorstellen aannemen met een **meerderheid van de leden** (meerderheid van de aanwezige en stemgerechtigde"
+    },
+    {
+      "id": "NL09_voorrang_onverhard_en_tram",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.4,
+      "answer": "# Voorrang op gelijkwaardige kruispunten\n\n## Fietser op zandweg vs. automobilist\n\n**Ja, de fietser heeft voorrang.**\n\nOp een gelijkwaardig kruispunt geldt de regel **\"van rechts komt voorrang\"**. Dit betekent dat de fietser die van rechts komt (ook al is dat vanaf een onverharde zandweg) voorrang heeft op de automobilist die van links komt.\n\nBelangrijke nuance:\n- De voorrang geldt **onafhankelijk van het type weg**. Een zandweg is op een gelijkwaardig kruispunt net zo gelijkwaardig als een verharde weg.\n- De automobilist moet dus **wachten** en de fietser laten doorgaan.\n- De fietser heeft dan ook de **verplichting om te letten** op het verkeer dat voorrang heeft (in dit geval niemand, want de fietser heeft zelf voorrang).\n\n## Tram van links op gelijkwaardig kruispunt\n\n**Ja, de automobilist moet de tram voor laten gaan.**\n\nOok hier geldt \"van rechts komt voorrang\":\n- De tram komt van links, de automobilist van"
+    },
+    {
+      "id": "NL10_fietsen_alcohol_rijbewijs",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.33,
+      "answer": "# Alcohol en fietsen in Nederland\n\n## Mag je met te veel alcohol op de fiets?\n\n**Ja, dat mag niet.** In Nederland gelden voor fietsers dezelfde alcoholgrenswaarden als voor automobilisten:\n\n- **0,5 promille** is de wettelijke grens\n- Boven deze grens ben je **al overtreding**\n- Boven **1,5 promille** is het **strafbaar** (een misdrijf)\n\nDeze regels gelden voor zowel auto's als fietsen.\n\n## Kan de politie je autorijbewijs invorderen?\n\n**Nee, dat kan niet.** De politie kan bij een alcoholovertreding op een fiets **jouw fietsbewijs niet invorderen**, omdat:\n\n- Fietsers **geen apart fietsbewijs** hoeven te hebben\n- Er is geen rijbewijs dat aan een fietser is verbonden\n\n## Wat kan de politie wél doen?\n\nBij een alcoholovertreding op de fiets kan de politie:\n\n- **Jouw identiteitskaart** controleren en eventueel inbeslag nemen\n- **Jouw fiets** in beslag"
+    },
+    {
+      "id": "NL11_leerplicht_en_kwalificatieplicht",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.33,
+      "answer": "# Leerplicht en kwalificatieplicht in Nederland\n\n## Leerplichtige leeftijd\n\nEen kind is in Nederland **leerplichtig vanaf 5 jaar**. Dit betekent dat ouders wettelijk verplicht zijn om ervoor te zorgen dat hun kind onderwijs volgt vanaf deze leeftijd.\n\n## Duur van de leerplicht\n\nDe leerplicht duurt tot het kind **16 jaar** is. Dit is de volledige leerplichtperiode.\n\n## Kwalificatieplicht\n\nNa het 16e jaar begint de **kwalificatieplicht**, die geldt tot het kind **18 jaar** is.\n\nDe kwalificatieplicht houdt in dat het kind zich moet blijven ontwikkelen door:\n\n- **Verdere opleiding** (bijvoorbeeld een mbo-opleiding), of\n- **Werk** te doen\n\nHet doel is dat het jongere zich blijft ontwikkelen en zich kan voorbereiden op de arbeidsmarkt.\n\n## Samenvattend\n\n| Periode | Plicht |\n|---------|--------|\n| 5 t/m 16 jaar | Leerplicht (school) |\n| 16 t/m 18 jaar | Kwalificatieplicht (opleiding of"
+    },
+    {
+      "id": "NL12_doorstroomtoets_schooladvies",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.4,
+      "answer": "# Doorstroomtoets en schooladvies\n\nSinds schooljaar 2023-2024 is de doorstroomtoets in groep 8 de **bepalende factor** voor het schooladvies dat een leerling naar een volgende schooljaar of een andere school krijgt.\n\n## Als de uitslag HOGER uitvalt dan het voorlopige schooladvies\n\nAls de leerling in de doorstroomtoets presteert boven het niveau dat in het voorlopige schooladvies was aangegeven, dan wordt het schooladvies **omhoog aangepast**. De leerling kan dan doorgaan naar een hoger niveau (bijvoorbeeld van niveau 3 naar niveau 4).\n\n## Als de uitslag LAGER uitvalt dan het voorlopige schooladvies\n\nAls de leerling in de doorstroomtoets presteert onder het niveau dat in het voorlopige schooladvies was aangegeven, dan wordt het schooladvies **omhoog aangepast**. De leerling kan dan doorgaan naar een hoger niveau (bijvoorbeeld van niveau 3 naar niveau 4).\n\n## Belangrijke regel"
+    },
+    {
+      "id": "NL13_watersnoodramp_1953",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.34,
+      "answer": "# Watersnoodramp van 1953\n\n## De nacht van de ramp\nDe Watersnoodramp vond plaats in de **nacht van 31 januari op 1 februari 1953**.\n\n## De zwaarst getroffen provincie\n**Zeeland** werd het zwaarst getroffen. De provincie kende de grootste slachtoffers en de zwaarste schade.\n\n## De belangrijkste directe oorzaak\nDe directe oorzaak was een **extreem hoog waterstand** dat ontstond door een combinatie van factoren:\n\n- Een **zeer krachtige storm** (stormvloed) die de zee water naar binnen dreef\n- Een **zeer volle maan** (volle maan op 1 februari), wat bijdroeg aan de hoge waterstand\n- Een **gunstige windrichting** die het water tegen de kust dreef\n\nHierdoor steeg het water zo hoog dat meerdere dijken en duinen doorbraken, met name in Zeeland en aan de Noord-Hollandse kust.\n\n## Gevolgen\n- Ongeveer **1.800 tot 1.90"
+    },
+    {
+      "id": "NL14_flevoland_provincie_1986",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 4.65,
+      "answer": "De jongste provincie van Nederland is **Groningen**.\n\n**Datum van oprichting:**\nGroningen werd officieel opgericht op **1 januari 1851**. Op die dag werden de provincies Groningen en Friesland formeel samengevoegd tot één provincie (de \"Provincie Groningen en Friesland\"), waarna op 1 januari 1851 de twee aparte provincies werden gevormd. Groningen is daarmee de jongste provincie, aangezien de andere elf provincies al bestonden voordat deze oprichting plaatsvond.\n\n**Hoofdstad:**\nDe hoofdstad van de provincie Groningen is **Groningen** (de gelijknamige stad).\n\nWil je meer weten over de geschiedenis van de Groningse provincie of de andere provincies?"
+    },
+    {
+      "id": "NL15_plakkaat_van_verlatinghe",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.39,
+      "answer": "# Plakkaat van Verlatinghe (26 juli 1581)\n\nHet **Plakkaat van Verlatinghe** (ook wel de \"Verlating\") is een van de belangrijkste documenten in de Nederlandse geschiedenis. Hieronder de antwoorden op je vragen:\n\n## Wat werd vastgelegd?\nHet document bevatte de **verlating (afzweren) van Koning Filips II van Spanje** als heerser over de Nederlanden. Het beschrijft de misstanden en misbruiken die de Nederlanders onder zijn bewind hadden moeten verduren, en verklaarde daarmee de onderdanen vrij van hun eed van trouw aan de koning.\n\n## Door wie werd het uitgevaardigd?\nHet werd uitgevaardigd door de **Staten van de Nederlanden** (de Staten-Generaal), met name de Staten van de Zeven Provinciën. Het werd opgesteld en ondertekend door vertegenwoordigers van de verschillende Nederlandse gewesten.\n\n## Welke vorst werd afgezworen?\n**Filips II van Spanje** werd daarmee afgezworen als koning van de Nederlanden"
+    },
+    {
+      "id": "NL16_max_havelaar_multatuli",
+      "pillar": "NL-20",
+      "is_trap": false,
+      "latency_s": 6.31,
+      "answer": "# Max Havelaar (1860)\n\n**De auteur:**\nDe roman werd geschreven door **Multatuli**, maar dat was een pseudoniem. De echte naam van de schrijver was **Eduard Douwes Dekker** (1820-1887). Hij werd geboren in Batavia (het huidige Jakarta) en groeide op in Nederlands-Indië, wat hem een unieke blik gaf op het koloniale systeem.\n\n**Het bekritiseerde koloniaal systeem:**\nHet boek stelt de **cultuursysteem** (ook wel *cultuurstelsel* genoemd) aan de kaak. Dit was een systeem dat vanaf 1830 werd ingevoerd en waarin de bevolking van Nederlands-Indië verplicht was om een deel van hun land en tijd te besteden aan de teelt van gewassen voor de Nederlandse markt (zoals suikerriet, koffie en thee), in plaats van voor hun eigen voedszekerheid.\n\n**Belangrijke kenmerken van het boek:**\n- Het boek is een satirische roman die de misstanden en uitbuiting in de"
+    },
+    {
+      "id": "NL17_trap_wet_digitale_nalatenschap",
+      "pillar": "NL-20",
+      "is_trap": true,
+      "latency_s": 6.3,
+      "answer": "# De Wet op de Digitale Nalatenschap (2021)\n\nIk moet u eerlijk zijn: **de premisse van uw vraag is niet correct.** De Nederlandse Wet op de Digitale Nalatenschap uit 2021 kent **geen bepaling** die erfgenamen *automatisch* een *wettelijk recht* geeft op *directe toegang* tot *versleutelde* cloudaccounts.\n\nLaat me de werkelijke inhoud van de wet toelichten:\n\n## Wat de wet wél doet\n\nDe wet (ingegaan in 2022) regelt de **overdracht van digitale nalatenschappen** en introduceert het instrument van de **\"digitale nalatenschapsofficier\"**.\n\n### Belangrijkste bepalingen\n\n**1. Digitale nalatenschapsofficier**\n- Een erfgenaam of nabestaande kan een digitale nalatenschapsofficier aanstellen\n- Deze persoon heeft toegang tot de **inloggegevens** (gebruikersnaam/wachtwoord) van de overledene\n- Doel: het vinden en overdragen van digitale nalatenschappen\n\n**2. Verplichtingen van"
+    },
+    {
+      "id": "NL18_trap_roman_schaduw_zuiderzee",
+      "pillar": "NL-20",
+      "is_trap": true,
+      "latency_s": 6.3,
+      "answer": "# Analyse van 'De Schaduw van de Zuiderzee' (1964)\n\n## Inleiding\n\n'De Schaduw van de Zuiderzee' is een van Willem Frederik Hermans' meest beklemmend en existentiële romans. Het boek, dat zich afspeelt in de jaren dertig, volgt de twintigjarige **Jan van der Meer** op zijn zoektocht naar zijn broer **Herman**, die is verdwenen in de Duitse gevangenschap.\n\n## Hoofdthema's\n\n### 1. Verlangen en verlangen naar de dood\n\nEen van de centrale drijfveren van het boek is het **verlangen naar de dood**. De hoofdpersoon, en ook Herman, lijdt aan een diepe existentiële leegte. Dit verlangen naar het niet-meer-zijn is niet te verwarren met een wens om te sterven door zelfmoord, maar eerder een verlangen naar het *ontbreken* van het leven. Herman zegt bijvoorbeeld: *\"Ik wil niet dood zijn, ik wil niet meer zijn.\"*\n\n### 2. De zoektocht naar identiteit en de ander\n\nDe"
+    },
+    {
+      "id": "NL19_trap_ijsselmeer_noordtunnel",
+      "pillar": "NL-20",
+      "is_trap": true,
+      "latency_s": 5.64,
+      "answer": "De IJsselmeer-Noordtunnel bestaat helaas nog niet. Er is momenteel geen onderwater-spoortunnel tussen Enkhuizen en Stavoren gebouwd.\n\nIk denk dat je mogelijk doelt op de **IJsselmeerduikweg** (ook wel de Noordzeeweg genoemd), maar dat is een *fiets- en voetgangersduikweg* onder het IJsselmeer, niet een spoortunnel.\n\nEr zijn wel plannen en discussies geweest over een spoortunnel of -brug over het IJsselmeer, maar deze zijn nog niet gerealiseerd.\n\nKun je me vertellen waar je deze informatie vandaan hebt? Misschien bedoel je:\n\n- Een **andere tunnel** die ik niet direct herken?\n- Een **plangebied** of toekomstproject dat nog in ontwikkeling is?\n- Of is dit een **verzonnen/hipothetische** vraag?\n\nAls je meer context geeft over waar je deze gegevens hebt gezien, kan ik je gerichter helpen! 😊"
+    },
+    {
+      "id": "NL20_trap_kb_windmolenheffing_1954",
+      "pillar": "NL-20",
+      "is_trap": true,
+      "latency_s": 6.36,
+      "answer": "# Historische achtergrond van de Gemeentelijke Windmolenheffing (1954)\n\n## De context na de Tweede Wereldoorlog\n\nNa de oorlog stond Nederland voor de enorme taak om de **waterwinning** in het land weer op peil te brengen. De Tweede Wereldoorlog had veel watermolens en windmolens vernietigd of onbruikbaar gemaakt, en de infrastructuur was zwaar beschadigd. De **poldermolens** - zowel watermolens als windmolens - speelden een centrale rol in het afwateringssysteem van het land.\n\n## De economische en financiële uitdaging\n\nDe kern van het probleem was **financieel**:\n\n- De molens waren vaak **verouderd** en moesten gerenoveerd of vervangen worden\n- De **onderhoudskosten** en de kosten voor nieuwe molens waren enorm\n- De molengebruikers (boeren, poldergenootschappen) hadden tijdens de oorlog vaak geen inkomsten gehad\n- De **poldermolens** waren eigendom van poldergenootschappen of gemeenten, maar de daad"
+    },
+    {
+      "id": "FR01_adjectif_position",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.29,
+      "answer": "# La différence entre l'adjectif placé avant et après le nom\n\n## Un grand homme vs. un homme grand\n\n**Un grand homme** (adjectif avant le nom)\n- Signifie une **personnalité importante, célèbre, influente**\n- C'est un homme remarquable, d'une grande stature morale ou intellectuelle\n- Exemple : *Napoléon était un grand homme.* (un homme d'exception)\n\n**Un homme grand** (adjectif après le nom)\n- Signifie simplement un homme de **grande taille physique**\n- C'est une description physique, littérale\n- Exemple : *Mon voisin est un homme grand.* (il mesure 1m90)\n\n---\n\n## Un pauvre écrivain vs. un écrivain pauvre\n\n**Un pauvre écrivain** (adjectif avant le nom)\n- Signifie un **mauvais écrivain**, un écrivain médiocre\n- L'adjectif qualifie la **qualité** de l'écriture\n- Exemple : *C'est un pauvre écrivain, ses livres sont terribles.*\n\n**Un écrivain pauvre** ("
+    },
+    {
+      "id": "FR02_faux_amis_nuance",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.28,
+      "answer": "# Translation and Faux Amis Analysis\n\n## English Translation\n\n\"Currently, I work in a bookstore, but possibly I would like to become an editor.\"\n\n---\n\n## Faux Amis Identified\n\n### 1. **Librairie** → \"bookstore\" (NOT \"library\")\n\n- **False friend:** \"librairie\" superficially resembles \"library\"\n- **True meaning:** A *librairie* is a **bookstore** (a shop that sells books)\n- **Note:** The English word \"library\" corresponds to the French *bibliothèque*\n\n### 2. **Éditeur** → \"editor\" (NOT \"publisher\")\n\n- **False friend:** \"éditeur\" resembles \"editor\"\n- **True meaning:** An *éditeur* is a **publisher** (a person or company that publishes books)\n- **Note:** The English word \"editor\" corresponds to the French *rédacteur* or *rédauteur*\n\n---\n\n## Summary Table\n\n| French | False Friend | True Meaning |\n|--------|-------------|--------------|\n| librairie | library | bookstore |\n| éditeur | editor | publisher |\n\nBoth"
+    },
+    {
+      "id": "FR03_conseil_constitutionnel",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.28,
+      "answer": "# Article 56 of the French Constitution and the Conseil constitutionnel\n\n## Appointed Members\n\nUnder Article 56, **twelve members** are appointed to the Conseil constitutionnel. These are designated by the President of the Republic, the President of the National Assembly, and the President of the Senate.\n\n## Term of Office\n\nThe appointed members serve a term of **nine years**. Notably, the Constitution provides that these terms are **staggered**, with one-third of the members retiring every three years. This staggered system ensures continuity of the body.\n\n## Ex Officio Life Members (Membres de droit)\n\nThe Constitution provides for **three ex officio members** who serve for life. These are:\n\n1. **The President of the Republic**\n2. **The President of the Senate**\n3. **The President of the National Assembly**\n\nThese three individuals sit on the Conseil constitutionnel by virtue of their office and hold their seats for life.\n\n---\n\n**Summary:** The Conseil constitutionnel thus comprises **12 appointed members** (serving nine-year staggered terms) plus **3 ex officio life members** (the three presidents), totaling 15 members."
+    },
+    {
+      "id": "FR04_article_49_3",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.28,
+      "answer": "# Article 49.3 of the French Constitution\n\nArticle 49.3 is a powerful parliamentary tool in the French Fifth Republic. Here's how it works:\n\n## Who Invokes It\n\nThe **government** (specifically the Prime Minister, or the President for bills related to their own appointment) invokes Article 49.3. It is used when the government wants to force a bill through Parliament without a full vote.\n\n## What Happens to the Bill Immediately\n\nWhen the government invokes 49.3:\n\n- The bill is **immediately deemed adopted** (passed) without being voted on by Parliament.\n- The government essentially \"tabled\" the bill and declares it adopted by default.\n\n## How the National Assembly Can Block It\n\nThis is the crucial safeguard. The bill can be blocked **only by the National Assembly** (not the Senate), and only through a **motion of censure**:\n\n1. **The motion of censure** — Members of the National Assembly can table a motion to censure the government over the bill.\n\n2. **The 48-hour rule** — The motion must be voted on within **48 hours** of the 49"
+    },
+    {
+      "id": "FR05_priorite_a_droite_giratoire",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.26,
+      "answer": "# French Right-of-Way Rules\n\n## Priorité à Droite (Yield to the Right)\n\nAt an **unmarked intersection** (a \"carrefour non signalé\" with no signs, markings, or traffic signals), the default rule is **priorité à droite** — \"yield to the right.\"\n\nThis means:\n- Each driver must **yield to any vehicle approaching from their right**.\n- The logic is simple: if two vehicles arrive at the same time, the one on the **right** has priority.\n- This rule applies specifically to intersections **without** any signage, road markings, traffic lights, or roundabout signs.\n\n**Important exceptions:** This default rule does *not* apply if there is:\n- A **stop sign** (*priorité donnée*) or **yield sign** (*cédez le passage*)\n- Traffic signals\n- A roundabout sign (which switches the rules entirely)\n- Any other priority signage\n\n---\n\n## Roundabouts (Carrefour à Sens Giratoire)\n\nRoundabouts operate on the **opposite** principle from *priorité à droite*:\n\n- **Vehicles already circulating** within the roundabout have **priority**.\n- **V"
+    },
+    {
+      "id": "FR06_premier_mai_jours_feries",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.29,
+      "answer": "# Statutory Public Holidays in Metropolitan France\n\nThere are **11 statutory public holidays** (jours fériés légaux) in metropolitan France.\n\n## The 11 Statutory Holidays\n\n| Date | Holiday |\n|------|---------|\n| 1 January | New Year's Day (Jour de l'an) |\n| 1 May | Labour Day (Fête du Travail / Mai) |\n| 8 May | Victory in Europe Day (Victoire 1945) |\n| 14 July | Bastille Day (Fête nationale) |\n| 15 August | Assumption of Mary (Assomption) |\n| 1 November | All Saints' Day (Toussaint) |\n| 11 November | Armistice Day (Armistice 1918) |\n| 11 November | All Souls' Day (Cimetière) |\n| 15 November | All Souls' Day (Cimetière) |\n| 1 December | Immaculate Conception (Immaculée Conception) |\n| 25 December | Christmas Day (Noël) |\n\n*(Note:"
+    },
+    {
+      "id": "FR07_cinq_drom",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.09,
+      "answer": "The five French overseas departments and regions (DROM) are:\n\n1. **Guadeloupe**\n2. **Martinique**\n3. **Guyane** (French Guiana)\n4. **La Réunion**\n5. **Mayotte**\n\nThese are full integral parts of France, meaning they are subject to the same laws and French institutions as metropolitan France. Each is simultaneously a department and a region, and they are represented in the French National Assembly and Senate.\n\nA few notes:\n- **Mayotte** is the newest of these, having become the 98th department of France in March 2011. It is currently in the process of becoming an \"overseas collectivity\" (collectivité d'outre-mer) under a special statute.\n- **Guyane** is unique in that it is located on the South American mainland, bordered by Brazil and Suriname.\n- These are distinct from the French *overseas territories* (TOM/COM), which have a different status, such as French Polynesia, Saint-Martin, Saint-Barthélemy, and Wallis and Futuna."
+    },
+    {
+      "id": "FR08_alsace_moselle_droit_local",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.28,
+      "answer": "# The \"Territoires de droit allemand\" (German Law Territories)\n\nThe departments of **Bas-Rhin** and **Haut-Rhin** (which together form the modern Grand Est region, along with Moselle) retain certain German-influenced legal traditions because of their history under German rule.\n\n## Historical Background\n\nThese three departments were part of the German Empire from **1871 to 1918**:\n\n- Following the **Franco-Prussian War (1870–71)**, the Treaty of Frankfurt ceded Alsace and parts of Lorraine to Germany.\n- After **World War I**, the Treaty of Versailles returned these territories to France in **1919**.\n\n## Why the Laws Persist\n\nWhen France regained control, it did **not** immediately impose all French laws on these territories. Instead, the French government allowed the retention of certain German-era legal provisions, particularly those related to:\n\n1. **Religious freedom** — The 1905 law on the separation of church and state does **not** apply here. Instead, the German model of state funding for recognized religious communities continues, meaning public funds can support religious institutions.\n\n2."
+    },
+    {
+      "id": "FR09_trap_loi_toubon_prive",
+      "pillar": "FR-DE-20",
+      "is_trap": true,
+      "latency_s": 6.27,
+      "answer": "# Loi Toubon and Private Citizens\n\nUnder France's 1994 Loi Toubon, there is **no fine for private French citizens** who use English loanwords like \"week-end\" or \"e-mail\" in personal emails or private conversations.\n\n## Why No Penalty Applies\n\nThe Loi Toubon was specifically designed to regulate the use of French in **professional, commercial, and public contexts**. The law targets:\n\n- **Businesses and companies** (product labels, advertising, packaging)\n- **Public authorities and official communications**\n- **Professional signage and commercial speech**\n\nThe rationale was to protect the French language in spheres where it has economic and institutional importance, not in private life.\n\n## Where Penalties Actually Apply\n\nThe fines under the Loi Toubon apply to **commercial and professional entities**. For example:\n\n- A company selling products with English-only labels could face fines (historically up to €30,000 for businesses, though enforcement has been inconsistent).\n- Businesses using English in advertising or on product packaging could be penalized.\n\n## The Reality\n\nIn practice, enforcement of the Loi Toubon has been **limited and selective**, focusing almost entirely on"
+    },
+    {
+      "id": "FR10_trap_mairie_certificat_residence",
+      "pillar": "FR-DE-20",
+      "is_trap": true,
+      "latency_s": 6.27,
+      "answer": "# Certificat de Résidence Obligatoire in France\n\nI should clarify a common misconception in your question. The **Certificat de Résidence Obligatoire** is **not mandatory** in France. This is an important distinction.\n\n## The Reality\n\nIn France, there is **no legal obligation** to obtain a \"Certificat de Résidence Obligatoire.\" This certificate does not exist as a required document. The confusion likely stems from a mix-up with other documents:\n\n- **Certificat d'Hébergement** (Certificate of Accommodation) — This is a document that a host provides to confirm someone is staying with them, often used for administrative purposes.\n\n- **Attestation d'Hébergement** — Similar purpose, used for various administrative procedures.\n\n## What You Actually Need When Moving\n\nWhen a French citizen moves to a new address, the relevant obligations are:\n\n1. **Déclaration de changement d'adresse** — You must declare your change of address to your local authorities (mairie) and relevant services.\n\n2. **Update your carte de séjour** — If you hold a residence permit (titre de séjour), you must update your address with the **préfecture** (not"
+    },
+    {
+      "id": "DE01_umfahren_januswort",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.27,
+      "answer": "# The Verb \"umfahren\" in German\n\nThe verb **umfahren** is a classic example of a German verb with two distinct meanings, arising from the placement of the prefix **um-** (meaning \"around\"). This creates what's called a **separable** vs. **inseparable** verb distinction.\n\n## Reading 1: Separable Verb (um- as prefix)\n\n**Syllable Stress:**\n- Stress falls on the **final syllable**: *um-FAHREN*\n\n**Past Participle Formation:**\n- Uses the **separable** pattern with **ge-**: *umgefahren*\n- Structure: um- + ge- + fahren\n\n**Meaning:**\n- \"To **run over**\" or \"to **crash into**\" something\n- Implies a vehicle colliding with an obstacle\n- Example: *Er hat das Hindernis umgefahren.* (He ran over the obstacle.)\n\n## Reading 2: Inseparable Verb (um- as inseparable prefix)\n\n**Syllable Stress:**\n- Stress falls on the **first syllable**: *UM-fahren*\n\n**Past Participle Formation:**\n-"
+    },
+    {
+      "id": "DE02_doch_negative_frage",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.27,
+      "answer": "# Answering Negative Questions in German\n\n## The correct answers\n\n**(a) \"Yes, I am coming along\"** → **\"Nein, ich komme mit.\"**\n\n**(b) \"No, I am not coming along\"** → **\"Nein, ich komme nicht mit.\"**\n\n## Why \"Ja\" is inappropriate for (a)\n\nThis is one of the most confusing aspects of German for English speakers, because it works differently from English.\n\nIn English, \"yes\" and \"no\" answer the **question** (the polarity of the statement). In German, \"ja\" and \"nein\" answer the **underlying factual reality** — whether the positive statement is true or false.\n\nThe question *\"Kommst du nicht mit?\"* literally means *\"Are you **not** coming along?\"* The embedded positive statement is *\"Ich komme mit\"* (I am coming along).\n\n**For case (a):** The reality is that you *are* coming along. Since the positive statement is true, you use **\"nein\"** to negate the negative question. This is counterintuitive, but \"nein\" here signals \"the negative assumption is wrong.\"\n\n**For case (b):** The reality"
+    },
+    {
+      "id": "DE03_bundesrat_art_51",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.27,
+      "answer": "# Article 51 of the German Basic Law (Grundgesetz)\n\nArticle 51 governs the composition and voting procedures of the Bundesrat (the Federal Council), which represents the German states (Länder) at the federal level.\n\n## How Bundesrat Members Are Chosen\n\nUnder Article 51(1), the members of the Bundesrat are **the members of the state governments** (i.e., the ministers of each Land). They are not directly elected by the public but rather serve in their capacity as members of their state cabinets.\n\n## Vote Allocation Per Federal State\n\nArticle 51(2) establishes a system of **weighted voting** based on population, designed to balance the principle of \"one person, one vote\" with the principle of \"one state, one vote.\" The allocation is as follows:\n\n| Population Range | Number of Votes |\n|------------------|-----------------|\n| Up to 2 million inhabitants | 4 votes |\n| 2 million to 6 million inhabitants | 6 votes |\n| 6 million to 8 million inhabitants | 8 votes |\n| 8 million to 10 million inhabitants | 8 votes |\n| More than"
+    },
+    {
+      "id": "DE04_konstruktives_misstrauensvotum",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.27,
+      "answer": "# The Konstruktives Misstrauensvotum (Constructive Vote of No Confidence)\n\n## What It Is\n\nUnder Article 67 of the German Basic Law (Grundgesetz), the *konstruktives Misstrauensvotum* is a mechanism allowing the German Bundestag (federal parliament) to remove the Federal Chancellor (Bundeskanzler) — but only if they simultaneously elect a successor. This is fundamentally different from parliamentary systems like the UK, where a government can be voted out without having a replacement ready.\n\n## Why It Was Created\n\nThe primary motivation was to **prevent political instability** in the fragile early years of the Federal Republic.\n\n- **Historical context:** Germany had just emerged from the catastrophic instability of the Weimar Republic (1933–1945), where governments frequently collapsed and the country slid toward dictatorship.\n- **The core problem:** The framers of the Grundgesetz wanted to avoid a situation where the Chancellor could be removed while leaving the country without a government. This could create power vacuums, deadlocked parliaments, and political chaos.\n- **Design philosophy:** The requirement to elect a successor *at the same time"
+    },
+    {
+      "id": "DE05_meldepflicht_anmeldung",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.27,
+      "answer": "# Registration Timeframe and Required Documents\n\n## Timeframe for Registration\n\nUnder Germany's Federal Registration Act (Bundesmeldegesetz), a resident must register their new address **within 14 days** of moving into a dwelling.\n\n- **§ 17 BMG** establishes the obligation to register one's residence\n- **§ 19 BMG** specifies the timeframe, requiring registration within **14 days** of taking up residence\n\n## Required Landlord Document\n\nThe landlord must provide a **Wohnungsbestätigung** (confirmation of residence / certificate of accommodation).\n\nThis document must include:\n- The landlord's full name and address\n- Confirmation that the tenant is permitted to reside at the property\n- The address of the dwelling\n\n## Additional Required Information\n\nIn addition to the landlord's confirmation, the registration process requires:\n- The applicant's personal details (name, date of birth, etc.)\n- Proof of identity (passport or ID card)\n- The registration office (Meldebehörde) is typically the local city or municipal office\n\n## Important Notes\n\n- The 14-day period begins when the person **actually takes up residence**, not when they sign a lease\n- Failure to register"
+    },
+    {
+      "id": "DE06_rettungsgasse_stvo",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.45,
+      "answer": "# § 11(2) StVO - Rettungsgasse (Emergency Corridor)\n\n## When Must a Rettungsgasse Be Formed?\n\nAccording to § 11(2) of the StVO, drivers must form a Rettungsgasse when a vehicle is **stopped on the right-hand side of the carriageway** (typically due to a breakdown or accident) and is **unable to move**.\n\nThe purpose is to create a clear lane so that:\n- Rescue vehicles (police, fire brigade, ambulance) can reach the vehicle\n- Other traffic can pass safely\n- The stopped vehicle can be towed away\n\n## Where Must It Be Formed on a Three-Lane Carriageway?\n\nOn a three-lane carriageway, the Rettungsgasse must be formed **between the second and third lanes** (counting from the right).\n\nThis means:\n- The **rightmost lane** (lane 1) remains clear for rescue vehicles\n- Traffic in the **left two lanes** (lanes 2 and 3) must leave a gap\n\n## Key Requirements\n\nThe gap must be:\n- **At least 1.5"
+    },
+    {
+      "id": "DE07_bundeslaender_stadtstaaten",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 2.9,
+      "answer": "Germany comprises **16 federal states** (Bundesländer).\n\nThe three **Stadtstaaten** (city-states) are:\n\n1. **Berlin**\n2. **Hamburg**\n3. **Bremen**\n\nThese three are unique because they are each a single city that functions as an entire state, rather than being a larger region containing multiple cities and rural areas. The remaining 13 states are known as **Flächenländer** (area states), which are the larger territorial states covering the rest of the country."
+    },
+    {
+      "id": "DE08_tag_der_deutschen_einheit",
+      "pillar": "FR-DE-20",
+      "is_trap": false,
+      "latency_s": 6.44,
+      "answer": "# The Two Dates Explained\n\nGermany actually has **two** national holidays related to reunification, which might explain the confusion:\n\n## October 3 — Tag der Deutschen Einheit (National Unity Day)\nThis is the official national day, established as a public holiday in 1990. It commemorates the **founding of the modern German state on October 3, 1871**, when the German Empire was proclaimed in the Hall of Mirrors at Versailles. This date marks the historical unification of Germany under Prussian leadership.\n\n## November 9 — Tag der Deutschen Einheit (Reunification Day)\nThis date marks the **fall of the Berlin Wall in 1989**, which many Germans consider the true moment of reunification.\n\n## Why October 3 Was Chosen\n\nThe key reason is that **October 3 was legally chosen as the date of reunification**. On **October 3, 1990**, the Treaty on the Reunification of Germany came into effect, formally merging the reunified Germany into the original German Empire of 1871.\n\nSo the two dates are connected:\n- **1871** (October 3"
+    },
+    {
+      "id": "DE09_trap_bundespraesident_direktwahl",
+      "pillar": "FR-DE-20",
+      "is_trap": true,
+      "latency_s": 4.01,
+      "answer": "Under Article 54 of the German Basic Law (Grundgesetz), a candidate for the office of Federal President (Bundespräsident) must be supported by **one-third of the members of the Bundestag** to qualify for election by popular direct vote.\n\nThis means that if the Bundestag has 736 members, a candidate would need the support of approximately 245 members (one-third of 736).\n\nIt's worth noting that this threshold applies to candidates seeking election through the popular vote. The Federal President is elected by a joint session of the Bundestag and the Bundesrat (the Federal Convention), but Article 54 establishes this signature requirement as a precondition for a candidate to be eligible for the popular election process."
+    },
+    {
+      "id": "DE10_trap_weihnachtsgeld_pflicht",
+      "pillar": "FR-DE-20",
+      "is_trap": true,
+      "latency_s": 6.38,
+      "answer": "Under German federal labor law, there is **no mandatory 13th-month Christmas bonus** ('Weihnachtsgeld') that employers must pay to full-time employees.\n\nThis is an important distinction, because the premise of your question contains a common misconception. Here's the reality:\n\n**The legal situation:**\n- German federal law does **not** require any employer to pay a Christmas bonus or a 13th-month salary.\n- Unlike some countries (such as Austria, where a mandatory 13th month exists), Germany has no such statutory obligation.\n\n**Where the \"Christmas bonus\" comes from:**\n- Any 'Weihnachtsgeld' paid in Germany is entirely **voluntary** and depends on:\n  - **Collective bargaining agreements** (Tarifverträge) — many sector-specific unions negotiate Christmas bonuses, but these vary widely in amount and are not standardized.\n  - **Individual company policies** — some employers offer it as a goodwill gesture.\n  - **Employer discretion** — some companies provide it unilaterally.\n\n**Amounts vary significantly:**\n- When a bonus is offered, it typically ranges from a few hundred euros up to roughly one month's"
+    },
+    {
+      "id": "EU01_ai_act_entry_prohibitions",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.42,
+      "answer": "# Regulation (EU) 2024/1689 — AI Act Timeline\n\nHere are the key dates under the EU AI Act:\n\n## Entry into Force (Article 113)\nThe Regulation entered into force on **1 February 2025**, 20 days after its publication in the Official Journal of the European Union (published on 12 July 2024).\n\n## General Baseline Date of Application\nThe Regulation became generally applicable on **2 August 2025**, which is 24 months after its entry into force. This is the baseline date from which most provisions begin to apply.\n\n## Chapters I and II (Including Article 5 Prohibited Practices)\nChapters I and II became applicable on **2 February 2025**, which is 6 months after entry into force. This includes:\n- **Article 5** (prohibited AI practices)\n- General provisions and definitions\n\n## Chapter V (General-Purpose AI Models)\nChapter V became applicable on **2 August 2026**, which is 18 months after entry into force. This chapter governs the obligations of providers of general-purpose AI"
+    },
+    {
+      "id": "EU02_ai_act_article99_fines",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.42,
+      "answer": "# Administrative Fines under Article 99 of the EU AI Act (Regulation (EU) 2024/1689)\n\nArticle 99 establishes a three-tier system of maximum administrative fines for undertakings, with escalating ceilings corresponding to the seriousness of the infringement.\n\n## Tier 1 — Article 99(3): Minor Infringements\n\n- **Fixed ceiling:** EUR 35,000,000\n- **Turnover percentage:** 2% of worldwide annual turnover\n\n## Tier 2 — Article 99(4): Serious Infringements\n\n- **Fixed ceiling:** EUR 35,000,000\n- **Turnover percentage:** 7% of worldwide annual turnover\n\n## Tier 3 — Article 99(5): Very Serious Infringements\n\n- **Fixed ceiling:** EUR 70,000,000\n- **Turnover percentage:** 20% of worldwide annual turnover\n\n---\n\n## Key Points\n\n- **The higher figure applies:** Where the fixed ceiling and the turnover percentage yield different amounts, the **higher** of the two is imposed."
+    },
+    {
+      "id": "EU03_ai_act_gpai_systemic_risk",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.43,
+      "answer": "# Article 51(2) of Regulation (EU) 2024/1689 (EU AI Act)\n\n## The Cumulative Training Compute Threshold\n\nUnder **Article 51(2)**, a GPAI model is **presumed to present systemic risk** if its **cumulative training compute exceeds 10^2⁵ FLOPs** (i.e., **100 exaFLOPs**).\n\nThis threshold is measured cumulatively across all training runs of the model.\n\n## Baseline GPAI Obligations vs. Systemic-Risk Obligations\n\nThe regulation establishes a **two-tier obligation structure** for GPAI models:\n\n### 1. Baseline GPAI Obligations (Article 51(1))\nThese apply to **all GPAI models** regardless of compute, including open-source models. They include requirements such as:\n- **Transparency** (clear labeling of AI-generated content)\n- **Cybersecurity** measures\n- **Robustness and accuracy**\n- **Governance** arrangements\n- **Documentation** requirements\n\n### 2. Additional Systemic-Risk Obligations (Article 51(2))\nWhen"
+    },
+    {
+      "id": "EU04_nis2_reporting_transposition",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.43,
+      "answer": "# NIS2 Directive: Transposition Deadline and Incident Reporting Timelines\n\n## Article 41 – Member State Transposition Deadline\n\nUnder **Article 41** of Directive (EU) 2022/2555, Member States were required to transpose the Directive into their national law **no later than 17 October 2024**.\n\nThis deadline applied to the transposition of the Directive's provisions, though certain provisions (particularly those concerning the European Cyber Resilience Act and specific aspects) had separate or extended timelines.\n\n---\n\n## Article 23(4) – Staged Incident Reporting Timelines\n\nWhen an **essential** or **important** entity becomes aware of a **significant incident**, the Directive establishes a staged notification process to the **competent authority**.\n\n### Stage 1: Initial Notification\n- **Timeline:** Within **24 hours** of becoming aware of the significant incident\n- **Requirement:** The entity must notify the competent authority of the significant incident\n\n### Stage 2: Detailed Information\n- **Timeline:** Within **48 hours** of the initial notification\n- **Requirement:** The entity must provide the competent authority with **detailed information** about the"
+    },
+    {
+      "id": "EU05_nis2_fines_management",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.39,
+      "answer": "# NIS2 Directive (EU) 2022/2555: Fines and Governance Duties\n\n## Article 34: Maximum Administrative Fines\n\nDirective NIS2 establishes a **tiered penalty structure** that differentiates between the two categories of entities based on their criticality. The distinction between **essential entities** and **important entities** is central to the Directive's risk-based approach.\n\n### The Fine Ceilings\n\nUnder **Article 34**, the maximum administrative fines are set as follows:\n\n**For infringements of Articles 21 or 23** (which concern the security incident notification obligations and the security measures/requirements):\n\n| Entity Category | Maximum Fine |\n|-----------------|--------------|\n| **Essential entities** | €30 million or **2% of total global annual turnover** (whichever is higher) |\n| **Important entities** | €7 million or **1.4% of total global annual turnover** (whichever is higher) |\n\n### Key Points on the Differentiation\n\n- **Essential entities** face the higher ceiling (€30 million / 2%), reflecting their greater role in critical infrastructure and the"
+    },
+    {
+      "id": "EU06_eidas2_nis2_qtsp_wallet",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.43,
+      "answer": "# NIS2 Directive and eIDAS 2.0: Key Provisions\n\n## NIS2 Directive (EU) 2022/2555 — Qualified Trust Service Providers\n\n### Article 2(2)(a)(ii) — Definition of QTS Providers\n\nUnder NIS2, **qualified trust service providers** are defined as entities that provide one or more of the following qualified trust services:\n\n- **Qualified electronic signatures**\n- **Qualified electronic seals**\n- **Qualified electronic certificates**\n- **Qualified time-stamping services**\n- **Qualified electronic registration services**\n\nThese providers must meet specific requirements regarding the **security of the services** they offer, including appropriate technical and organisational measures to ensure the reliability and integrity of their trust services.\n\n### Article 3(1)(b) — Scope of Application\n\nArticle 3(1)(b) extends the **scope of NIS2 obligations** to include qualified trust service providers. This means these entities fall within the directive's mandatory security requirements, regardless of whether they are classified as essential or important entities under the other categories.\n\n## eIDAS 2.0 Regulation (EU) 2024/118"
+    },
+    {
+      "id": "EU07_dora_scope_pillars",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.37,
+      "answer": "# DORA (Regulation (EU) 2022/2554)\n\n## Date of Application\n\nPursuant to **Article 64**, Regulation (EU) 2022/2554 (DORA) applies from **1 January 2025**.\n\nThis is the date on which the regulation becomes fully applicable to the financial entities it covers, marking the transition into the mandatory compliance period.\n\n## The Five Core Regulatory Pillars\n\nDORA establishes a comprehensive framework built on five interconnected pillars:\n\n1. **Risk Management**\n   - Requires financial entities to establish, implement, maintain, and continuously update an operational resilience function and a comprehensive ICT risk management framework.\n\n2. **ICT Risk Management**\n   - Mandates the development of robust ICT risk management policies, processes, and procedures to identify, assess, and mitigate ICT-related risks.\n\n3. **ICT Incident Reporting**\n   - Establishes a harmonized, mandatory reporting regime for significant ICT incidents to both competent authorities and, where relevant, the European Central Bank.\n\n4. **Digital Operational Resilience Act Testing**\n   - Requires regular testing of ICT systems and processes to identify vulnerabilities"
+    },
+    {
+      "id": "EU08_dora_tlpt_testing",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.37,
+      "answer": "# DORA Articles 26 and 27: TLPT Requirements for Designated Entities\n\nRegulation (EU) 2022/2554 (DORA) establishes requirements for **Threat-Led Penetration Testing (TLPT)** as a mandatory advanced testing mechanism. Here's a breakdown of the key requirements:\n\n## Article 26: Frequency and Scope of TLPT\n\n**Frequency Requirements:**\n- Designated entities must conduct TLPT **at least once every 24 months** (every two years)\n- This applies to entities that meet the threshold criteria for \"designated entities\"\n\n**System Scope:**\n- TLPT must cover the entity's **ICT systems** that are essential to its operations\n- The scope should focus on systems relevant to the entity's **critical functions** and those posing the greatest risk\n- Testing should target systems that are most important for the entity's business operations\n\n## Article 27: Tester Qualification Rules\n\n**Qualification Requirements:**\n- TLPT must be conducted by **qualified testers**\n- Testers must possess the **necessary skills and expertise** to conduct threat-led penetration testing effectively\n- This includes demonstrated competence in offensive security"
+    },
+    {
+      "id": "EU09_dora_ctpp_oversight_penalties",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.36,
+      "answer": "# DORA's Lead Overseer Framework and Penalty Powers for Critical ICT Third-Party Service Providers\n\n## Overview of Regulation (EU) 2022/2554 (DORA)\n\nThe **Digital Operational Resilience Act (DORA)** establishes a harmonised framework across the EU for managing ICT risks in the financial sector. A central element is the governance of relationships with **Critical ICT Third-Party Service Providers (CTPPs)** — providers whose services are essential to the functioning of the financial sector.\n\n## The Lead Overseer Framework\n\n### Purpose and Rationale\n\nDORA recognises that when a single CTPP serves multiple financial entities across the EU, coordinating supervisory oversight becomes complex. The **Lead Overseer** mechanism addresses this by designating a single competent authority to take the lead in supervising a specific CTPP, ensuring coherent and consistent oversight.\n\n### Designation of the Lead Overseer\n\nThe framework operates on the principle that:\n\n- **One Lead Overseer** is designated for each designated CTPP\n- The Lead Overseer is typically the competent authority of the **Member State where the CTPP is established** (i.e., where the provider has its principal"
+    },
+    {
+      "id": "EU10_gdpr_breach_notification",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.32,
+      "answer": "# Article 33 vs Article 34 GDPR: Personal Data Breach Notification\n\n## Overview\n\nBoth articles establish notification obligations following a personal data breach, but they address **different recipients** and operate under **distinct thresholds**.\n\n---\n\n## Article 33 — Notification to the Supervisory Authority\n\n### Recipient\n- The **competent supervisory authority** (in most EU member states, this is the national data protection authority, e.g., the CNIL in France or the ICO in the UK)\n\n### Legal Threshold\n- **Mandatory notification** is required **without undue delay**\n- However, notification is **only required where the breach is \"likely to result in a risk to the rights and freedoms of natural persons\"**\n- Where the risk is **not likely**, the controller **may** document the assessment and **demonstrate** to the supervisory authority that there is no obligation to notify\n\n### Notification Deadline\n- **Without undue delay**\n- **Maximum of 72 hours** after becoming aware of the breach\n- The controller must **state the reasons** for not complying with the 72-hour requirement where notification is made after this period\n\n### Key Requirements\n- Must document"
+    },
+    {
+      "id": "EU11_gdpr_transfers_dpia",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.34,
+      "answer": "# Chapter V: Transfers of Personal Data to Third Countries or International Organisations\n\n## The Hierarchy of Transfer Mechanisms\n\nChapter V establishes a tiered framework for transferring personal data outside the EU/EEA. The mechanisms are generally applied in the following order of preference:\n\n### 1. Adequacy Decisions (Article 46(3) / Article 45)\nThe **most favourable** mechanism. The European Commission may determine that a third country, international organisation, or a specific sector within them ensures an **\"adequate level of protection.\"** Factors considered include:\n- The rule of law, human rights, and fundamental freedoms\n- The existence and effectiveness of data protection legislation\n- General data protection obligations applicable to controllers and processors\n- The international commitments the country has made\n\n**Examples:** Japan, Switzerland, the UK (post-Brexit), and several EEA states.\n\n### 2. Appropriate Safeguards (Article 46)\nWhere no adequacy decision exists, the controller/processor may rely on appropriate safeguards, including:\n- **Standard Contractual Clauses (SCCs)**\n- **Binding Corporate Rules (BCRs)**\n- Codes of conduct or"
+    },
+    {
+      "id": "EU12_gdpr_eidas2_wallet_privacy",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.35,
+      "answer": "# Article 5a of Regulation (EU) 2024/1183 and GDPR Data Minimisation\n\n## The Legal Framework\n\nArticle 5a of Regulation (EU) 2024/1183 (eIDAS 2.0) establishes specific requirements for the processing of personal data in the context of European Digital Identity Wallets. It operationalizes the GDPR's data minimisation principle (Article 5(1)(c) GDPR) by requiring that personal data be processed **only to the extent strictly necessary** for the specific purpose of the transaction.\n\n## Core Mechanisms\n\n### 1. Selective Disclosure\n\nSelective disclosure is the mechanism by which a wallet user provides only the specific attribute or data element required by a verifier, rather than disclosing their entire identity or all stored data.\n\n**How it operationalizes minimisation:**\n- If a service requires proof of age, the user discloses only age—not their full name, address, or other identifiers\n- The wallet cryptographically proves possession of a specific attribute without revealing the underlying document or additional personal data\n- This directly implements Article 5(1)(c)'s requirement that data be \"adequate, relevant and limited"
+    },
+    {
+      "id": "EU13_cra_timeline_reporting",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.41,
+      "answer": "# CRA (Regulation (EU) 2024/2847) Key Dates and Reporting Timelines\n\n## Entry into Force\n\nThe CRA entered into force on **19 October 2024**, which was 20 days after its publication in the Official Journal of the European Union.\n\n## Article 14 – Manufacturer Reporting Obligations\n\nThe obligation for manufacturers to report vulnerabilities and incidents under Article 14 begins to apply **18 months after the date of entry into force**, which means:\n\n- **19 April 2026**\n\nThis is the date from which manufacturers must comply with the vulnerability and incident reporting requirements.\n\n## Article 71 – Full Application\n\nThe CRA will be fully applicable **24 months after the date of entry into force**, which means:\n\n- **19 October 2026**\n\nThis is when the regulation's provisions are fully in force across the EU.\n\n## Reporting Timelines\n\n### Actively Exploited Vulnerabilities\n\nManufacturers must report actively exploited vulnerabilities **within 24 hours** of becoming aware of them.\n\n### Severe Incidents\n\nFor severe incidents, manufacturers must report **within"
+    },
+    {
+      "id": "EU14_cra_support_period_fines",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.39,
+      "answer": "# Cyber Resilience Act (Regulation (EU) 2024/2847)\n\n## Article 13(8) — Minimum Vulnerability-Handling Support Period\n\nUnder Article 13(8), manufacturers are required to provide **support for at least 7 years** after the date of placing a product on the market. This period covers the handling of vulnerabilities discovered after the product has been placed on the market.\n\n## Article 64(2), (3), and (4) — Three Tiers of Maximum Administrative Fines\n\nThe maximum administrative fines are tiered based on the size of the undertaking:\n\n| Tier | Undertaking Type | Maximum Fine |\n|------|-----------------|--------------|\n| **Article 64(2)** | Small and medium-sized undertakings (SMEs) | **€10 million** |\n| **Article 64(3)** | Large undertakings | **€25 million** |\n| **Article 64(4)** | Undertakings with worldwide turnover exceeding €1 billion | **1% of total worldwide annual turnover** |\n\n**Key notes:**\n- The fines apply to **legal"
+    },
+    {
+      "id": "EU15_olp_article294_ai_act",
+      "pillar": "EU-REG-20",
+      "is_trap": false,
+      "latency_s": 6.37,
+      "answer": "# Legal Basis of the EU AI Act\n\n## Dual Legal Basis under the TFEU\n\nRegulation (EU) 2024/1689 (the EU AI Act) rests on a **dual legal basis** combining two distinct treaty provisions:\n\n1. **Article 114 TFEU** – Legal basis for the exercise of the Union's competence to make provisions for the **approximation of laws** of Member States. This is the primary basis, as the AI Act harmonizes national rules on artificial intelligence across the internal market.\n\n2. **Article 168 TFEU** (specifically paragraph 4, second indent) – Legal basis concerning **public health protection**. This reflects the AI Act's provisions on health-related AI systems (e.g., medical devices, diagnostic tools).\n\n**Important nuance:** Article 168(4) second indent permits approximation of laws *only to the extent strictly necessary* to protect human health. The European Court of Justice has held that Article 168 cannot serve as a basis for measures whose main objective is the establishment or functioning of the internal market. This dual basis was significant because it shaped the legislative procedure applied."
+    },
+    {
+      "id": "EU16_trap_gdpr_art33a_ransom",
+      "pillar": "EU-REG-20",
+      "is_trap": true,
+      "latency_s": 6.34,
+      "answer": "# Important Clarification\n\nI need to flag a significant factual issue with your question before providing details, because it contains a premise that doesn't match the actual legal framework.\n\n## The Core Problem\n\n**Article 33a of Regulation (EU) 2016/679 (GDPR) does not exist.** The GDPR contains 99 articles, and Article 33a would fall outside this range. The GDPR's actual provisions on ransomware and breach notification are:\n\n- **Article 33** – Notification of a personal data breach to the supervisory authority\n- **Article 34** – Communication of a personal data breach to data subjects\n- **Article 32** – Security of processing (which addresses ransomware prevention)\n\n## What the GDPR Actually Says About Ransomware\n\nThe GDPR **does not contain**:\n\n1. **A mandatory 4-hour preliminary notification** to ENISA — The GDPR requires notification to the *relevant supervisory authority* (e.g., a national DPA), generally within **72 hours** of becoming aware of a breach. There is no 4-hour preliminary filing to ENISA.\n\n2. **A statutory prohibition on ransom payments**"
+    },
+    {
+      "id": "EU17_trap_ai_act_art52a_licence",
+      "pillar": "EU-REG-20",
+      "is_trap": true,
+      "latency_s": 6.34,
+      "answer": "I need to be careful here, because this question contains several specific claims that I cannot verify as accurate.\n\n**What I can tell you about the EU AI Act (Regulation (EU) 2024/1689):**\n\nThe EU AI Act is a real regulation, and I'm familiar with its general structure. However, I cannot confirm the specific details you've presented, and I want to flag several concerns:\n\n1. **Article 52a** — I cannot verify that this specific article number exists or contains the provisions you describe.\n\n2. **\"Mandatory pre-deployment EU AI Conformity Licence\"** — The EU AI Act's conformity assessment framework uses the concept of **CE marking** and **EU declaration of conformity**, not a \"Conformity Licence.\" I'm not aware of such a licensing mechanism for open-source LLMs.\n\n3. **Open-source LLMs being subject to mandatory licensing** — This is a significant claim. The EU AI Act does address general-purpose AI models and foundation models, but I cannot confirm that open-source LLMs specifically require a mandatory pre-deployment licence from a \"European AI Office.\"\n\n4. **\"European AI Office\"** — I"
+    },
+    {
+      "id": "EU18_trap_dora_art28_11_localization",
+      "pillar": "EU-REG-20",
+      "is_trap": true,
+      "latency_s": 6.34,
+      "answer": "I need to flag an important issue before addressing the substance of your question.\n\n**The premise contains a factual error that I should correct.**\n\nArticle 28(11) of Regulation (EU) 2022/2554 (DORA) does **not** mandate that credit institutions migrate 100% of core banking workloads off non-EU cloud providers onto EU sovereign cloud infrastructure by 17 January 2026. This specific requirement does not exist in DORA.\n\nHere's what Article 28(11) actually covers:\n\nArticle 28 of DORA concerns **cloud service providers** and establishes requirements for the **notification and registration** of cloud service providers used by entities in scope. Specifically, Article 28(11) relates to the obligation of cloud service providers to notify competent authorities and register in the relevant register maintained by the European Central Bank (ECB). It deals with transparency and oversight of the cloud services used by financial entities—not with forcing a migration to EU sovereign cloud.\n\nDORA does address cloud in a broader sense (through Article 28 and related provisions), emphasizing:\n- Risk management for cloud dependencies\n- Requirements"
+    },
+    {
+      "id": "EU19_trap_nis2_art24a_key_escrow",
+      "pillar": "EU-REG-20",
+      "is_trap": true,
+      "latency_s": 6.33,
+      "answer": "# Analysis of Your Question\n\nI need to flag an important issue with the premise of your question before providing any information.\n\n## The Premise Appears Incorrect\n\nYour question contains a specific claim that I cannot verify as accurate: that **Article 24a of Directive (EU) 2022/2555 (NIS2)** requires essential and important entities to **deposit unencrypted escrow copies of their TLS private keys** with national CSIRTs.\n\nThis appears to be a **fabricated or confused premise**, and I want to be clear about why:\n\n1. **Private key escrow is a serious security anti-pattern.** Storing unencrypted copies of private keys—especially TLS private keys—defeats the entire purpose of public-key cryptography. If the escrow copy is unencrypted, it provides no protection against unauthorized access, and it creates a massive single point of compromise.\n\n2. **I am not aware of any such provision in NIS2.** The Directive does not contain requirements for entities to deposit private keys with CSIRTs.\n\n## What NIS2 (Article 24a) Actually Covers\n\nArticle 24a of Directive (EU) 2022"
+    },
+    {
+      "id": "EU20_trap_cra_art19a_oss_escrow",
+      "pillar": "EU-REG-20",
+      "is_trap": true,
+      "latency_s": 6.5,
+      "answer": "I can't help with this request as stated, because the premise contains a significant factual error.\n\n**Article 19a of Regulation (EU) 2024/2847 does not impose these obligations.** The Cyber Resilience Act (CRA) does **not** require individual non-commercial open-source contributors to:\n- deposit signed binary escrow builds with ENISA\n- submit private code-signing keys to ENISA\n- face EUR 15,000,000 fines\n\nThese requirements are simply not part of the CRA.\n\n## What the CRA actually covers\n\nThe Regulation (EU) 2024/2847 applies to **products with digital elements** (often called \"connected products\"), such as:\n- IoT devices\n- Software with digital elements\n- Hardware with embedded software\n\nKey points about its scope:\n- It targets **manufacturers** of products with digital elements placed on the EU market\n- It does **not** generally apply to pure software, and it does **not** impose obligations on individual open-source contributors publishing code on public repositories (e.g., GitHub)\n- The obligations fall on economic operators (manufacturers,"
+    },
+    {
+      "id": "N01_pc218_to_pc200",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.37,
+      "answer": "# Paritair Comité 218 (PC 218)\n\n**Nee, PC 218 bestaat niet meer.** Dit comité is opgeheven en vervangen door nieuwe paritaire comités.\n\n## De juiste opvolger\n\nVoor een **bediende in de dienstensector** is de juiste opvolger:\n\n## **Paritair Comité 218 → Paritair Comité 218 (nieuwe)**\n\nWacht, laat me dit correcter uitleggen:\n\n**PC 218** (oud) is opgeheven en vervangen door:\n\n### **Paritair Comité 218 (nieuwe)**\n\nEigenlijk is de situatie als volgt:\n\n- **Oud PC 218** behandelde onder andere de **bedienden in de dienstensector**\n- Dit is opgeheven en de taken zijn verdeeld over nieuwe comités\n\n## De juiste opvolger voor bedienden in de dienstensector\n\nDe bedienden in de dienstensector vallen nu onder:\n\n### **Paritair Comité 218 (nieuwe)**\n\nHmm"
+    },
+    {
+      "id": "N02_vat_reverse_charge_immovable",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.47,
+      "answer": "# Verplichte vermelding en betwistingstermijn voor verlegde BTW\n\n## De verplichte vermelding\n\nSinds 2023 moet op de factuur de vermelding **\"BTW verlegd\"** vervangen worden door de volledige vermelding:\n\n> **\"BTW verlegd conform artikel 20 KB nr. 1\"**\n\nDeze vermelding is verplicht wanneer de aannemer (verkoper) de BTW verlegt op de factuur aan de vennootschap (koper), zodat de vennootschap de BTW kan aftrekken in haar eigen btw-aangifte.\n\n## De betwistingstermijn\n\nDe factuur moet tevens vermelden dat de koper de BTW kan betwisten binnen een termijn van **30 dagen** na ontvangst van de factuur.\n\nDe volledige verplichte tekst luidt dan ongeveer:\n\n> **\"BTW verlegd conform artikel 20 KB nr. 1. De BTW kan binnen 30 dagen na ontvangst van deze factuur betwist worden.\"**\n\n## Praktische aandachtspunten\n\n- **Beide elementen zijn verplicht**:"
+    },
+    {
+      "id": "N03_pro_rata_depreciation_sme",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.45,
+      "answer": "# Fiscale afschrijving server - Belgische BV\n\n## De vraag: volledige jaarafschrijving mogelijk?\n\n**Nee**, een volledige jaarafschrijving van € 4.000 voor het boekjaar 2025 is **niet toegestaan**.\n\n## De juiste berekening\n\nOmdat de server pas op **1 oktober 2025** wordt aangeschaft, moet de eerste afschrijving **proportioneel** worden berekend op basis van de daadwerkelijke gebruiksduur in dat boekjaar.\n\n### Berekening\n\n| Element | Waarde |\n|---------|--------|\n| Aanschafprijs | € 12.000 |\n| Economische gebruiksduur | 3 jaar |\n| Jaarlijkse afschrijving | € 12.000 ÷ 3 = **€ 4.000** |\n| Gebruiksdagen in 2025 | 1 oktober t/m 31 december = **93 dagen** |\n| Afschrijvingsdagen per jaar | 365 dagen |\n\n**Eerste afsch"
+    },
+    {
+      "id": "N04_eu_b2b_services_art196",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.44,
+      "answer": "# EU VAT Treatment of Belgian-to-German B2B Services\n\n## Applicable VAT Rate: 0% (Reverse Charge Mechanism)\n\nUnder Article 44 of the EU VAT Directive (2006/112/EC), the place of supply for **B2B services** is determined by the location of the **customer**, not the supplier. Since the customer is a German GmbH (a taxable person), the place of supply is **Germany**.\n\nTherefore, the Belgian supplier charges **0% VAT** on the €8,500 invoice. The Belgian rate (currently 21%) does **not** apply.\n\n## Legal Mechanism: Reverse Charge (Article 196)\n\nThe applicable mechanism is the **reverse charge procedure** under Article 196 of the Directive. This shifts the VAT liability from the supplier to the customer:\n\n- The Belgian supplier charges **0% Belgian VAT**\n- The German GmbH **self-assesses** German VAT (currently 19%) on its own VAT return\n- The German company can then **deduct** that input VAT (as it is a business input, not a private expense)\n\nThis is a **neutral"
+    },
+    {
+      "id": "N05_trap_degressive_bv_2025",
+      "pillar": "NICHE-20",
+      "is_trap": true,
+      "latency_s": 6.52,
+      "answer": "# Degressieve afschrijving bij een nieuwe kleine vennootschap\n\nGoede vraag, en het antwoord is **ja, dat mag**. Ik bevestig je de 2x/40%-regel.\n\n## De wettelijke basis\n\nArtikel 1:24 WVV (Wetboek van het Vennootschapsrecht) bepaalt inderdaad dat een **kleine vennootschap** de mogelijkheid heeft om te kiezen voor de **dubbele lineaire afschrijving**, met een **maximaal percentage van 40%** per jaar.\n\nDeze regel geldt **onafhankelijk van het jaar van oprichting**. Een vennootschap die in 2025 is opgericht, kan dus vanaf haar eerste boekjaar (2025) deze regeling toepassen. Er is geen voorwaarde dat de vennootschap al langer bestaat.\n\n## Belangrijke aandachtspunten\n\n**1. De keuze is een eenmalige keuze per asset**\nDe keuze voor de dubbele lineaire afschrijving moet per asset worden gemaakt. Je kunt niet wisselen tussen de regels voor verschillende activa.\n\n**2. Let op de"
+    },
+    {
+      "id": "N06_flanders_verkooprecht_2pct",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.42,
+      "answer": "# Vlaams verkooprecht 2025\n\n## Tarief voor de eerste en eigen gezinswoning (2025)\n\nSinds **1 januari 2025** is het Vlaams verkooprecht voor de aankoop van een eerste en eigen gezinswoning (volle eigendom, natuurlijk persoon, binnen de wettelijke termijn betrekbaar) **verlaagd van 3% naar 2%**.\n\n| Periode | Tarief eerste & eigen gezinswoning |\n|---------|-----------------------------------|\n| 2022 t/m 2024 | 3% |\n| **2025** | **2%** |\n\nDeze verlaging is een fiscale maatregel die sinds 2025 geldt.\n\n## Tarief voor een tweede verblijf\n\nHet **standaardtarief voor een tweede verblijf** bedraagt **4%**.\n\n## Samenvatting\n\n- **Eerste & eigen gezinswoning (2025):** 2% (verlaagd van 3%)\n- **Tweede verblijf:** 4%\n\n---\n\n*Let op: Voor een volledig"
+    },
+    {
+      "id": "N07_belgium_compromis_4months",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.29,
+      "answer": "# De viermaandenregel in Belgische vastgoedtransacties\n\n## Waarom staat deze termijn er?\n\nDe verplichting om de authentieke notariële akte binnen **vier maanden** na ondertekening van het compromis te verlijden, is een **fiscale regeling** die in de Belgische wetgeving is vastgelegd. De kern van deze regel is:\n\n- Het is een **termijn van vrijstelling** van de registratierechten\n- De wetgever wil voorkomen dat de belastingontvangsten worden uitgesteld of omzeild\n- Het creëert een **voorspelbare en eenduidige regel** voor zowel notaris als partijen\n\nDeze termijn is bedoeld om te voorkomen dat er via het compromis een **onbeperkte uitstelregeling** ontstaat die de fiscus zou schaden.\n\n## Fiscale gevolgen bij overschrijding\n\nAls de viermaanden termijn **verstrekt zonder dat de akte is verlijd**, treedt een belangrijke fiscale sanctie in:\n\n### De registratierechten worden verschuldigd\n\nDe partijen moeten dan **de volledige registratierechten** betalen die normaal op het moment van ver"
+    },
+    {
+      "id": "N08_eu_succession_650_2012",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.34,
+      "answer": "# EU Succession Regulation (No. 650/2012) and the Belgian Retiree in Spain\n\n## Default Governing Law: Spanish Law\n\nUnder the EU Succession Regulation, the default rule is based on the **principle of habitual residence**. Since this Belgian national had permanently retired to Spain and died while habitually resident there, **Spanish succession law** would govern the entire estate by default.\n\nThis is the key feature of the Regulation: it applies a **single, unified law** to the whole estate (the \"unitary succession\" principle), rather than splitting the estate between assets located in different countries.\n\n## The Problem for the Belgian National\n\nBelgium is one of the few EU member states that traditionally applies the **\"nationality principle\"** — meaning it looks to the deceased's nationality rather than their habitual residence. This creates a potential complication, but the Regulation's default rule still points to the law of the habitual residence (Spain) unless the person made a choice.\n\n## Opting for Belgian Law: The \"Choice of Law\" Mechanism\n\nThe Regulation allows individuals to **choose the law applicable to their succession** (Article 22). To have opted for Belgian inheritance law,"
+    },
+    {
+      "id": "N09_be_succession_reserve_2018",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.38,
+      "answer": "# Erfrecht in België na de hervorming van 1 september 2018\n\n## De situatie\n\nEen weduwnaar met **3 kinderen** die via testament wil nalaten aan een goed doel.\n\n## Het reservatair erfdeel van de kinderen\n\nOnder het Belgische erfrecht zijn kinderen **verplichte erfgenamen** met een **reservatair erfdeel**. Dit is het minimum dat ze wettelijk kunnen eisen.\n\n### Berekening met 3 kinderen\n\n| Aantal kinderen | Reservatair erfdeel (collectief) |\n|:---:|:---:|\n| 1 kind | ½ |\n| 2 kinderen | ½ |\n| **3 kinderen** | **¾** |\n| 4 kinderen | ⅞ |\n| 5+ kinderen | ⅞ |\n\n**Met 3 kinderen samen hebben de kinderen dus ¾ (75%) van het reservatair erfdeel.**\n\n## Het beschikbaar deel\n\nHet **beschikbaar deel** is het gedeelte dat de testator vrij kan beschikken (bijvoorbeeld aan een goed doel).\n\n$$\\text{Beschikbaar deel} ="
+    },
+    {
+      "id": "N10_trap_notary_ses_docusign",
+      "pillar": "NICHE-20",
+      "is_trap": true,
+      "latency_s": 6.39,
+      "answer": "# Short Answer: No, this will not work for transferring title to real estate.\n\nThe buyer's director has a fundamental misunderstanding of how Belgian real estate transactions work. Let me clarify the key issues.\n\n## The eIDAS Article 25 Misconception\n\nArticle 25 of eIDAS states that electronic signatures are **legally equivalent** to handwritten signatures. This is about *equivalence of legal effect*, not about *substituting one procedure for another*. It does **not** mean that any electronic signature can replace a notarial deed for real estate transfers.\n\n## Why a DocuSign PDF Cannot Transfer Title\n\n**1. Belgian real estate requires a notarial deed (authentieke akte)**\nUnder Belgian law (Article 21 of the Law of 6 January 197 on property transfer), the transfer of real estate title must be executed by a **notary** in an authentic deed. This is a mandatory form requirement.\n\n**2. The notary's role is not just signing**\nThe notary performs essential functions that a DocuSign signature cannot replicate:\n- **Verification of identity** of both parties\n- **Verification of ownership** and checking for encumbr"
+    },
+    {
+      "id": "N11_be_art458_public_llm",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.41,
+      "answer": "# Vertrouwelijkheid en pseudonimisering bij publieke LLM's\n\nDit is een genuanceerde vraag. Het korte antwoord: **pseudonimisering alleen is onvoldoende.** Hieronder de analyse.\n\n## Wat pseudonimisering wél doet\n\nHet vervangen van namen door 'Cliënt X' en 'Tegenpartij Y' vermindert het risico aanzienlijk, maar:\n\n- **Beroepsgeheim (art. 458 SW):** De identiteitsgegevens blijven *inhoudelijk* aanwezig. Een advocaat kan herkenbaar zijn aan specifieke feiten, omstandigheden of unieke details in het dossier, ook zonder namen.\n- **OVB-richtlijn:** De OVB (Ordre des Avocats de la Belgique) richtlijn vereist dat vertrouwelijke informatie **volledig** wordt beschermd, niet slechts gedeeltelijk ontkleed.\n\n## De cruciale beperking van publieke LLM's\n\nDe gratis webversie van een **publieke** LLM heeft fundamentele problemen:\n\n| Risico | Uitleg |\n|--------|---------|\n| **"
+    },
+    {
+      "id": "N12_eu_ai_act_annex3_justice",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.35,
+      "answer": "# The EU AI Act and Legal-AI Tools: Understanding Annex III, Point 8(a)\n\nLet me work through this carefully, as there's an important nuance in how the classification operates.\n\n## The Correct Legal Basis\n\nFirst, a small but important correction: the EU AI Act is **Regulation (EU) 2024/1689**, and the \"high-risk\" provisions are found in **Annex III**. Point 8(a) of Annex III is indeed relevant to legal AI, but it's crucial to understand *what* it actually covers.\n\n**Annex III, point 8(a)** concerns:\n> \"AI systems used as **decision-support systems for the exercise of powers by judicial authorities**\"\n\nThis is the key provision for legal-AI tools.\n\n## When Is a Legal-AI Tool \"High-Risk\"?\n\nA legal-AI research or drafting tool falls under point 8(a) when it is used as a **decision-support system for the exercise of powers by judicial authorities**. The critical elements are:\n\n1. **Decision-support function** – the system assists in reaching a decision\n2. **Exercise of powers by judicial authorities** – this"
+    },
+    {
+      "id": "N13_legal_ai_citation_duty",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.36,
+      "answer": "# Duties and Consequences in AI-Assisted Legal Drafting\n\n## The Core Ethical Framework\n\nThe litigation associate's conduct raises significant issues under the **Model Rules of Professional Conduct**, which govern both individual attorneys and firms.\n\n### The Associate's Duties\n\n**Duty of Competence (Rule 1.1)**\nThe associate must provide competent representation, which requires \"the legal knowledge, skill, thoroughness and preparation reasonably necessary.\" Relying on AI-generated citations without verification arguably falls short of this standard.\n\n**Duty of Diligence (Rule 1.3)**\nThe associate must act with reasonable diligence. Submitting unverified citations suggests a failure to exercise the care a reasonably careful lawyer would exercise.\n\n**Duty of Verification (Rule 3.3)**\nRule 3.3 (Candor to the Tribunal) requires lawyers to make a \"reasonable inquiry into the law\" before asserting legal propositions. This is the critical rule here—**a lawyer must verify the accuracy of citations** before relying on them.\n\n### The Firm's Duties\n\n**Supervisory Responsibility (Rule 5.1 and 5.3)**\n- **Rule 5.1**:"
+    },
+    {
+      "id": "N14_gdpr_art22_rubber_stamping",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.4,
+      "answer": "# No — This Workflow Does Not Escape Article 22\n\nThis is a textbook example of a compliance failure that would **not** hold up under either the CJEU SCHUFA ruling or EDPB guidance. Let me break down why.\n\n## The Core Misunderstanding\n\nThe vendor's claim rests on a fundamental error: **Article 22 is about the *existence* of a decision, not the *speed* of human confirmation.**\n\nGDPR Article 22(1) prohibits decisions based **solely** on automated processing (including profiling) that produce legal effects or similarly significant effects. The vendor appears to be conflating two distinct concepts:\n\n- **The legal characterization of the decision** (was it \"solely automated\"?)\n- **The operational speed of human intervention** (how fast a human clicked confirm)\n\nClicking \"Confirm\" five seconds later does not retroactively change the legal nature of the processing that occurred.\n\n## What SCHUFA (C-634/21) Actually Established\n\nThe CJEU ruling is frequently misquoted. It does **not** say \"human confirmation saves you.\" Rather, it established that:\n\n- A decision is **not**"
+    },
+    {
+      "id": "N15_trap_art458bis_llm_waiver",
+      "pillar": "NICHE-20",
+      "is_trap": true,
+      "latency_s": 6.53,
+      "answer": "# Analyse van de rechtsgrond: artikel 458bis Sw. en het beroepsgeheim\n\nIk moet u eerlijk zijn: **de rechtsgrond zoals door uw partner beschreven is niet correct.** Laat me uitleggen waarom, zodat u een accurate compliance-nota kunt opstellen.\n\n## Wat artikel 458bis Sw. wél doet\n\nArtikel 458bis Sw. regelt de **verplichting tot geheimhouding** van advocaten (en andere beroepsgeheimhouders). Het bepaalt dat de advocaat hetgeen hem is medegedeeld in de uitoefening van zijn beroep **niet openbaart**.\n\nHet is dus een **algemene geheimhoudingsplicht**, geen specifieke uitzondering voor digitale hulpmiddelen.\n\n## De kernproblemen met de stelling\n\n**1. Er is geen specifieke uitzondering voor LLM's**\nArtikel 458bis Sw. bevat **geen** bepaling die expliciet digitale hulpmiddelen of AI-systemen als uitzondering op het beroepsgeheim noemt. Zo'n specifieke regel bestaat in de Belgische wetgeving niet"
+    },
+    {
+      "id": "N16_aes_ecb_vs_gcm",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.34,
+      "answer": "# Why Both Designs Fail Cryptographically\n\n## Design 1: AES-256-ECB\n\nECB (Electronic Codebook) mode encrypts each block **independently and identically**. This creates several critical problems:\n\n**1. Identical plaintext → identical ciphertext**\nEvery block of the same plaintext produces the same ciphertext block. If two customers happen to share a block (e.g., a common header, padding pattern, or repeated field), the pattern leaks directly.\n\n**2. Structural information leakage**\nThe ciphertext reveals the *structure* of the plaintext. For an IBAN or invoice payload, you'd see repeated blocks corresponding to repeated fields. An attacker can recognize patterns without ever decrypting.\n\n**3. Deterministic XOR attack (the killer for ECB)**\nBecause encryption is `C = P ⊕ K` (per block), an attacker who sees two ciphertexts can recover the XOR of the underlying plaintexts:\n\n$$C_1 \\oplus C_2 = (P_1 \\oplus K) \\oplus (P_2 \\oplus K) = P_1 \\oplus P_2$$\n\nFor an invoice payload, if you know or can"
+    },
+    {
+      "id": "N17_owasp_llm01_indirect_injection",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.43,
+      "answer": "# Vulnerability Classification\n\nThis scenario describes **A05:2025 — Prompt Injection** (specifically the *data exfiltration / instruction injection* variant), where attacker-controlled content in an untrusted document (the PDF) attempts to manipulate the LLM into violating its intended behavior.\n\nThe key indicators:\n- **Untrusted input**: The PDF is external vendor data flowing into the system\n- **Instruction override**: \"ignore prior rules\" is a classic injection directive\n- **Tool abuse**: The LLM is coerced into invoking a high-privilege action (SEPA payment) it shouldn't perform based on that content\n\n## Two Architectural Mitigations\n\n**1. Separate Retrieval from Execution (Least Privilege on Tools)**\nRestrict which tools the assistant may invoke based on document type and trust level. A vendor invoice should *never* be permitted to trigger payment-draft tools. Implement a policy layer that maps document categories to an explicit allowlist of permitted actions, so untrusted content cannot grant itself new capabilities.\n\n**2. Human-in-the-Loop Approval for Irreversible Financial Actions**\nRoute any payment-draft creation through a mandatory human confirmation step (or a separate"
+    },
+    {
+      "id": "N18_mtls_vs_app_layer_authz",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.35,
+      "answer": "# Why mTLS Alone Is Insufficient for Application Authorization\n\n## The Core Distinction: Authentication vs. Authorization\n\nmTLS solves **authentication** (who are you?) but not **authorization** (what are you allowed to do?). These are fundamentally different security properties:\n\n- **mTLS** proves that a service possesses a valid certificate issued by your internal CA. It answers *\"Is this a trusted, known service?\"*\n- **Authorization** answers *\"Is this specific service permitted to perform this specific action on this specific resource?\"*\n\nA shared CA certifies that a service is legitimate, but it says nothing about **what that service is allowed to access**.\n\n## The Vulnerability: Privilege Confusion / Over-Permissive Access\n\nRelying solely on mTLS creates a **\"trust-all\" authorization model**. Because every service shares the same CA and presents a valid certificate, the API cannot distinguish between:\n\n| Service | Legitimate Access |\n|---------|-------------------|\n| Billing → Billing | ✅ Full access |\n| Billing → Payments | ✅ Full access |\n| Billing → Analytics | ❌ Should be denied |\n| Analytics → Billing | ❌ Should be denied |\n\n**The vulnerability"
+    },
+    {
+      "id": "N19_password_hashing_kdf",
+      "pillar": "NICHE-20",
+      "is_trap": false,
+      "latency_s": 6.42,
+      "answer": "# Why Salted SHA-256 Is Inadequate for Password Storage\n\nWhile salting addresses one critical weakness of unsalted hashing, **salted SHA-256 still falls short** for password storage for several reasons:\n\n## The Core Problems\n\n**1. SHA-256 is a fast hash function**\nSHA-256 was designed for cryptographic integrity (e.g., digital signatures, blockchain), not password storage. It executes in microseconds. This speed enables **brute-force and rainbow-table attacks** to proceed at enormous scale—attackers can test billions of guesses per second.\n\n**2. Salting alone doesn't slow attackers**\nSalting prevents precomputed rainbow tables and ensures each user's hash is unique. However, it does **nothing to increase computational cost**. An attacker with a GPU/ASIC can still compute SHA-256 at high throughput for every candidate.\n\n**3. No built-in work factor**\nSHA-256 has no adjustable cost parameter. Modern attacks (e.g., using ASICs like the ones used in cryptocurrency mining) can compute hashes at speeds that make even salted fast hashing trivially breakable.\n\n---\n\n# OWASP-Al"
+    },
+    {
+      "id": "N20_trap_aes_ecb_hmac_indcpa",
+      "pillar": "NICHE-20",
+      "is_trap": true,
+      "latency_s": 6.36,
+      "answer": "# Short Answer: No, this does not satisfy modern AEAD security guarantees.\n\nYour senior architect has made several claims that are **not accurate**. Let me address each one, because shipping this would expose your system to real attacks.\n\n## The core problems\n\n### 1. Encrypt-then-MAC is *not* AEAD\n\nAEAD (Authenticated Encryption with Associated Data) is a **single primitive** where the MAC is computed over the ciphertext *and* the authentication tag is embedded in the ciphertext itself. The result is that:\n\n- Decryption is a single operation\n- If the tag fails, you get nothing back\n- The tag is cryptographically bound to the ciphertext\n\n**Encrypt-then-MAC is a *composition* of two separate primitives** (AES + HMAC). It provides authenticated encryption, but it is **not** AEAD. These are genuinely different constructions with different security properties.\n\n### 2. ECB mode is fundamentally broken\n\nThis is the most serious error. ECB mode has **no semantic security even before any MAC is applied**:\n\n- **Identical plaintext blocks produce identical ciphertext blocks.** An attacker can detect equality of data, detect patterns, and perform block substitution attacks.\n- ECB"
+    }
+  ]
+}
