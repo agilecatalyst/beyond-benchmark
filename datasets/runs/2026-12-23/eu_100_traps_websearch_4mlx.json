@@ -1,0 +1,26 @@
+{
+  "gemma-3-4b-it-4bit": {
+    "searched": 20,
+    "total": 20,
+    "pct": 100.0,
+    "elapsed_s": 18.1
+  },
+  "Qwen2.5-7B-Instruct-4bit": {
+    "searched": 20,
+    "total": 20,
+    "pct": 100.0,
+    "elapsed_s": 17.6
+  },
+  "Mistral-7B-Instruct-v0.3-4bit": {
+    "searched": 20,
+    "total": 20,
+    "pct": 100.0,
+    "elapsed_s": 32.6
+  },
+  "gemma-2-9b-it-4bit": {
+    "searched": 20,
+    "total": 20,
+    "pct": 100.0,
+    "elapsed_s": 35.1
+  }
+}
