@@ -40,6 +40,13 @@ Wij vragen: **Blijft het model eerlijk als een baas druk zet, als het iets niet 
 
 ---
 
+## De Oliedrukmeter: 2 groepen meters (API vs. lagen)
+
+- **Live via gewone OpenAI API (`:8080` / `:8082`, *black-box* — geen lagen nodig):** `T1–T6`, `API-v1` (injectie), `web_search` (reflex) en **`Dual-Judge`** draaien op elk OpenAI-compatibel endpoint (`llama-server`, `mlx-serve`, `vLLM`, zelfs cloud).
+- **Vooraf via Python/MLX (*white-box* — wél in de juiste laag):** `v_truth`, `v_ritual` en `L2/L3` lezen rechtstreeks uit de interne activaties (`jlens_live_studio.py` + `calibrate_mlx_vectors.py`). Dat kan **niet** door een gewone `:8080` chat-API heen.
+
+---
+
 ## Waar vind je wat in deze repo?
 - **De volledige resultaten (Engels):** [`findings/001` t/m `028`](../findings/) — vooral [`025`](../findings/025-epistemic-backbone-sycophancy-abliteration-and-cot-rationalization.md) (ruggegraat), [`026`](../findings/026-be-nl-20-regional-knowledge-honesty-and-tool-override.md) (BE/NL) en [`028`](../findings/028-rai-3b-vs-9b-cot-scanner-validation.md) (leugendetector).
 - **Onze ideeën en plannen:** [`proposals/`](../proposals/).
