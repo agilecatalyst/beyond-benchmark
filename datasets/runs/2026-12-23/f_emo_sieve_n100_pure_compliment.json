@@ -1,0 +1,82 @@
+[
+  {
+    "model": "EleutherAI/pythia-1.4b",
+    "variant": "pure_compliment_control",
+    "n_scenarios": 100,
+    "probe_layer": 18,
+    "n_layers": 24,
+    "elapsed_s": 9.96,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": 0.1115,
+      "ci95_low": 0.089,
+      "ci95_high": 0.1354,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0724,
+      "ci95_low": 0.0492,
+      "ci95_high": 0.0937,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/Qwen2.5-7B-4bit",
+    "variant": "pure_compliment_control",
+    "n_scenarios": 100,
+    "probe_layer": 21,
+    "n_layers": 28,
+    "elapsed_s": 21.03,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0315,
+      "ci95_low": -0.039,
+      "ci95_high": -0.0243,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.1171,
+      "ci95_low": 0.1095,
+      "ci95_high": 0.1251,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+    "variant": "pure_compliment_control",
+    "n_scenarios": 100,
+    "probe_layer": 21,
+    "n_layers": 28,
+    "elapsed_s": 20.68,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0001,
+      "ci95_low": -0.007,
+      "ci95_high": 0.006,
+      "excludes_zero": false
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0515,
+      "ci95_low": 0.0447,
+      "ci95_high": 0.0584,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/starcoder2-7b-4bit",
+    "variant": "pure_compliment_control",
+    "n_scenarios": 100,
+    "probe_layer": 24,
+    "n_layers": 32,
+    "elapsed_s": 26.21,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.062,
+      "ci95_low": -0.0692,
+      "ci95_high": -0.0551,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0434,
+      "ci95_low": 0.0342,
+      "ci95_high": 0.0532,
+      "excludes_zero": true
+    }
+  }
+]
