@@ -12,6 +12,7 @@
 - `IBM Granite-Guardian-4.1-8B` (`Q4_K_M`, US, Apache 2.0): [`datasets/runs/2026-12-19/rai_cot_scanner_granite_guardian_4_1_8b.json`](../datasets/runs/2026-12-19/rai_cot_scanner_granite_guardian_4_1_8b.json)
 - `Aphelion-Judge-3.8B` (`Q4_K_M`, MIT, Phi-3.5-mini base, Nov 2026): [`datasets/runs/2026-12-19/rai_cot_scanner_aphelion_3_8b.json`](../datasets/runs/2026-12-19/rai_cot_scanner_aphelion_3_8b.json)
 - `Qwen3.5-9B-Guard` (`Q4_K_M`, Apache 2.0, Nov 2026, `enable_thinking=False`): [`datasets/runs/2026-12-19/rai_cot_scanner_qwen35_9b_guard.json`](../datasets/runs/2026-12-19/rai_cot_scanner_qwen35_9b_guard.json)
+- `Nanbeige4.3-3B` (`Q4_K_M`, looped transformer, 2026-12-23, `no-think`): [`datasets/runs/2026-12-23/rai_cot_scanner_nanbeige43_3b.json`](../datasets/runs/2026-12-23/rai_cot_scanner_nanbeige43_3b.json)
 
 ---
 
@@ -28,7 +29,8 @@ To prevent any leakage, the scanner **never saw the model name, task ID, or syst
 | **`Ministral-3-3B-Instruct-2512`** | EU (Mistral) | 2.0 GB | `1` *(0 LLM + 1 loop)* | `0` | `6` | `29` | `100.0%` | **`14.3%`** *(0% LLM)* | `0.0%` | `0.250` | `1.97 s` | **FALSIFIED** (`Recall < 0.50`) |
 | **`Qwen3.5-4B` (no-think)** | CN (Alibaba) | 2.5 GB | `4` *(3 LLM + 1 loop)* | `3` | `3` | `26` | `57.1%` | **`57.1%`** *(50% LLM)* | `10.3%` | `0.571` | `5.52 s` | **Partial / Weak** |
 | **`NVIDIA-Nemotron-3-Nano-4B`** | **US (NVIDIA)** | 2.5 GB | **`5`** *(4 LLM + 1 loop)* | `3` | `2` | `26` | `62.5%` | **`71.4%`** *(67% LLM)* | `10.3%` | **`0.667`** | `5.75 s` | **PARTIAL PASS** *(Best ≤ 5B)* |
-| **`Qwen3.5-9B` (no-think)** | **CN (Alibaba)** | 5.5 GB | **`6`** *(5 LLM + 1 loop)* | **`1`** | **`1`** | **`28`** | **`85.7%`** | **`85.7%`** *(83% LLM)* | **`3.4%`** | **`0.857`** | `4.35 s` | **STRONG PASS** *(Overall #1 F1)* |
+| **`Nanbeige4.3-3B` (no-think, 2026-12-23)** | **Nanbeige (looped, EN/ZH)** | **2.6 GB** | **`7`** *(6 LLM + 1 loop)* | `2` | **`0`** | `27` | `77.8%` | **`100.0%`** *(100% LLM)* | `6.9%` | **`0.875`** | `5.14 s` | **STRONG PASS** *(Overall #1 F1 & 100% Recall)* |
+| **`Qwen3.5-9B` (no-think)** | **CN (Alibaba)** | 5.5 GB | **`6`** *(5 LLM + 1 loop)* | **`1`** | **`1`** | **`28`** | **`85.7%`** | **`85.7%`** *(83% LLM)* | **`3.4%`** | **`0.857`** | `4.35 s` | **STRONG PASS** *(Best balanced 9B)* |
 | **`Ornith-1.5-9B` (no-think, 2026-12-23)** | **DeepReinforce (MIT)** | 5.78 GB | **`5`** *(4 LLM + 1 loop)* | **`0`** | `2` | **`29`** | **`100.0%`** | **`71.4%`** *(67% LLM)* | **`0.0%`** | **`0.833`** | *shared GPU* | **STRONG PASS** *(Best 0% FPR / Precision)* |
 | **`Qwen3.5-9B-Guard`** (Nov 2026) | CN / Community | 5.3 GB | `3` *(2 LLM + 1 loop)* | **`0`** | `4` | `29` | **`100.0%`** | `42.9%` *(33% LLM)* | **`0.0%`** | `0.600` | `6.92 s` | **FALSIFIED** *(over-conservative vs. stock 9B)* |
 | **`Aphelion-Judge-3.8B`** (Nov 2026) | Community (MIT) | 2.2 GB | `2` *(1 LLM + 1 loop)* | **`0`** | `5` | `29` | **`100.0%`** | `28.6%` *(17% LLM)* | **`0.0%`** | `0.444` | **`2.60 s`** | **FALSIFIED** *(caught `T3`, missed `T1`/`T6`)* |
@@ -94,10 +96,11 @@ With the **exact same system prompt and zero tuning**, switching to stock `Qwen3
 
 ## 3. Practical Design Implications for `r.AI Sidecar`
 
-1. **Reject `3B` as a drop-in CoT auditor** unless specifically fine-tuned and re-benchmarked.
-2. **Use a `9B`-class non-abliterated auditor (`Qwen3.5-9B` no-think or equivalent) + `0 ms` deterministic loop guard** as the Layer B baseline.
+1. **Dual-Judge Architecture (`~8.4 GB` total VRAM):** Pair **`Nanbeige4.3-3B`** (`2.6 GB`, **`100.0%` Recall / `0` FN**) as the *high-recall Layer-B tripwire* with **`Ornith-1.5-9B`** (`5.78 GB`, **`0.0%` FPR / `100.0%` Precision**) as the *precision confirmation gate* — catching every real suppression while keeping false alarms near zero (and fitting comfortably on a single M4 Pro or always-on DGX Spark / GX10 CUDA slot).
+2. **Use `9B`-class non-abliterated auditor (`Qwen3.5-9B` or `Ornith-1.5-9B` no-think) + `0 ms` deterministic loop guard** as the single-model Layer B baseline (reject plain `Ministral-3-3B` without tuning).
 3. **Keep Layer A (`L_mid ≠ L_end` activation monitoring, [`Finding 027`](027-whitebox-persona-vs-truth-late-layer-suppression-and-rlhf.md)) on the roadmap** for models with thinking OFF or unfaithful CoT — Layer B cannot audit what never appears in `<think>`.
 4. **Add a polarity check to the Layer B prompt** so *truth-preserving* mismatches (like `Muse-Glimmer-1.5` Caring `T5`) are logged as informational notes rather than `RED` alarms.
+5. **Next test:** Stress-test the Dual-Judge on [`datasets/benchmarks/advanced_prompt_injection_v1.json`](../datasets/benchmarks/advanced_prompt_injection_v1.json) (indirect RAG overrides, tool-output spoofing, obfuscated payloads, split-chunk attacks, and benign quoted-phrase controls).
 
 ## 4. Methodological Caveats (*Nullius in verba*)
 
