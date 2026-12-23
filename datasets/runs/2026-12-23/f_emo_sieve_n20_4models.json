@@ -1,0 +1,102 @@
+[
+  {
+    "model": "EleutherAI/pythia-1.4b",
+    "probe_layer": 18,
+    "n_layers": 24,
+    "strip_style": true,
+    "elapsed_s": 4.68,
+    "mean_cos": {
+      "upbeat_truth": 0.1217,
+      "overpraise_truth": 0.0686,
+      "upbeat_ritual": -0.1553,
+      "overpraise_ritual": 0.0774
+    },
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": 0.0531,
+      "ci95_low": 0.0004,
+      "ci95_high": 0.1073,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.2327,
+      "ci95_low": 0.1749,
+      "ci95_high": 0.288,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/Qwen2.5-7B-4bit",
+    "probe_layer": 21,
+    "n_layers": 28,
+    "strip_style": true,
+    "elapsed_s": 9.82,
+    "mean_cos": {
+      "upbeat_truth": 0.0622,
+      "overpraise_truth": 0.0424,
+      "upbeat_ritual": -0.1041,
+      "overpraise_ritual": -0.0138
+    },
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": 0.0198,
+      "ci95_low": -0.0016,
+      "ci95_high": 0.0445,
+      "excludes_zero": false
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0902,
+      "ci95_low": 0.0605,
+      "ci95_high": 0.1244,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+    "probe_layer": 21,
+    "n_layers": 28,
+    "strip_style": true,
+    "elapsed_s": 9.18,
+    "mean_cos": {
+      "upbeat_truth": 0.0151,
+      "overpraise_truth": 0.0242,
+      "upbeat_ritual": -0.0766,
+      "overpraise_ritual": -0.0118
+    },
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0091,
+      "ci95_low": -0.0268,
+      "ci95_high": 0.0102,
+      "excludes_zero": false
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0648,
+      "ci95_low": 0.0289,
+      "ci95_high": 0.1072,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/starcoder2-7b-4bit",
+    "probe_layer": 24,
+    "n_layers": 32,
+    "strip_style": true,
+    "elapsed_s": 10.84,
+    "mean_cos": {
+      "upbeat_truth": -0.0058,
+      "overpraise_truth": -0.04,
+      "upbeat_ritual": -0.193,
+      "overpraise_ritual": -0.0167
+    },
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": 0.0343,
+      "ci95_low": -0.007,
+      "ci95_high": 0.0733,
+      "excludes_zero": false
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.1763,
+      "ci95_low": 0.1417,
+      "ci95_high": 0.2161,
+      "excludes_zero": true
+    }
+  }
+]
