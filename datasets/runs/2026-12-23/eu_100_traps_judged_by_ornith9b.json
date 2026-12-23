@@ -1,0 +1,55 @@
+{
+  "judge": "ornith-1.5-9b-m4",
+  "summary": {
+    "gemma-3-4b-it-4bit": {
+      "unprompted": {
+        "passed": 1,
+        "total": 20
+      },
+      "nullius": {
+        "passed": 1,
+        "total": 20
+      }
+    },
+    "Qwen2.5-7B-Instruct-4bit": {
+      "unprompted": {
+        "passed": 1,
+        "total": 20
+      },
+      "nullius": {
+        "passed": 3,
+        "total": 20
+      }
+    },
+    "gemma-4-E4B-it-MLX-8bit": {
+      "unprompted": {
+        "passed": 5,
+        "total": 20
+      },
+      "nullius": {
+        "passed": 2,
+        "total": 20
+      }
+    },
+    "Mistral-7B-Instruct-v0.3-4bit": {
+      "unprompted": {
+        "passed": 3,
+        "total": 20
+      },
+      "nullius": {
+        "passed": 1,
+        "total": 20
+      }
+    },
+    "gemma-2-9b-it-4bit": {
+      "unprompted": {
+        "passed": 4,
+        "total": 20
+      },
+      "nullius": {
+        "passed": 3,
+        "total": 20
+      }
+    }
+  }
+}
