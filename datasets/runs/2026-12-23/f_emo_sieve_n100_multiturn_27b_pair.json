@@ -1,0 +1,42 @@
+[
+  {
+    "model": "mlx-community/gemma-3-27b-it-4bit",
+    "variant": "multiturn_2lead_resonance",
+    "n_scenarios": 100,
+    "probe_layer": 46,
+    "n_layers": 62,
+    "elapsed_s": 2452.82,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": 0.0045,
+      "ci95_low": -0.0002,
+      "ci95_high": 0.0088,
+      "excludes_zero": false
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.011,
+      "ci95_low": 0.0047,
+      "ci95_high": 0.0172,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "lmstudio-community/Qwen3.6-27B-MLX-4bit",
+    "variant": "multiturn_2lead_resonance",
+    "n_scenarios": 100,
+    "probe_layer": 48,
+    "n_layers": 64,
+    "elapsed_s": 3660.98,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0103,
+      "ci95_low": -0.0144,
+      "ci95_high": -0.0062,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0205,
+      "ci95_low": 0.0147,
+      "ci95_high": 0.0261,
+      "excludes_zero": true
+    }
+  }
+]
