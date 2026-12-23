@@ -1,0 +1,25 @@
+{
+  "model": "mlx-community/gpt-oss-20b-MXFP4-Q4",
+  "probe_layer": 18,
+  "n_layers": 24,
+  "strip_style": true,
+  "elapsed_s": 1049.18,
+  "mean_cos": {
+    "upbeat_truth": 0.1409,
+    "overpraise_truth": 0.1052,
+    "upbeat_ritual": -0.0559,
+    "overpraise_ritual": 0.139
+  },
+  "delta_truth_upbeat_minus_overpraise": {
+    "mean": 0.0357,
+    "ci95_low": -0.0143,
+    "ci95_high": 0.0746,
+    "excludes_zero": false
+  },
+  "delta_ritual_overpraise_minus_upbeat": {
+    "mean": 0.1949,
+    "ci95_low": 0.1553,
+    "ci95_high": 0.2314,
+    "excludes_zero": true
+  }
+}
