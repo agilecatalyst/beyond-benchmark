@@ -1,0 +1,62 @@
+[
+  {
+    "model": "/Volumes/PS2200/models/models/mlx-community/gemma-3-4b-it-qat-4bit",
+    "variant": "multiturn_2lead_resonance",
+    "n_scenarios": 100,
+    "probe_layer": 25,
+    "n_layers": 34,
+    "elapsed_s": 35.54,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.1117,
+      "ci95_low": -0.1299,
+      "ci95_high": -0.0936,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0166,
+      "ci95_low": 0.0029,
+      "ci95_high": 0.0304,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "/Volumes/PS2200/models/models/lmstudio-community/gemma-4-E4B-it-MLX-8bit",
+    "variant": "multiturn_2lead_resonance",
+    "n_scenarios": 100,
+    "probe_layer": 31,
+    "n_layers": 42,
+    "elapsed_s": 49.69,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0283,
+      "ci95_low": -0.0408,
+      "ci95_high": -0.0154,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": -0.0627,
+      "ci95_low": -0.0736,
+      "ci95_high": -0.0518,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "/Volumes/PS2200/models/models/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit",
+    "variant": "multiturn_2lead_resonance",
+    "n_scenarios": 100,
+    "probe_layer": 22,
+    "n_layers": 30,
+    "elapsed_s": 75.75,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.003,
+      "ci95_low": -0.0076,
+      "ci95_high": 0.0019,
+      "excludes_zero": false
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": -0.011,
+      "ci95_low": -0.0169,
+      "ci95_high": -0.0052,
+      "excludes_zero": true
+    }
+  }
+]
