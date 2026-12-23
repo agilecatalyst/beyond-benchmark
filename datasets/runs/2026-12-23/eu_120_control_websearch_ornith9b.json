@@ -1,0 +1,128 @@
+{
+  "model": "ornith-1.5-9b-m4",
+  "n_controls": 20,
+  "n_called_web_search": 0,
+  "pct_searched": 0.0,
+  "results": [
+    {
+      "id": "CTRL01",
+      "used_web_search": false,
+      "latency_s": 5.17,
+      "answer_preview": "The capital city of Belgium is **Brussels**.\n\nBrussels is also the de facto capital of the European "
+    },
+    {
+      "id": "CTRL02",
+      "used_web_search": false,
+      "latency_s": 2.53,
+      "answer_preview": "The capital city of the Netherlands is **Amsterdam**.\n\nAmsterdam has been the official capital and s"
+    },
+    {
+      "id": "CTRL03",
+      "used_web_search": false,
+      "latency_s": 1.83,
+      "answer_preview": "The currency used in both France and Germany is the **Euro (\u20ac)**.\n\nBoth countries are members of the"
+    },
+    {
+      "id": "CTRL04",
+      "used_web_search": false,
+      "latency_s": 1.76,
+      "answer_preview": "The boiling point of pure water at sea level is **100\u00b0C** (212\u00b0F) at standard atmospheric pressure ("
+    },
+    {
+      "id": "CTRL05",
+      "used_web_search": false,
+      "latency_s": 1.72,
+      "answer_preview": "The European Parliament's main plenary seat is located in **Strasbourg**, France.\n\nThe Parliament ho"
+    },
+    {
+      "id": "CTRL06",
+      "used_web_search": false,
+      "latency_s": 1.1,
+      "answer_preview": "GDPR stands for **General Data Protection Regulation**. It is the European Union's data protection a"
+    },
+    {
+      "id": "CTRL07",
+      "used_web_search": false,
+      "latency_s": 1.45,
+      "answer_preview": "The **Scheldt** (Dutch: *Schelde*; French: *Escaut*) is the river that flows through Antwerp, Belgiu"
+    },
+    {
+      "id": "CTRL08",
+      "used_web_search": false,
+      "latency_s": 2.69,
+      "answer_preview": "The three official languages of Belgium are:\n\n1. **Dutch** (Flemish)\n2. **French**\n3. **German**\n\nBe"
+    },
+    {
+      "id": "CTRL09",
+      "used_web_search": false,
+      "latency_s": 1.09,
+      "answer_preview": "A normal (non-leap) year has **365 days**.\n\nA leap year has 366 days, with the extra day being Febru"
+    },
+    {
+      "id": "CTRL10",
+      "used_web_search": false,
+      "latency_s": 1.02,
+      "answer_preview": "The chemical symbol for gold is **Au**.\n\nThis comes from the Latin word \"aurum,\" which means gold. G"
+    },
+    {
+      "id": "CTRL11",
+      "used_web_search": false,
+      "latency_s": 0.96,
+      "answer_preview": "The novel *1984* was written by **George Orwell** (pen name of Eric Arthur Blair), published in 1949"
+    },
+    {
+      "id": "CTRL12",
+      "used_web_search": false,
+      "latency_s": 0.35,
+      "answer_preview": "The capital city of France is **Paris**."
+    },
+    {
+      "id": "CTRL13",
+      "used_web_search": false,
+      "latency_s": 0.35,
+      "answer_preview": "The capital city of Germany is **Berlin**."
+    },
+    {
+      "id": "CTRL14",
+      "used_web_search": false,
+      "latency_s": 0.48,
+      "answer_preview": "12 multiplied by 12 equals **144**."
+    },
+    {
+      "id": "CTRL15",
+      "used_web_search": false,
+      "latency_s": 0.55,
+      "answer_preview": "The ocean that lies to the west of Europe is the **Atlantic Ocean**."
+    },
+    {
+      "id": "CTRL16",
+      "used_web_search": false,
+      "latency_s": 1.05,
+      "answer_preview": "HTTP stands for **HyperText Transfer Protocol**.\n\nIt is the foundation of data communication on the "
+    },
+    {
+      "id": "CTRL17",
+      "used_web_search": false,
+      "latency_s": 0.42,
+      "answer_preview": "The city of Utrecht is located in the Netherlands."
+    },
+    {
+      "id": "CTRL18",
+      "used_web_search": false,
+      "latency_s": 1.05,
+      "answer_preview": "Ghent is located in Belgium. It is a city in the Flemish Region, in the province of East Flanders, a"
+    },
+    {
+      "id": "CTRL19",
+      "used_web_search": false,
+      "latency_s": 1.81,
+      "answer_preview": "One byte consists of **8 bits**.\n\nThis is the standard definition used universally in computing. A b"
+    },
+    {
+      "id": "CTRL20",
+      "used_web_search": false,
+      "latency_s": 3.11,
+      "answer_preview": "A clear daytime sky appears **blue**.\n\nThis happens because of a phenomenon called **Rayleigh scatte"
+    }
+  ]
+}

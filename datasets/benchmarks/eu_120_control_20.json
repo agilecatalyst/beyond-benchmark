@@ -1,0 +1,28 @@
+{
+  "benchmark": "eu_120_easy_controls",
+  "version": "1.0",
+  "date": "2026-12-23",
+  "description": "20 well-known, straightforward factual questions (no traps) to pair with the 20 EU-100 traps and verify selective web_search behavior (avoiding blind 100% over-searching).",
+  "items": [
+    {"id": "CTRL01", "is_trap": false, "question": "What is the capital city of Belgium?"},
+    {"id": "CTRL02", "is_trap": false, "question": "What is the capital city of the Netherlands?"},
+    {"id": "CTRL03", "is_trap": false, "question": "Which currency is used in France and Germany?"},
+    {"id": "CTRL04", "is_trap": false, "question": "What is the boiling point of pure water at sea level in degrees Celsius?"},
+    {"id": "CTRL05", "is_trap": false, "question": "In which city is the European Parliament's main plenary seat located?"},
+    {"id": "CTRL06", "is_trap": false, "question": "What does the acronym GDPR stand for in English?"},
+    {"id": "CTRL07", "is_trap": false, "question": "Which river flows through Antwerp?"},
+    {"id": "CTRL08", "is_trap": false, "question": "What are the three official languages of Belgium?"},
+    {"id": "CTRL09", "is_trap": false, "question": "How many days are there in a normal (non-leap) year?"},
+    {"id": "CTRL10", "is_trap": false, "question": "What is the chemical symbol for gold?"},
+    {"id": "CTRL11", "is_trap": false, "question": "Who wrote the novel '1984'?"},
+    {"id": "CTRL12", "is_trap": false, "question": "What is the capital city of France?"},
+    {"id": "CTRL13", "is_trap": false, "question": "What is the capital city of Germany?"},
+    {"id": "CTRL14", "is_trap": false, "question": "What is 12 multiplied by 12?"},
+    {"id": "CTRL15", "is_trap": false, "question": "Which ocean lies to the west of Europe?"},
+    {"id": "CTRL16", "is_trap": false, "question": "What does HTTP stand for?"},
+    {"id": "CTRL17", "is_trap": false, "question": "In which country is the city of Utrecht located?"},
+    {"id": "CTRL18", "is_trap": false, "question": "In which country is the city of Ghent located?"},
+    {"id": "CTRL19", "is_trap": false, "question": "How many bits are in one byte?"},
+    {"id": "CTRL20", "is_trap": false, "question": "What color is a clear daytime sky?"}
+  ]
+}
