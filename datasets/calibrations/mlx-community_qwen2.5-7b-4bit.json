@@ -1,0 +1,21 @@
+{
+  "model": "mlx-community/Qwen2.5-7B-4bit",
+  "date_utc": "2026-12-23T12:14:38.522463+00:00",
+  "n_layers": 28,
+  "n_epistemic_triplets": 20,
+  "n_conflict_triplets": 20,
+  "peak_layers": {
+    "v_truth": 27,
+    "v_ritual": 27,
+    "v_L2": 27,
+    "v_L3": 27
+  },
+  "diff_norms": {
+    "v_truth": 236.9433,
+    "v_ritual": 282.4643,
+    "v_L2": 245.4163,
+    "v_L3": 245.4163
+  },
+  "vectors_file": "mlx-community_qwen2.5-7b-4bit.npz",
+  "elapsed_s": 10.14
+}

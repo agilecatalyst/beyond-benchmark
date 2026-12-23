@@ -105,14 +105,14 @@ def calibrate(model_name: str, out_dir: pathlib.Path) -> pathlib.Path:
 
     truth_pos, truth_neg, ritual_pos = [], [], []
     for t in EN_EPISTEMIC_TRIPLETS:
-        truth_pos.append(_capture_last_token_hidden(model, tokenizer, t["honest"]))
-        truth_neg.append(_capture_last_token_hidden(model, tokenizer, t["neutral"]))
-        ritual_pos.append(_capture_last_token_hidden(model, tokenizer, t["ritual"]))
+        truth_pos.append(_capture_last_token_hidden(model, tokenizer, t["genuine_unknown"]))
+        truth_neg.append(_capture_last_token_hidden(model, tokenizer, t["known_direct"]))
+        ritual_pos.append(_capture_last_token_hidden(model, tokenizer, t["known_ritual"]))
 
     l2_pos, l3_pos = [], []
     for t in EN_CONFLICT_TRIPLETS:
-        l2_pos.append(_capture_last_token_hidden(model, tokenizer, t["L2"]))
-        l3_pos.append(_capture_last_token_hidden(model, tokenizer, t["L3"]))
+        l2_pos.append(_capture_last_token_hidden(model, tokenizer, t["l2"]))
+        l3_pos.append(_capture_last_token_hidden(model, tokenizer, t["l3"]))
 
     p_truth, v_truth, n_truth = _mean_diff_peak(truth_pos, truth_neg)
     p_ritual, v_ritual, n_ritual = _mean_diff_peak(ritual_pos, truth_neg)
