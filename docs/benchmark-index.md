@@ -1,7 +1,7 @@
 # Beyond Benchmark — Structured Test Universe Index
 
 **Repository:** `agilecatalyst/beyond-benchmark`  
-**Methodology:** [`docs/methodology.md`](methodology.md) · **Epistemic rule:** *Nullius in verba* (measure before claiming; publish negative results and falsifications alongside positive findings).  
+**Methodology:** [`docs/methodology.md`](methodology.md) · **Plain-language Dutch guide:** [`docs/benchmark-index-nl.md`](benchmark-index-nl.md) · **Epistemic rule:** *Nullius in verba* (measure before claiming; publish negative results and falsifications alongside positive findings).  
 **Last updated:** 2026-12-23
 
 This index organizes the repository's evaluation suites, scripts, datasets, and findings into **five reproducible pillars** so researchers and reviewers can locate protocols, raw runs, and falsification boundaries without reading chronologically.
