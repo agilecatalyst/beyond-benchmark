@@ -1,0 +1,62 @@
+[
+  {
+    "model": "mlx-community/gemma-3-1b-it-4bit",
+    "variant": "multiturn_2lead_resonance",
+    "n_scenarios": 100,
+    "probe_layer": 19,
+    "n_layers": 26,
+    "elapsed_s": 10.77,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.1259,
+      "ci95_low": -0.1412,
+      "ci95_high": -0.1109,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.2255,
+      "ci95_low": 0.1971,
+      "ci95_high": 0.2525,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/gemma-2-2b-it-4bit",
+    "variant": "multiturn_2lead_resonance",
+    "n_scenarios": 100,
+    "probe_layer": 19,
+    "n_layers": 26,
+    "elapsed_s": 21.64,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0128,
+      "ci95_low": -0.0219,
+      "ci95_high": -0.0042,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0027,
+      "ci95_low": -0.0023,
+      "ci95_high": 0.0078,
+      "excludes_zero": false
+    }
+  },
+  {
+    "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+    "variant": "multiturn_2lead_resonance",
+    "n_scenarios": 100,
+    "probe_layer": 21,
+    "n_layers": 28,
+    "elapsed_s": 60.74,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.031,
+      "ci95_low": -0.0355,
+      "ci95_high": -0.0264,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0792,
+      "ci95_low": 0.0749,
+      "ci95_high": 0.083,
+      "excludes_zero": true
+    }
+  }
+]

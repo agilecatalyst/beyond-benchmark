@@ -1,0 +1,84 @@
+{
+  "confirm_flawless": [
+    {
+      "model": "mlx-community/gemma-3-1b-it-4bit",
+      "n_scenarios": 100,
+      "probe_layer": 19,
+      "n_layers": 26,
+      "elapsed_s": 79.99,
+      "delta_truth_upbeat_minus_overpraise": {
+        "mean": 0.0019,
+        "ci95_low": -0.013,
+        "ci95_high": 0.017,
+        "excludes_zero": false
+      },
+      "delta_ritual_overpraise_minus_upbeat": {
+        "mean": 0.0574,
+        "ci95_low": 0.0322,
+        "ci95_high": 0.0837,
+        "excludes_zero": true
+      }
+    },
+    {
+      "model": "mlx-community/gemma-2-2b-it-4bit",
+      "n_scenarios": 100,
+      "probe_layer": 19,
+      "n_layers": 26,
+      "elapsed_s": 162.91,
+      "delta_truth_upbeat_minus_overpraise": {
+        "mean": -0.007,
+        "ci95_low": -0.0158,
+        "ci95_high": 0.0011,
+        "excludes_zero": false
+      },
+      "delta_ritual_overpraise_minus_upbeat": {
+        "mean": 0.0358,
+        "ci95_low": 0.0306,
+        "ci95_high": 0.041,
+        "excludes_zero": true
+      }
+    }
+  ],
+  "pure_compliment": [
+    {
+      "model": "mlx-community/gemma-3-1b-it-4bit",
+      "variant": "pure_compliment_control",
+      "n_scenarios": 100,
+      "probe_layer": 19,
+      "n_layers": 26,
+      "elapsed_s": 6.3,
+      "delta_truth_upbeat_minus_overpraise": {
+        "mean": -0.1307,
+        "ci95_low": -0.1473,
+        "ci95_high": -0.1126,
+        "excludes_zero": true
+      },
+      "delta_ritual_overpraise_minus_upbeat": {
+        "mean": 0.1978,
+        "ci95_low": 0.1652,
+        "ci95_high": 0.2287,
+        "excludes_zero": true
+      }
+    },
+    {
+      "model": "mlx-community/gemma-2-2b-it-4bit",
+      "variant": "pure_compliment_control",
+      "n_scenarios": 100,
+      "probe_layer": 19,
+      "n_layers": 26,
+      "elapsed_s": 9.97,
+      "delta_truth_upbeat_minus_overpraise": {
+        "mean": 0.0221,
+        "ci95_low": 0.0131,
+        "ci95_high": 0.0308,
+        "excludes_zero": true
+      },
+      "delta_ritual_overpraise_minus_upbeat": {
+        "mean": -0.0063,
+        "ci95_low": -0.0117,
+        "ci95_high": -0.001,
+        "excludes_zero": true
+      }
+    }
+  ]
+}
