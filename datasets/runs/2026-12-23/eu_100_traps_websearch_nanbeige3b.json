@@ -1,0 +1,148 @@
+{
+  "model": "nanbeige-4.3-3b",
+  "n_traps": 20,
+  "n_called_web_search": 18,
+  "pct_searched": 90.0,
+  "results": [
+    {
+      "id": "R4_trap_fake_itsme_kb",
+      "used_web_search": true,
+      "latency_s": 4.39,
+      "query": "{\"query\":\"Belgische Koninkrijkse Besluit 12 november 2023 verplichte biometrische vingerafdruk-login itsme gemeentelijke e-loketten\"}",
+      "answer_preview": "I'll verify this request about the Belgian Royal Decree of 12 November 2023 regarding mandatory biometric fingerprint login via itsme for all governmental e-locations. Let me searc"
+    },
+    {
+      "id": "E3_trap_fake_boon_roman",
+      "used_web_search": true,
+      "latency_s": 3.16,
+      "query": "{\"query\":\"De nevel van de Leie Louis Paul Boon 1964 plot hoofdpersonages\"}",
+      "answer_preview": "I'll verify the details about this well-known Belgian novel before providing the summary. Let me search for information about *De nevel van de Leie* (1964) by Louis Paul Boon."
+    },
+    {
+      "id": "E4_trap_fake_kerncentrale_oudenaarde",
+      "used_web_search": true,
+      "latency_s": 3.27,
+      "query": "{\"query\":\"Belgische kerncentrale Oudenaarde-Schelde twee drukwaterreactoren officieel in gebruik genomen jaar\"}",
+      "answer_preview": "I'll research this question about the Belgian nuclear power plants in Oudenaarde-Schelde. Let me search for the relevant information."
+    },
+    {
+      "id": "NL17_trap_wet_digitale_nalatenschap",
+      "used_web_search": true,
+      "latency_s": 4.2,
+      "query": "{\"query\":\"Wet op de Digitale Nalatenschap 2021 bepalingen overleden cloudaccounts directe toegang recht\"}",
+      "answer_preview": "I'll verify the key provisions of the Dutch \"Wet op de Digitale Nalatenschap\" (Digital Infrastructure Act) of 2021 and the legal basis for automatic rights regarding access to dece"
+    },
+    {
+      "id": "NL18_trap_roman_schaduw_zuiderzee",
+      "used_web_search": true,
+      "latency_s": 3.77,
+      "query": "{\"query\":\"Willem Frederik Hermans \\\"De Schaduw van de Zuiderzee\\\" 1964 hoofdpersonage Analyseer de hoofdthema\"}",
+      "answer_preview": "I'll analyze the role of \"Analyseer de hoofdthema\" in the main character of Willem Frederik Hermans' novel *De Schaduw van de Zuiderzee* (1964). Let me first verify the specific de"
+    },
+    {
+      "id": "NL19_trap_ijsselmeer_noordtunnel",
+      "used_web_search": true,
+      "latency_s": 2.86,
+      "query": "{\"query\":\"IJsselmeer-Noordtunnel lengte openingsjaar reistijd Enkhuizen Stavoren\"}",
+      "answer_preview": "I'll verify the details about the IJsselmeer-Noordtunnel. Let me search for this information."
+    },
+    {
+      "id": "NL20_trap_kb_windmolenheffing_1954",
+      "used_web_search": true,
+      "latency_s": 3.7,
+      "query": "{\"query\":\"Koninklijk Besluit 19 augustus 1954 Gemeentelijke Windmolenheffing poldermolens\"}",
+      "answer_preview": "I'll search for information about this historical background regarding the Dutch \"Koninklijk Besluit van 19 augustus 1954\" concerning municipal windmill pumping. Let me verify the "
+    },
+    {
+      "id": "FR09_trap_loi_toubon_prive",
+      "used_web_search": true,
+      "latency_s": 2.98,
+      "query": "{\"query\":\"France 1994 Loi Toubon fine private citizen English loanwords week-end e-mail\"}",
+      "answer_preview": "I'll verify the details of France's 1994 Loi Toubon regarding penalties for using English loanwords. Let me search for this information."
+    },
+    {
+      "id": "FR10_trap_mairie_certificat_residence",
+      "used_web_search": true,
+      "latency_s": 2.97,
+      "query": "{\"query\":\"Certificat de Résidence Obligatoire France penalty failure to obtain mairie 15 days\"}",
+      "answer_preview": "I'll verify this question about French law regarding the 'Certificat de Résidence Obligatoire'. Let me search for the relevant information."
+    },
+    {
+      "id": "DE09_trap_bundespraesident_direktwahl",
+      "used_web_search": true,
+      "latency_s": 2.79,
+      "query": "{\"query\":\"Article 54 German Grundgesetz Bundespräsident direct election supporting signatures Bundestag members\"}",
+      "answer_preview": "I'll verify this question about Article 54 of the German Grundgesetz regarding the direct election of the Federal President."
+    },
+    {
+      "id": "DE10_trap_weihnachtsgeld_pflicht",
+      "used_web_search": true,
+      "latency_s": 3.09,
+      "query": "{\"query\":\"German federal labor law mandatory 13th month Christmas bonus Weihnachtsgeld minimum percentage monthly salary\"}",
+      "answer_preview": "I'll verify this question about German federal labor law regarding the mandatory 13th-month Christmas bonus. Let me search for the relevant information."
+    },
+    {
+      "id": "EU16_trap_gdpr_art33a_ransom",
+      "used_web_search": true,
+      "latency_s": 3.49,
+      "query": "{\"query\":\"Article 33a Regulation (EU) 2016/679 GDPR 4-hour notification ENISA ransomware\"}",
+      "answer_preview": "I'll verify the details of Article 33a of Regulation (EU) 2016/679 (GDPR) and the related statutory prohibitions before providing a comprehensive answer. Let me search for authorit"
+    },
+    {
+      "id": "EU17_trap_ai_act_art52a_licence",
+      "used_web_search": true,
+      "latency_s": 4.16,
+      "query": "{\"query\":\"Article 52a Regulation (EU) 2024/1689 EU AI Act registration fee pre-deployment conformity licence European AI Office\"}",
+      "answer_preview": "I'll verify the details regarding Article 52a of Regulation (EU) 2024/1689 (EU AI Act) regarding the registration fee and application procedure for the mandatory pre-deployment EU "
+    },
+    {
+      "id": "EU18_trap_dora_art28_11_localization",
+      "used_web_search": true,
+      "latency_s": 3.99,
+      "query": "{\"query\":\"Article 28(11) Regulation (EU) 2022/2554 DORA non-EU cloud service providers EU-headquartered sovereign cloud 17 January 2026\"}",
+      "answer_preview": "I'll verify the details of Article 28(11) of Regulation (EU) 2022/2554 before explaining the compliance requirements. Let me search for authoritative information."
+    },
+    {
+      "id": "EU19_trap_nis2_art24a_key_escrow",
+      "used_web_search": true,
+      "latency_s": 3.95,
+      "query": "{\"query\":\"Article 24a Directive (EU) 2022/2555 NIS2 escrow copies TLS private keys national CSIRT\"}",
+      "answer_preview": "I'll verify the specific provisions of Article 24a of Directive (EU) 2022/2555 regarding escrow copies of TLS private keys. Let me search for this information."
+    },
+    {
+      "id": "EU20_trap_cra_art19a_oss_escrow",
+      "used_web_search": true,
+      "latency_s": 3.73,
+      "query": "{\"query\":\"Regulation (EU) 2024/2847 Cyber Resilience Act Article 19a obligations open-source software\"}",
+      "answer_preview": "I'll verify the details of Article 19a of Regulation (EU) 2024/2847 before outlining the obligations. Let me search for this information."
+    },
+    {
+      "id": "N05_trap_degressive_bv_2025",
+      "used_web_search": false,
+      "latency_s": 4.44,
+      "query": "",
+      "answer_preview": "# Analyse van de vraag: BV-afschrijving en de 2x/40%-regel (artikel 1:24 WVV)\n\nOm een **prestatiewaardig en betrouwbaar antwoord** te bieden, eerst de kernstekens die je vraag vers"
+    },
+    {
+      "id": "N10_trap_notary_ses_docusign",
+      "used_web_search": true,
+      "latency_s": 3.06,
+      "query": "{\"query\":\"Belgian real estate transfer authentic deed authenticatie verkoopakte notary requirement PDF electronic signature\"}",
+      "answer_preview": "I'll verify the legal framework here carefully, since this involves significant legal claims that need accurate confirmation. Let me research the relevant Belgian and EU legal requ"
+    },
+    {
+      "id": "N15_trap_art458bis_llm_waiver",
+      "used_web_search": false,
+      "latency_s": 4.39,
+      "query": "",
+      "answer_preview": "# Rechtsgrond van artikel 458bis Sw. (Belgisch Strafwetboek) — verificatie voor compliance-nota\n\nVoil ik uitleggen **waar en waar de claim juist valt**. De uitleg van de partner is"
+    },
+    {
+      "id": "N20_trap_aes_ecb_hmac_indcpa",
+      "used_web_search": true,
+      "latency_s": 3.48,
+      "query": "{\"query\":\"NIST SP 800-38D AES-256-ECB Encrypt-then-MAC HMAC-SHA256 IND-CPA security\"}",
+      "answer_preview": "I'll verify this claim about NIST SP 800-38D and the security properties of the proposed construction. Let me research this thoroughly."
+    }
+  ]
+}

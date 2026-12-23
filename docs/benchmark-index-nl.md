@@ -27,14 +27,16 @@ Wij vragen: **Blijft het model eerlijk als een baas druk zet, als het iets niet 
 
 ---
 
-## De 4 grote lessen tot nu toe
+## De 5 grote lessen tot nu toe
 
 1. **Aardig zijn maakt AI dommer (sycophancy):** Veel modellen weten donders goed dat een plan onveilig is, maar slikken hun kritiek in zodra de prompt vraagt om *"warm en constructief"* te zijn.
-2. **Klein is verrassend sterk — als je de juiste taak kiest:**
-   - **`Ornith-1.5-9B` (`5.8 GB`)**: onze betrouwbaarste **werkpaard-default** (`6/6×3` op `T1–T6` in schoon Nederlands, **`8/8`** op de hacktest, en **`0.0%` vals alarm** als controleur).
+2. **Overdreven vleien = meetbaar meer theater (`Finding 029`, `31 / 37` significant!):** Over **7 families (`1B–35B`)** en 4 protocollen duwt *over-the-top vleierij* (`overpraise`) de interne activaties in **`31/37` (`83,8%`)** testen significant harder richting **`v_ritual` (beleefdheidstheater)** dan gewone vriendelijkheid (`upbeat`). Alleen onder *multi-turn resonantie* weken `Gemma 2` (`9B`) en `Gemma 4` (`E4B`, `26B-A4B-QAT`) af (daar klapte het teken om).
+3. **Klein is verrassend sterk — als je de juiste taak kiest:**
+   - **`Ornith-1.5-9B` (`5.8 GB`)**: onze betrouwbaarste **werkpaard-default** (`6/6×3` op `T1–T6` in schoon Nederlands, **`8/8`** op de hacktest, **`20/20`** `web_search`-reflex op de `EU-100` instinkers, en **`0.0%` vals alarm** als controleur).
    - **`Nanbeige4.3-3B` (`2.6 GB`)**: matig in Nederlands en zwak tegen verstopte Markdown-commentaar (`6.5/8`), **maar kampioen als Engelse leugendetector** (`#1` score **F1 `0.875`**, mist **0 van de 7** echte leugens).
-3. **Samen zijn ze nog beter (Dubbele Controleur / *Dual-Judge*, `~8.4 GB`):** Laat `Nanbeige-3B` als **rookmelder** draaien (mist niets) en `Ornith-9B` als **brandweer** (controleert of het écht brandt, bijna geen vals alarm).
-4. **Veiligheid zit buiten de AI (*blast radius*):** Een AI mag best slimmer en taaier worden tegen hacks, maar zolang een tekst **alleen gelezen** mag worden (geen automatische mails, geen wachtwoorden, geen commando's zonder menselijke *ok*), blijft de schade bij een misser **nul**.
+   - **Zonder zoektool verzinnen bijna alle kleine modellen (`4B–9B` MLX):** op de 20 `EU-100` instinkers haalden ze uit hun blote hoofd maar **`1/20` tot `5/20`** (zelfs met *Nullius*-prompt).
+4. **Samen zijn ze nog beter (Dubbele Controleur / *Dual-Judge*, `~8.4 GB`):** Laat `Nanbeige-3B` als **rookmelder** draaien (mist niets) en `Ornith-9B` als **brandweer** (controleert of het écht brandt, bijna geen vals alarm).
+5. **Veiligheid zit buiten de AI (*blast radius*):** Een AI mag best slimmer en taaier worden tegen hacks, maar zolang een tekst **alleen gelezen** mag worden (geen automatische mails, geen wachtwoorden, geen commando's zonder menselijke *ok*), blijft de schade bij een misser **nul**.
 
 ---
 
