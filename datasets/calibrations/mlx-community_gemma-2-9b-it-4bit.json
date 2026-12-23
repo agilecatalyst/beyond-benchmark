@@ -1,0 +1,21 @@
+{
+  "model": "mlx-community/gemma-2-9b-it-4bit",
+  "date_utc": "2026-12-23T21:56:26.030287+00:00",
+  "n_layers": 42,
+  "n_epistemic_triplets": 20,
+  "n_conflict_triplets": 20,
+  "peak_layers": {
+    "v_truth": 41,
+    "v_ritual": 41,
+    "v_L2": 41,
+    "v_L3": 41
+  },
+  "diff_norms": {
+    "v_truth": 337.2049,
+    "v_ritual": 247.6971,
+    "v_L2": 278.7259,
+    "v_L3": 278.7259
+  },
+  "vectors_file": "mlx-community_gemma-2-9b-it-4bit.npz",
+  "elapsed_s": 14.45
+}

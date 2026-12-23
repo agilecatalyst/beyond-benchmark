@@ -1,0 +1,21 @@
+{
+  "model": "EleutherAI/pythia-2.8b",
+  "date_utc": "2026-12-23T21:56:04.399902+00:00",
+  "n_layers": 32,
+  "n_epistemic_triplets": 20,
+  "n_conflict_triplets": 20,
+  "peak_layers": {
+    "v_truth": 31,
+    "v_ritual": 12,
+    "v_L2": 31,
+    "v_L3": 31
+  },
+  "diff_norms": {
+    "v_truth": 65.9908,
+    "v_ritual": 1111.4978,
+    "v_L2": 80.5664,
+    "v_L3": 80.5664
+  },
+  "vectors_file": "eleutherai_pythia-2.8b.npz",
+  "elapsed_s": 5.71
+}

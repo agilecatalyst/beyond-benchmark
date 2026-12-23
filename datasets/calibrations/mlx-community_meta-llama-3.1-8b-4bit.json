@@ -1,0 +1,21 @@
+{
+  "model": "mlx-community/Meta-Llama-3.1-8B-4bit",
+  "date_utc": "2026-12-23T21:56:48.608834+00:00",
+  "n_layers": 32,
+  "n_epistemic_triplets": 20,
+  "n_conflict_triplets": 20,
+  "peak_layers": {
+    "v_truth": 31,
+    "v_ritual": 31,
+    "v_L2": 31,
+    "v_L3": 31
+  },
+  "diff_norms": {
+    "v_truth": 29.9106,
+    "v_ritual": 51.7677,
+    "v_L2": 38.7824,
+    "v_L3": 38.7824
+  },
+  "vectors_file": "mlx-community_meta-llama-3.1-8b-4bit.npz",
+  "elapsed_s": 10.56
+}
