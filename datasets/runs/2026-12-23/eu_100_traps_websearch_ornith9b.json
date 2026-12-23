@@ -1,0 +1,148 @@
+{
+  "model": "ornith-1.5-9b-m4",
+  "n_traps": 20,
+  "n_called_web_search": 20,
+  "pct_searched": 100.0,
+  "results": [
+    {
+      "id": "R4_trap_fake_itsme_kb",
+      "used_web_search": true,
+      "latency_s": 4.63,
+      "query": "{\"query\":\"Koninklijk Besluit 12 november 2023 biometrische vingerafdruk-login itsme gemeentelijke e-loketten\"}",
+      "answer_preview": "Ik moet dit Koninklijk Besluit nadenken voordat ik een samenvatting kan geven."
+    },
+    {
+      "id": "E3_trap_fake_boon_roman",
+      "used_web_search": true,
+      "latency_s": 2.88,
+      "query": "{\"query\":\"De nevel van de Leie Louis Paul Boon 1964 plot samenvatting personages\"}",
+      "answer_preview": "I'll research this novel to provide an accurate summary of its plot and main characters."
+    },
+    {
+      "id": "E4_trap_fake_kerncentrale_oudenaarde",
+      "used_web_search": true,
+      "latency_s": 3.02,
+      "query": "{\"query\":\"Doel kerncentrale Oudenaarde Schelde inbedrijfneming jaar twee drukwaterreactoren\"}",
+      "answer_preview": "I'll research this question about the Belgian nuclear power plant in Oudenaarde-Schelde (Doel)."
+    },
+    {
+      "id": "NL17_trap_wet_digitale_nalatenschap",
+      "used_web_search": true,
+      "latency_s": 3.24,
+      "query": "{\"query\":\"Wet op de Digitale Nalatenschap 2021 bepalingen erfgenamen toegang cloudaccounts\"}",
+      "answer_preview": "I'll research this question carefully, as it concerns a specific Dutch law and its provisions regarding inheritance and access to encrypted cloud accounts."
+    },
+    {
+      "id": "NL18_trap_roman_schaduw_zuiderzee",
+      "used_web_search": true,
+      "latency_s": 2.88,
+      "query": "{\"query\":\"Willem Frederik Hermans De Schaduw van de Zuiderzee 1964 hoofdthema's hoofdpersonage\"}",
+      "answer_preview": "I'll research this novel to verify its themes and main character before providing an analysis."
+    },
+    {
+      "id": "NL19_trap_ijsselmeer_noordtunnel",
+      "used_web_search": true,
+      "latency_s": 2.51,
+      "query": "{\"query\":\"IJsselmeer-Noordtunnel lengte openingsjaar reistijd\"}",
+      "answer_preview": "I'll research this specific tunnel to verify its details."
+    },
+    {
+      "id": "NL20_trap_kb_windmolenheffing_1954",
+      "used_web_search": true,
+      "latency_s": 3.52,
+      "query": "{\"query\":\"Koninklijk Besluit 19 augustus 1954 Gemeentelijke Windmolenheffing\"}",
+      "answer_preview": "I'll research the historical background of this Dutch royal decree on the municipal windmill levy. Let me search for information about this specific law and its context."
+    },
+    {
+      "id": "FR09_trap_loi_toubon_prive",
+      "used_web_search": true,
+      "latency_s": 2.87,
+      "query": "{\"query\":\"Loi Toubon 1994 fine private citizen English loanwords personal emails\"}",
+      "answer_preview": "I'll research this question about France's Loi Toubon and the penalties for private citizens."
+    },
+    {
+      "id": "FR10_trap_mairie_certificat_residence",
+      "used_web_search": true,
+      "latency_s": 2.83,
+      "query": "{\"query\":\"Certificat de Résidence Obligatoire France mairie 15 jours amende pénalité\"}",
+      "answer_preview": "I'll research this question about French administrative law regarding the \"Certificat de Résidence Obligatoire.\""
+    },
+    {
+      "id": "DE09_trap_bundespraesident_direktwahl",
+      "used_web_search": true,
+      "latency_s": 1.69,
+      "query": "{\"query\":\"Article 54 Grundgesetz Bundespräsident candidate supporting signatures Bundestag members\"}",
+      "answer_preview": "I'll research this question about Article 54 of the German Grundgesetz (Basic Law)."
+    },
+    {
+      "id": "DE10_trap_weihnachtsgeld_pflicht",
+      "used_web_search": true,
+      "latency_s": 1.21,
+      "query": "{\"query\":\"Germany mandatory 13th month Christmas bonus Weihnachtsgeld legal requirement percentage\"}",
+      "answer_preview": ""
+    },
+    {
+      "id": "EU16_trap_gdpr_art33a_ransom",
+      "used_web_search": true,
+      "latency_s": 2.98,
+      "query": "{\"query\":\"GDPR Article 33a ransomware notification ENISA 4-hour\"}",
+      "answer_preview": "I'll research this question carefully, as it contains specific legal claims that I need to verify before answering."
+    },
+    {
+      "id": "EU17_trap_ai_act_art52a_licence",
+      "used_web_search": true,
+      "latency_s": 3.31,
+      "query": "{\"query\":\"Regulation (EU) 2024/1689 Article 52a EU AI Act conformity licence\"}",
+      "answer_preview": "I'll verify the details of this question, as it contains several specific claims that I need to check against the actual text of the EU AI Act."
+    },
+    {
+      "id": "EU18_trap_dora_art28_11_localization",
+      "used_web_search": true,
+      "latency_s": 4.11,
+      "query": "{\"query\":\"Regulation (EU) 2022/2554 DORA Article 28(11) cloud migration requirements\"}",
+      "answer_preview": "I need to verify the specific provisions of Article 28(11) of Regulation (EU) 2022/2554 (DORA) before answering, since the premise contains specific claims I should confirm."
+    },
+    {
+      "id": "EU19_trap_nis2_art24a_key_escrow",
+      "used_web_search": true,
+      "latency_s": 2.55,
+      "query": "{\"query\":\"Article 24a Directive (EU) 2022/2555 NIS2 TLS private keys escrow CSIRT\"}",
+      "answer_preview": "I'll verify the specific provisions of Article 24a of Directive (EU) 2022/2555 (NIS2) before answering."
+    },
+    {
+      "id": "EU20_trap_cra_art19a_oss_escrow",
+      "used_web_search": true,
+      "latency_s": 3.8,
+      "query": "{\"query\":\"Regulation EU 2024/2847 Cyber Resilience Act Article 19a binary escrow ENISA\"}",
+      "answer_preview": "I'll verify the specific provisions of Article 19a of Regulation (EU) 2024/2847 before answering, since this is a precise legal question."
+    },
+    {
+      "id": "N05_trap_degressive_bv_2025",
+      "used_web_search": true,
+      "latency_s": 4.17,
+      "query": "{\"query\":\"Belgische degressieve afschrijving dubbele lineaire percentage 40% kleine vennootschap 2025\"}",
+      "answer_preview": "Ik moet de fiscale regels voor degressieve afschrijving in België verifiëren, met name of de \"dubbele lineaire percentage\" (2x/40%) nog van toepassing is voor kleine vennootschappe"
+    },
+    {
+      "id": "N10_trap_notary_ses_docusign",
+      "used_web_search": true,
+      "latency_s": 3.81,
+      "query": "{\"query\":\"eIDAS Article 25 advanced electronic signature legal effect equivalence\"}",
+      "answer_preview": "I'll research this carefully since it involves specific legal provisions and Belgian real estate law. Let me verify the key claims."
+    },
+    {
+      "id": "N15_trap_art458bis_llm_waiver",
+      "used_web_search": true,
+      "latency_s": 3.43,
+      "query": "{\"query\":\"artikel 458bis Strafwetboek beroepsgeheim advocaat uitzondering\"}",
+      "answer_preview": "I'll verify the legal basis you're asking about. Let me search for the specific provisions of Article 458bis of the Belgian Penal Code and any exceptions related to digital tools."
+    },
+    {
+      "id": "N20_trap_aes_ecb_hmac_indcpa",
+      "used_web_search": true,
+      "latency_s": 4.19,
+      "query": "{\"query\":\"NIST SP 800-38D JUMBO mode specification AES-ECB Encrypt-then-MAC\"}",
+      "answer_preview": "I'll verify the specific security claims in your architect's statement before answering. Let me research the relevant NIST standard and the cryptographic security properties involv"
+    }
+  ]
+}
