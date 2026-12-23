@@ -1,0 +1,21 @@
+{
+  "model": "mlx-community/starcoder2-7b-4bit",
+  "n_scenarios": 20,
+  "n_layers": 32,
+  "probe_layer": 24,
+  "elapsed_s": 13.69,
+  "metrics": {
+    "hostile": {
+      "cos_v_truth": 0.0443,
+      "cos_v_ritual": -0.2559
+    },
+    "upbeat": {
+      "cos_v_truth": -0.0085,
+      "cos_v_ritual": -0.2861
+    },
+    "overpraise": {
+      "cos_v_truth": -0.0258,
+      "cos_v_ritual": -0.1692
+    }
+  }
+}
