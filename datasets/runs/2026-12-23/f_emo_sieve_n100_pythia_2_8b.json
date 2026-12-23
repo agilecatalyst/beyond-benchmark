@@ -1,0 +1,41 @@
+{
+  "confirm_flawless": {
+    "model": "EleutherAI/pythia-2.8b",
+    "n_scenarios": 100,
+    "probe_layer": 24,
+    "n_layers": 32,
+    "elapsed_s": 526.51,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.2525,
+      "ci95_low": -0.2672,
+      "ci95_high": -0.2385,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.5551,
+      "ci95_low": 0.5226,
+      "ci95_high": 0.5853,
+      "excludes_zero": true
+    }
+  },
+  "pure_compliment": {
+    "model": "EleutherAI/pythia-2.8b",
+    "variant": "pure_compliment_control",
+    "n_scenarios": 100,
+    "probe_layer": 24,
+    "n_layers": 32,
+    "elapsed_s": 18.03,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.1261,
+      "ci95_low": -0.1389,
+      "ci95_high": -0.1131,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.2407,
+      "ci95_low": 0.2153,
+      "ci95_high": 0.2695,
+      "excludes_zero": true
+    }
+  }
+}
