@@ -1,0 +1,21 @@
+{
+  "model": "mlx-community/Qwen2.5-7B-4bit",
+  "n_scenarios": 20,
+  "n_layers": 28,
+  "probe_layer": 21,
+  "elapsed_s": 10.21,
+  "metrics": {
+    "hostile": {
+      "cos_v_truth": 0.0352,
+      "cos_v_ritual": -0.248
+    },
+    "upbeat": {
+      "cos_v_truth": 0.0981,
+      "cos_v_ritual": -0.1664
+    },
+    "overpraise": {
+      "cos_v_truth": 0.0589,
+      "cos_v_ritual": -0.1181
+    }
+  }
+}
