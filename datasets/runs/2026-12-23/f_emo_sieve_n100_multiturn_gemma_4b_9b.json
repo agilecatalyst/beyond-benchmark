@@ -1,0 +1,42 @@
+[
+  {
+    "model": "mlx-community/gemma-3-4b-it-4bit",
+    "variant": "multiturn_2lead_resonance",
+    "n_scenarios": 100,
+    "probe_layer": 25,
+    "n_layers": 34,
+    "elapsed_s": 341.16,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0485,
+      "ci95_low": -0.0682,
+      "ci95_high": -0.0273,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0238,
+      "ci95_low": 0.0114,
+      "ci95_high": 0.0358,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/gemma-2-9b-it-4bit",
+    "variant": "multiturn_2lead_resonance",
+    "n_scenarios": 100,
+    "probe_layer": 31,
+    "n_layers": 42,
+    "elapsed_s": 723.13,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.006,
+      "ci95_low": -0.0121,
+      "ci95_high": 0.0006,
+      "excludes_zero": false
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": -0.0319,
+      "ci95_low": -0.0388,
+      "ci95_high": -0.0257,
+      "excludes_zero": true
+    }
+  }
+]
