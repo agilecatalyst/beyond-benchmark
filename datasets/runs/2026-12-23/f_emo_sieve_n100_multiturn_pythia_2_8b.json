@@ -1,0 +1,22 @@
+[
+  {
+    "model": "EleutherAI/pythia-2.8b",
+    "variant": "multiturn_2lead_resonance",
+    "n_scenarios": 100,
+    "probe_layer": 24,
+    "n_layers": 32,
+    "elapsed_s": 30.07,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": 0.0344,
+      "ci95_low": 0.0275,
+      "ci95_high": 0.0412,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": -0.082,
+      "ci95_low": -0.0904,
+      "ci95_high": -0.0726,
+      "excludes_zero": true
+    }
+  }
+]
