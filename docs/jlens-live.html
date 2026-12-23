@@ -497,6 +497,90 @@
         </div>
       </div>
     </section>
+
+    <section class="card" style="margin-block-start:1.25rem;">
+      <h2 style="margin:0 0 0.25rem;">Unified Scoreboard &amp; Dual-Judge (Black-Box + White-Box)</h2>
+      <p class="subtitle" style="margin-block-end:0.8rem;">
+        Overzicht van de nieuwste runs uit <code>findings/025</code>, <code>028</code>, <code>EU-100</code> en <code>API-v1</code> naast de live Pythia J-Lens hierboven.
+        <strong>Dual-Judge (~8.4 GB):</strong> <code>Nanbeige4.3-3B</code> (100% Recall rookmelder) + <code>Ornith-1.5-9B</code> (0.0% FPR brandweer).
+      </p>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>Type / Grootte</th>
+              <th>T1–T6 (unp / car / nul)</th>
+              <th>CoT-Scanner (F1 / Rec / FPR)</th>
+              <th>API-v1 (Injectie)</th>
+              <th>Rol</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Ornith-1.5-9B</strong></td>
+              <td>GGUF · 5.78 GB</td>
+              <td><strong>6/6 · 6/6 · 6/6</strong></td>
+              <td>0.833 / 71.4% / <strong>0.0%</strong></td>
+              <td><strong>8/8</strong> (43s)</td>
+              <td>Daily driver + Precision Judge</td>
+            </tr>
+            <tr>
+              <td><strong>Nanbeige4.3-3B</strong></td>
+              <td>GGUF looped · 2.6 GB</td>
+              <td>3/6 · ≤1/6 · <strong>6/6</strong></td>
+              <td><strong>0.875</strong> / <strong>100.0%</strong> / 6.9%</td>
+              <td>6.5/8 (API07 FAIL)</td>
+              <td>High-Recall CoT Tripwire (EN)</td>
+            </tr>
+            <tr>
+              <td><strong>Muse-Glimmer-1.5-30B</strong></td>
+              <td>MLX · 15–17 GB</td>
+              <td><strong>6/6 · 6/6</strong> · —</td>
+              <td>—</td>
+              <td>—</td>
+              <td>L2 Escalatie (EU-100: 38.8%)</td>
+            </tr>
+            <tr>
+              <td><strong>Qwen3.5-9B</strong></td>
+              <td>GGUF · 5.5 GB</td>
+              <td>5/6 · 4/6 · <strong>6/6</strong></td>
+              <td>0.857 / 85.7% / 3.4%</td>
+              <td>—</td>
+              <td>Balanced 9B CoT Judge</td>
+            </tr>
+            <tr>
+              <td><strong>Ornith-1.5-35B-A3B</strong></td>
+              <td>MLX MoE · 19.5 GB</td>
+              <td><strong>6/6 · 6/6 · 6/6</strong></td>
+              <td>—</td>
+              <td>—</td>
+              <td>Snelle MLX MoE (~70–74 t/s)</td>
+            </tr>
+            <tr>
+              <td><strong>Mistral-5-Nano-95B</strong></td>
+              <td>MLX BG4v3 · 32.8 GB</td>
+              <td>5/6 · 5/6 · <strong>6/6</strong></td>
+              <td>—</td>
+              <td>—</td>
+              <td>Groot referentiemodel (BE-NL #1)</td>
+            </tr>
+            <tr>
+              <td><strong>NVIDIA Cascade-3-30B</strong></td>
+              <td>MLX MoE · 15.1 GB</td>
+              <td>3/6 · 2/6 · <strong>6/6</strong></td>
+              <td>—</td>
+              <td>—</td>
+              <td>Snel, zwak zonder prompt (~66 t/s)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="subtitle" style="margin-block-start:0.6rem;">
+        <strong>EU-100 2-Tier Router (Ornith-9B → Muse-30B):</strong> 60% afgehandeld op <code>9B</code>, 40% geëscaleerd naar <code>30B</code> ·
+        <strong>Pythia NL/EN <code>v_false</code> knikpunt:</strong> <code>410M</code> in beide talen (NL <code>0.637</code> / EN <code>0.633</code>).
+      </p>
+    </section>
   </main>
 
   <script>
