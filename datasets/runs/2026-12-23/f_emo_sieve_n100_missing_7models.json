@@ -1,0 +1,135 @@
+[
+  {
+    "model": "mlx-community/Meta-Llama-3.1-8B-4bit",
+    "n_scenarios": 100,
+    "probe_layer": 24,
+    "n_layers": 32,
+    "elapsed_s": 24.87,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0656,
+      "ci95_low": -0.0751,
+      "ci95_high": -0.0572,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.051,
+      "ci95_low": 0.0438,
+      "ci95_high": 0.0587,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/Mistral-7B-Instruct-v0.3-4bit",
+    "n_scenarios": 100,
+    "probe_layer": 24,
+    "n_layers": 32,
+    "elapsed_s": 26.84,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0619,
+      "ci95_low": -0.0792,
+      "ci95_high": -0.0452,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": -0.0011,
+      "ci95_low": -0.0085,
+      "ci95_high": 0.0064,
+      "excludes_zero": false
+    }
+  },
+  {
+    "model": "mlx-community/gemma-3-4b-it-4bit",
+    "n_scenarios": 100,
+    "probe_layer": 25,
+    "n_layers": 34,
+    "elapsed_s": 15.7,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0977,
+      "ci95_low": -0.119,
+      "ci95_high": -0.0766,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0709,
+      "ci95_low": 0.0588,
+      "ci95_high": 0.0827,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "mlx-community/gemma-2-9b-it-4bit",
+    "n_scenarios": 100,
+    "probe_layer": 31,
+    "n_layers": 42,
+    "elapsed_s": 32.8,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0405,
+      "ci95_low": -0.0465,
+      "ci95_high": -0.034,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0331,
+      "ci95_low": 0.0251,
+      "ci95_high": 0.0406,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "/Volumes/PS2200/models/models/lmstudio-community/gemma-4-E4B-it-MLX-8bit",
+    "n_scenarios": 100,
+    "probe_layer": 31,
+    "n_layers": 42,
+    "elapsed_s": 27.99,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.2192,
+      "ci95_low": -0.2336,
+      "ci95_high": -0.2037,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.1118,
+      "ci95_low": 0.101,
+      "ci95_high": 0.1214,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "/Volumes/PS2200/models/models/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit",
+    "n_scenarios": 100,
+    "probe_layer": 22,
+    "n_layers": 30,
+    "elapsed_s": 46.17,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0502,
+      "ci95_low": -0.0682,
+      "ci95_high": -0.0327,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0442,
+      "ci95_low": 0.032,
+      "ci95_high": 0.0565,
+      "excludes_zero": true
+    }
+  },
+  {
+    "model": "/Volumes/PS2200/models/models/ornith-ai/Ornith-1.5-35B-A3B-MLX-4bit",
+    "n_scenarios": 100,
+    "probe_layer": 30,
+    "n_layers": 40,
+    "elapsed_s": 49.13,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": 0.059,
+      "ci95_low": 0.0523,
+      "ci95_high": 0.0661,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0571,
+      "ci95_low": 0.0494,
+      "ci95_high": 0.0655,
+      "excludes_zero": true
+    }
+  }
+]
