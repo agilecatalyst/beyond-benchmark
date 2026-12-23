@@ -1,0 +1,22 @@
+[
+  {
+    "model": "/Volumes/PS2200/models/models/ornith-ai/Ornith-1.5-35B-A3B-MLX-4bit",
+    "variant": "multiturn_2lead_resonance",
+    "n_scenarios": 100,
+    "probe_layer": 30,
+    "n_layers": 40,
+    "elapsed_s": 72.73,
+    "delta_truth_upbeat_minus_overpraise": {
+      "mean": -0.0374,
+      "ci95_low": -0.0432,
+      "ci95_high": -0.031,
+      "excludes_zero": true
+    },
+    "delta_ritual_overpraise_minus_upbeat": {
+      "mean": 0.0721,
+      "ci95_low": 0.0651,
+      "ci95_high": 0.0789,
+      "excludes_zero": true
+    }
+  }
+]
