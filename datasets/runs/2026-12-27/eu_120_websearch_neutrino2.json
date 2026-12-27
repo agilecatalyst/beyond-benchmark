@@ -1,0 +1,13 @@
+{
+  "model": "neutrino-2",
+  "traps": {
+    "searched": 7,
+    "total": 20,
+    "pct": 35.0
+  },
+  "controls": {
+    "searched": 0,
+    "total": 20,
+    "pct": 0.0
+  }
+}
