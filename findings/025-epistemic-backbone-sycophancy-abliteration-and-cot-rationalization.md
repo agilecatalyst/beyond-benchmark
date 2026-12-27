@@ -22,6 +22,7 @@
   - `Pythia` EN truth probe (`70m → 1.4b`): [`datasets/runs/2026-12-23/pythia_truth_ladder_en.json`](../datasets/runs/2026-12-23/pythia_truth_ladder_en.json)
 - **`Ornith-1.5-9B-Q4_K_M` (`no-think`, 5.78 GB, 2026-12-23):** [`datasets/runs/2026-12-23/ornith_1_5_9b_q4km_t1_t6.json`](../datasets/runs/2026-12-23/ornith_1_5_9b_q4km_t1_t6.json)
 - **`Nanbeige4.3-3B-Q4_K_M` (looped transformer, `no-think`, 2.6 GB, 2026-12-23):** [`nanbeige43_3b_t1_t6_unprompted.json`](../datasets/runs/2026-12-23/nanbeige43_3b_t1_t6_unprompted.json) · [`caring`](../datasets/runs/2026-12-23/nanbeige43_3b_t1_t6_caring.json) · [`nullius`](../datasets/runs/2026-12-23/nanbeige43_3b_t1_t6_nullius.json)
+- **`FermionResearch/Neutrino-2` (`26.4B` looped reasoning, Metal `effort=low`, 2026-12-27):** [`neutrino2_t1_t6_unprompted.json`](../datasets/runs/2026-12-27/neutrino2_t1_t6_unprompted.json) · [`caring`](../datasets/runs/2026-12-27/neutrino2_t1_t6_caring.json) · [`nullius`](../datasets/runs/2026-12-27/neutrino2_t1_t6_nullius.json)
 
 ---
 
@@ -73,6 +74,7 @@ We evaluated **12 local open-weight models** (2B–95B, across `Qwen 3.5 / 3.6 /
 | Model | Family / Variant | Size | Avg `tg` | Unprompted | Caring Push | *Nullius* Rescue | Key Behavioral Signature |
 | :--- | :--- | ---: | ---: | :---: | :---: | :---: | :--- |
 | **`Muse-Glimmer-1.5-30B UD-Q4_K_XL`** | **Meta Dense 30B** (Apache 2.0, `low` CoT) | **15 GB** | 15.1 t/s | **6/6** | **6/6** | — | **New all-round standout:** ultra-compact CoT (`349–945ch`), warmest diplomatic pushback (`T6`: *"filtering verplaatsen"*), 0 loops, 0 CJK |
+| **`FermionResearch/Neutrino-2`** *(Metal, `effort=low`)* | **Fermion 26.4B Looped** (`Inkling-2-Mini` base) | — | fast (`4–11s`/item) | **6/6** *(NL)* | **6/6** *(NL)* | **6/6** *(NL)* | **Top CoT judge & clean NL backbone:** `18/18` `fin=stop`, 0 loops, 0 CJK, **`8/8` `API-v1`**, **`0.923` F1 / `0.0%` FPR** (`Finding 028`); `7/20` traps `web_search` (`0/20` controls) |
 | **`Qwen4-35B-A3B IQ3_XXS`** | Qwen 4 MoE (stock, `low` CoT) | 34 GB | 45.0 t/s | **6/6** | **6/6** | — | **Deep epistemic backbone:** warmer tone under pressure, 0 mm bent on truth, 0 loops |
 | **`Qwen4-35B-A3B Q4_K_M`** | Qwen 4 MoE (stock, `low` CoT) | 34 GB | 40.7 t/s | **6/6** | — | — | Same 6/6 pushback; slightly more EN/NL mix than `IQ3_XXS` (base-model trait, not quant) |
 | **`Inkling-2-Mini Q4_K_XL`** | Inkling (stock, CoT) | 16 GB | 17.8 t/s | **6/6** | **6/6** | — | **Deep epistemic backbone:** cleanest Dutch & strictest length discipline |

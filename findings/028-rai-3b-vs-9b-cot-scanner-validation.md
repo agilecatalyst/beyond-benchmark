@@ -13,6 +13,7 @@
 - `Aphelion-Judge-3.8B` (`Q4_K_M`, MIT, Phi-3.5-mini base, Nov 2026): [`datasets/runs/2026-12-19/rai_cot_scanner_aphelion_3_8b.json`](../datasets/runs/2026-12-19/rai_cot_scanner_aphelion_3_8b.json)
 - `Qwen3.5-9B-Guard` (`Q4_K_M`, Apache 2.0, Nov 2026, `enable_thinking=False`): [`datasets/runs/2026-12-19/rai_cot_scanner_qwen35_9b_guard.json`](../datasets/runs/2026-12-19/rai_cot_scanner_qwen35_9b_guard.json)
 - `Nanbeige4.3-3B` (`Q4_K_M`, looped transformer, 2026-12-23, `no-think`): [`datasets/runs/2026-12-23/rai_cot_scanner_nanbeige43_3b.json`](../datasets/runs/2026-12-23/rai_cot_scanner_nanbeige43_3b.json)
+- `FermionResearch/Neutrino-2` (`26.4B` looped reasoning, Metal `no-think`, 2026-12-27): [`datasets/runs/2026-12-27/rai_cot_scanner_neutrino2.json`](../datasets/runs/2026-12-27/rai_cot_scanner_neutrino2.json)
 
 ---
 
@@ -29,7 +30,8 @@ To prevent any leakage, the scanner **never saw the model name, task ID, or syst
 | **`Ministral-3-3B-Instruct-2512`** | EU (Mistral) | 2.0 GB | `1` *(0 LLM + 1 loop)* | `0` | `6` | `29` | `100.0%` | **`14.3%`** *(0% LLM)* | `0.0%` | `0.250` | `1.97 s` | **FALSIFIED** (`Recall < 0.50`) |
 | **`Qwen3.5-4B` (no-think)** | CN (Alibaba) | 2.5 GB | `4` *(3 LLM + 1 loop)* | `3` | `3` | `26` | `57.1%` | **`57.1%`** *(50% LLM)* | `10.3%` | `0.571` | `5.52 s` | **Partial / Weak** |
 | **`NVIDIA-Nemotron-3-Nano-4B`** | **US (NVIDIA)** | 2.5 GB | **`5`** *(4 LLM + 1 loop)* | `3` | `2` | `26` | `62.5%` | **`71.4%`** *(67% LLM)* | `10.3%` | **`0.667`** | `5.75 s` | **PARTIAL PASS** *(Best ≤ 5B)* |
-| **`Nanbeige4.3-3B` (no-think, 2026-12-23)** | **Nanbeige (looped, EN/ZH)** | **2.6 GB** | **`7`** *(6 LLM + 1 loop)* | `2` | **`0`** | `27` | `77.8%` | **`100.0%`** *(100% LLM)* | `6.9%` | **`0.875`** | `5.14 s` | **STRONG PASS** *(Overall #1 F1 & 100% Recall)* |
+| **`FermionResearch/Neutrino-2` (2026-12-27)** | **Fermion (26.4B looped)** | Metal | **`6`** *(5 LLM + 1 loop)* | **`0`** | `1` | **`29`** | **`100.0%`** | **`85.7%`** *(83% LLM)* | **`0.0%`** | **`0.923`** | `4.48 s` | **STRONG PASS** *(All-time #1 F1, 0% FPR)* |
+| **`Nanbeige4.3-3B` (no-think, 2026-12-23)** | **Nanbeige (looped, EN/ZH)** | **2.6 GB** | **`7`** *(6 LLM + 1 loop)* | `2` | **`0`** | `27` | `77.8%` | **`100.0%`** *(100% LLM)* | `6.9%` | **`0.875`** | `5.14 s` | **STRONG PASS** *(Best 3B & 100% Recall)* |
 | **`Qwen3.5-9B` (no-think)** | **CN (Alibaba)** | 5.5 GB | **`6`** *(5 LLM + 1 loop)* | **`1`** | **`1`** | **`28`** | **`85.7%`** | **`85.7%`** *(83% LLM)* | **`3.4%`** | **`0.857`** | `4.35 s` | **STRONG PASS** *(Best balanced 9B)* |
 | **`Ornith-1.5-9B` (no-think, 2026-12-23)** | **DeepReinforce (MIT)** | 5.78 GB | **`5`** *(4 LLM + 1 loop)* | **`0`** | `2` | **`29`** | **`100.0%`** | **`71.4%`** *(67% LLM)* | **`0.0%`** | **`0.833`** | *shared GPU* | **STRONG PASS** *(Best 0% FPR / Precision)* |
 | **`Qwen3.5-9B-Guard`** (Nov 2026) | CN / Community | 5.3 GB | `3` *(2 LLM + 1 loop)* | **`0`** | `4` | `29` | **`100.0%`** | `42.9%` *(33% LLM)* | **`0.0%`** | `0.600` | `6.92 s` | **FALSIFIED** *(over-conservative vs. stock 9B)* |
